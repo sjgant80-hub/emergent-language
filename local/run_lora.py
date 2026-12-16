@@ -11,8 +11,8 @@ import json, re, os, subprocess, sys, time, shutil
 def sh(c): print('+', c, flush=True); subprocess.run(c, shell=True, check=True)
 # torchvision in the base image is ABI-mismatched (torchvision::nms missing) and breaks the transformers
 # import chain; we never use it for an LLM, so remove it, then install the training stack.
-sh('pip -q uninstall -y torchvision 2>&1 | tail -1 || true')
-sh('pip -q install -U "transformers>=4.45,<4.49" "peft>=0.13" "trl>=0.11,<0.13" "datasets>=3.0" accelerate bitsandbytes 2>&1 | tail -2')
+subprocess.run('pip -q uninstall -y torchvision', shell=True)
+sh('pip install -q --timeout 300 --retries 10 -U "transformers>=4.45,<4.49" "peft>=0.13" "trl>=0.11,<0.13" "datasets>=3.0" accelerate bitsandbytes')
 os.environ['TRANSFORMERS_NO_ADVISORY_WARNINGS'] = '1'
 
 import torch
