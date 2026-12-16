@@ -14,6 +14,9 @@ export const GATED = [
   ['src/rotate.mjs', ['test/rotate.test.mjs']],
   ['src/cube.mjs', ['test/cube.test.mjs']],
   ['src/dotcell.mjs', ['test/dotcell.test.mjs']],
+  ['src/vocab.mjs', ['test/vocab.test.mjs']],
+  ['src/cube2.mjs', ['test/cube2.test.mjs']],
+  ['src/orient.mjs', ['test/orient.test.mjs']],
   ['src/referee.mjs', ['test/referee.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
 ];

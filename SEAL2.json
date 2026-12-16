@@ -1,0 +1,68 @@
+{
+ "sealedAt": "2026-12-16T21:31:46.488Z",
+ "claims": [
+  {
+   "id": "e1",
+   "measure": "shown-set cube-reading accuracy over the final two rounds",
+   "direction": "higher",
+   "bar": 0.7,
+   "statement": "Speaker B reads a cube back to its exact 4-tuple on the shown set (160 meanings) at >= 0.70, using only the shared table (free-choice chance ~ 1/480).",
+   "hash": "a35eb593a69acc5f911901783444e9f059882b6050fbb3805f91dc5ed47c1167"
+  },
+  {
+   "id": "e2a",
+   "measure": "final-round compression in Thomas dot-field bits (English bits / cube bits)",
+   "direction": "higher",
+   "bar": 8,
+   "statement": "In Thomas's dot-field measure (6 bits per cell), the final cube is >= 8x smaller than the English — reached by nesting both cube rows to 2 cells.",
+   "hash": "08274545fee3b33dd2c8a6e3a8d122bcd4951491b556d301dab3cf2685130c10"
+  },
+  {
+   "id": "e2b",
+   "measure": "growth of the dot-field bit ratio (final minus first round)",
+   "direction": "higher",
+   "bar": 4,
+   "margin": 4,
+   "statement": "Compression GROWS as the pair nests BOTH rows (round-1 nested the object row only): final bit ratio exceeds round-1 by >= 4.0.",
+   "hash": "8412d4282d2df2fa5a752420bbc3bbab8b813d11da3978cf7f0940f689a8b35c"
+  },
+  {
+   "id": "e3",
+   "measure": "privacy edge = B shown accuracy minus outsider accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.3,
+   "statement": "It is THEIR language: B (with the shared table) beats a fresh outsider model (same cubes, no table) by >= 0.30 on the shown set.",
+   "hash": "4b759a28e9a9da52ad6f75b570bfbeb3a8e2c0c0aea5133c84850f45e9a80fb8"
+  },
+  {
+   "id": "e4",
+   "measure": "held-out composition accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "atRisk": true,
+   "statement": "AT-RISK: B reads 16 held-out cubes (novel combinations never confirmed whole) by composing learned face-signs, at >= 0.50.",
+   "hash": "18818c988bf0e109875174f5c77840b2e2778272bd709cb4b636caa68b84bb7d"
+  },
+  {
+   "id": "e5a",
+   "measure": "model reads a MARKER-turned cube (marker + orientation recovery)",
+   "direction": "higher",
+   "bar": 0.5,
+   "atRisk": true,
+   "statement": "AT-RISK (the round-1 E5 fix): with a disambiguating marker cell and an orientation-recovery stage, Speaker B reads cubes TURNED by an unknown orientation at >= 0.50.",
+   "hash": "b5ad0037f7357f7579803ca1b3ff97e38130bb968fcde2ce19012cdc6095993f"
+  },
+  {
+   "id": "e5b",
+   "measure": "deterministic orientation-recovery ceiling with the marker",
+   "direction": "higher",
+   "bar": 0.99,
+   "statement": "The marker makes rotation UNAMBIGUOUS: the kernel recovers all 24 orientations (ceiling ~1.0, vs round-1's 0.69 without a marker) — the named E5 cause fixed at the mechanism level.",
+   "hash": "c58e02a9391fb0a9ec45370f1a8f189befa6d57b400a8b3147330f5aa584dd69"
+  }
+ ],
+ "digest": "22ae99c6e76eb5b58022f79015dd25a3737a8200d94bca80bff38e95062aed65",
+ "datasetHash": "953de1fc04b9cd1d8ff479b5a6742a6e64e4192177e2076bed51c06bf69c7c35",
+ "measure": "dot-field-bits",
+ "round": 2
+}

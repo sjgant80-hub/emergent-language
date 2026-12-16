@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 90,
- "killed": 90,
+ "total": 113,
+ "killed": 113,
  "clean": true,
  "files": {
   "src/glyph.mjs": {
@@ -61,6 +61,24 @@
   "src/dotcell.mjs": {
    "total": 3,
    "killed": 3,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/vocab.mjs": {
+   "total": 13,
+   "killed": 13,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/cube2.mjs": {
+   "total": 6,
+   "killed": 6,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/orient.mjs": {
+   "total": 4,
+   "killed": 4,
    "ignored": 0,
    "clean": true
   }
