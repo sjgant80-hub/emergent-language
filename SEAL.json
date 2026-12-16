@@ -1,0 +1,57 @@
+{
+ "sealedAt": "2026-12-16T00:20:21.885Z",
+ "claims": [
+  {
+   "id": "e1",
+   "measure": "mean cube-reading accuracy on the shown set over the final two rounds",
+   "direction": "higher",
+   "bar": 0.7,
+   "statement": "Speaker B, using only the pair's shared sign table, reads a CUBE back to A's exact 4-tuple meaning at >= 0.70 on the 12 shown meanings (free-choice chance = 1/72 ≈ 0.014).",
+   "hash": "cf03c22dd89ca001971224c6123ffd1d13f27c50ae77e035ade090c73a72a586"
+  },
+  {
+   "id": "e2a",
+   "measure": "final-round compression ratio (English bytes / cube bytes)",
+   "direction": "higher",
+   "bar": 3,
+   "statement": "The grown cube uses materially fewer bytes than English: final-round English/cube byte ratio >= 3.0 (reached only if the pair nests both cube rows).",
+   "hash": "17433b16c10536d3da7f62f89151d77167aba2f544de3fb9451a6a3de80d1581"
+  },
+  {
+   "id": "e2b",
+   "measure": "growth of the compression ratio via nesting (final minus first round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "margin": 0.5,
+   "statement": "The tongue gets MORE efficient over rounds as the pair adopts NESTINGS: final-round ratio exceeds round-1 ratio by >= 0.5 (grows, does not orbit).",
+   "hash": "9e7b5c242677d28937637717ba643b803dca8bad8ced946e2a69507cf20da2e9"
+  },
+  {
+   "id": "e3",
+   "measure": "privacy edge = B shown accuracy minus outsider accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.3,
+   "statement": "It is THEIR language: B (with the shared sign table) beats a fresh outsider model (same cubes, no table) by >= 0.30 on the shown set.",
+   "hash": "4b759a28e9a9da52ad6f75b570bfbeb3a8e2c0c0aea5133c84850f45e9a80fb8"
+  },
+  {
+   "id": "e4",
+   "measure": "held-out composition accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "atRisk": true,
+   "statement": "AT-RISK: B reads 4 held-out cubes — novel combinations never confirmed as whole cubes — by composing learned face-signs, at >= 0.50. Pre-registered as uncertain for a 494M reader.",
+   "hash": "18818c988bf0e109875174f5c77840b2e2778272bd709cb4b636caa68b84bb7d"
+  },
+  {
+   "id": "e5",
+   "measure": "rotation-probe accuracy: B reads a cube after an unknown turn (final-round signs)",
+   "direction": "higher",
+   "bar": 0.5,
+   "atRisk": true,
+   "statement": "AT-RISK: the grammar is rotation. B reads cubes TURNED by an unknown orientation (of the 24) at >= 0.50. Pre-registered as likely red for a 494M reader even though the deterministic kernel recovers them; the gap names the next cycle.",
+   "hash": "6b92509659ec832be58a89091c9b907481caf52be4dc4f5e283c7fd4e9eb19cd"
+  }
+ ],
+ "digest": "cae6c03308d763b70abdea921e29d6c29e74eac0c17d339a78b6cfef2885e2e8"
+}

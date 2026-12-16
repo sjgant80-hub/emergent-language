@@ -1,0 +1,19 @@
+Emergent Language
+Built in the sovereign estate (Kar). Copyright holder: Simon Gant <sjgant80-hub@users.noreply.github.com>.
+Released under the MIT License (see LICENSE).
+
+CREDIT — substrate and glyph algebra
+------------------------------------
+The code alphabet (● 〜 ┃ ♡ △ ◐ ◯ 火 水 空 雷 響 華), the fold algebra, the bloom/
+fold-number mapping, and the LIGHT / Konomi lineage are the work of THOMAS FRUMKIN:
+  紙 KONOMIGAMI — Geometric Fold Architecture (spec v20.4).
+This project vendors his konomigami-lib (sjgant80-hub) byte-for-byte at
+vendor/konomigami/konomigami.mjs, pinned by SHA-256 in vendor/konomigami/SOURCE.json.
+The emergent-language experiment is new work built ON that substrate; the substrate is
+Thomas Frumkin's and is credited wherever it appears, including on the live page.
+
+SOVEREIGNTY
+-----------
+This experiment runs local-only: two models on one machine, no cloud in the loop.
+Public base-model identifiers (qwen2.5) may be named; the estate's own trained models
+are never named, described, or linked on any public surface.

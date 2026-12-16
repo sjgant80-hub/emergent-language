@@ -1,0 +1,6 @@
+node_modules/
+data/run.partial.json
+*.log
+.DS_Store
+
+data/gate*.txt

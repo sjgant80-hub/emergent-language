@@ -1,0 +1,65 @@
+{
+ "witness": "v0.6",
+ "total": 87,
+ "killed": 87,
+ "clean": true,
+ "files": {
+  "src/glyph.mjs": {
+   "total": 14,
+   "killed": 14,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/bytes.mjs": {
+   "total": 2,
+   "killed": 2,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/universe.mjs": {
+   "total": 2,
+   "killed": 2,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/referee.mjs": {
+   "total": 27,
+   "killed": 27,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims.mjs": {
+   "total": 10,
+   "killed": 10,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/lexicon.mjs": {
+   "total": 17,
+   "killed": 17,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/grid.mjs": {
+   "total": 5,
+   "killed": 5,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/rotate.mjs": {
+   "total": 1,
+   "killed": 1,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/cube.mjs": {
+   "total": 9,
+   "killed": 9,
+   "ignored": 0,
+   "clean": true
+  }
+ },
+ "nothingToMutate": {
+  "vendor/konomigami/**": "Thomas Frumkin's konomigami fold algebra, vendored byte for byte (pinned in vendor/konomigami/SOURCE.json); gated upstream in konomigami-lib"
+ }
+}

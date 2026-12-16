@@ -1,0 +1,5 @@
+{
+ "source": "witness v0.6 (si-didy witness-v0.6) — the estate's mutation gate",
+ "files": ["witness.mjs", "runner.mjs"],
+ "note": "vendored so CI can re-run the gate self-contained; nothing is baselined (no witness.baseline.json)."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "emergent-language",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Two sovereign local models grow a private compressed language — pre-sealed, mutation-gated.",
+  "license": "MIT",
+  "author": "Simon Gant <sjgant80-hub@users.noreply.github.com>",
+  "scripts": {
+    "test": "node --test test/glyph.test.mjs test/bytes.test.mjs test/universe.test.mjs test/codebook.test.mjs test/referee.test.mjs test/claims.test.mjs",
+    "seal": "node scripts/seal.mjs",
+    "verify": "node scripts/verify.mjs",
+    "page": "node scripts/make-page.mjs"
+  }
+}

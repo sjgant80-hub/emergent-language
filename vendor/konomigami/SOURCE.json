@@ -1,0 +1,8 @@
+{
+ "file": "konomigami.mjs",
+ "source": "konomigami-lib (sjgant80-hub) — Thomas Frumkin's 紙 KONOMIGAMI Geometric Fold Architecture",
+ "author": "Simon Gant · substrate: Thomas Frumkin",
+ "license": "MIT",
+ "sha256": "a2cd72a8b65798e2cc5cb7d88cddb7be05140e40938261fb939549241b701bc8",
+ "note": "vendored byte-for-byte; gated upstream in konomigami-lib; pinned here by this hash"
+}

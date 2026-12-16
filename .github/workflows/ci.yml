@@ -1,0 +1,34 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: kernel tests
+        run: node --test test/glyph.test.mjs test/bytes.test.mjs test/universe.test.mjs test/codebook.test.mjs test/referee.test.mjs test/claims.test.mjs
+
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: mutation gate (must match committed data/gates.json, nothing baselined)
+        run: node scripts/gates.mjs --witness vendor/witness/witness.mjs --check
+
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: seal + run verdicts + gate record
+        run: node scripts/verify.mjs
