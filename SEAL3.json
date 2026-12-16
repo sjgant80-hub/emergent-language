@@ -1,0 +1,34 @@
+{
+ "sealedAt": "2026-12-16T22:32:32.124Z",
+ "claims": [
+  {
+   "id": "r1",
+   "measure": "trained-3B reader accuracy on the fresh held-out set (never trained on)",
+   "direction": "higher",
+   "bar": 0.7,
+   "statement": "The named-cause fix: after LoRA-training on the 160 shown cubes, the 3B reader reads the 48 FRESH held-out meanings at >= 0.70 (round 2 base-3B was 0.48).",
+   "hash": "aa4fd499e8f3e97bd2e62209e7a3105e22ad98d1f7fa4637b381d8d7638aee96"
+  },
+  {
+   "id": "r2",
+   "measure": "training lift = trained-3B minus base-3B on the fresh set",
+   "direction": "higher",
+   "bar": 0.2,
+   "statement": "Training, not scale, is what fixes it: trained-3B beats the untrained 3B by >= 0.20 on the same fresh held-out set.",
+   "hash": "931ab57d694d2835f0e8d84a15cfc0fa4684e04665358fa69a8e30ac81303d35"
+  },
+  {
+   "id": "r3",
+   "measure": "scale arm: base-14B accuracy on the fresh set",
+   "direction": "higher",
+   "bar": 0.7,
+   "atRisk": true,
+   "statement": "AT-RISK (the scale arm): an untrained 14B reads the fresh held-out set at >= 0.70 — does raw scale alone read the tongue cold?",
+   "hash": "8570798469dff7add21ae9e429d384334a09352fd47d9b3963e0d2e9366dee88"
+  }
+ ],
+ "digest": "e6af2c86c09d149dea8bd8408c3f1540096ac81fd7a6988bca361653d1b61bab",
+ "datasetHash": "632db5d435d18b4870664ad60b57ba68c99e71ca11d6bdfbb56c4cfde7090259",
+ "round": 3,
+ "measure": "fresh-held-out-accuracy"
+}

@@ -1,0 +1,551 @@
+{
+ "dims": [
+  {
+   "name": "domain",
+   "values": [
+    "trust",
+    "memory",
+    "finance",
+    "geometry",
+    "growth",
+    "identity",
+    "language",
+    "night"
+   ]
+  },
+  {
+   "name": "kind",
+   "values": [
+    "engine",
+    "gate",
+    "organ",
+    "product",
+    "proof"
+   ]
+  },
+  {
+   "name": "status",
+   "values": [
+    "live",
+    "sealed",
+    "red",
+    "design"
+   ]
+  },
+  {
+   "name": "layer",
+   "values": [
+    "kernel",
+    "page",
+    "mesh"
+   ]
+  }
+ ],
+ "tongue": {
+  "signs": {
+   "domain": {
+    "trust": 1,
+    "memory": 2,
+    "finance": 3,
+    "geometry": 4,
+    "growth": 5,
+    "identity": 6,
+    "language": 7,
+    "night": 8
+   },
+   "kind": {
+    "engine": 9,
+    "gate": 10,
+    "organ": 11,
+    "product": 12,
+    "proof": 13
+   },
+   "status": {
+    "live": 14,
+    "sealed": 15,
+    "red": 16,
+    "design": 17
+   },
+   "layer": {
+    "kernel": 18,
+    "page": 19,
+    "mesh": 20
+   }
+  },
+  "nests": {
+   "memory\u0001product": {
+    "cell": 21,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "memory",
+     "product"
+    ]
+   },
+   "geometry\u0001organ": {
+    "cell": 22,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "geometry",
+     "organ"
+    ]
+   },
+   "identity\u0001engine": {
+    "cell": 23,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "identity",
+     "engine"
+    ]
+   },
+   "language\u0001proof": {
+    "cell": 24,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "language",
+     "proof"
+    ]
+   },
+   "trust\u0001organ": {
+    "cell": 25,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "trust",
+     "organ"
+    ]
+   },
+   "finance\u0001gate": {
+    "cell": 26,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "finance",
+     "gate"
+    ]
+   },
+   "growth\u0001engine": {
+    "cell": 27,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "growth",
+     "engine"
+    ]
+   },
+   "identity\u0001product": {
+    "cell": 28,
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": [
+     "identity",
+     "product"
+    ]
+   },
+   "red\u0001kernel": {
+    "cell": 29,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "red",
+     "kernel"
+    ]
+   },
+   "live\u0001page": {
+    "cell": 30,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "live",
+     "page"
+    ]
+   },
+   "red\u0001mesh": {
+    "cell": 31,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "red",
+     "mesh"
+    ]
+   },
+   "sealed\u0001kernel": {
+    "cell": 32,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "sealed",
+     "kernel"
+    ]
+   },
+   "design\u0001page": {
+    "cell": 33,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "design",
+     "page"
+    ]
+   },
+   "sealed\u0001mesh": {
+    "cell": 34,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "sealed",
+     "mesh"
+    ]
+   },
+   "live\u0001kernel": {
+    "cell": 35,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "live",
+     "kernel"
+    ]
+   },
+   "red\u0001page": {
+    "cell": 36,
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": [
+     "red",
+     "page"
+    ]
+   }
+  }
+ },
+ "fullTable": "domain: 1=trust  2=memory  3=finance  4=geometry  5=growth  6=identity  7=language  8=night\nkind: 9=engine  10=gate  11=organ  12=product  13=proof\nstatus: 14=live  15=sealed  16=red  17=design\nlayer: 18=kernel  19=page  20=mesh\nnestings: 21=domain:memory+kind:product  22=domain:geometry+kind:organ  23=domain:identity+kind:engine  24=domain:language+kind:proof  25=domain:trust+kind:organ  26=domain:finance+kind:gate  27=domain:growth+kind:engine  28=domain:identity+kind:product  29=status:red+layer:kernel  30=status:live+layer:page  31=status:red+layer:mesh  32=status:sealed+layer:kernel  33=status:design+layer:page  34=status:sealed+layer:mesh  35=status:live+layer:kernel  36=status:red+layer:page",
+ "vals": "domain in [trust, memory, finance, geometry, growth, identity, language, night]; kind in [engine, gate, organ, product, proof]; status in [live, sealed, red, design]; layer in [kernel, page, mesh]",
+ "fresh": [
+  {
+   "layer": "mesh",
+   "status": "sealed",
+   "kind": "organ",
+   "domain": "identity"
+  },
+  {
+   "layer": "page",
+   "status": "sealed",
+   "kind": "gate",
+   "domain": "trust"
+  },
+  {
+   "layer": "mesh",
+   "status": "red",
+   "kind": "organ",
+   "domain": "memory"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "proof",
+   "domain": "trust"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "engine",
+   "domain": "identity"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "engine",
+   "domain": "geometry"
+  },
+  {
+   "layer": "mesh",
+   "status": "red",
+   "kind": "proof",
+   "domain": "identity"
+  },
+  {
+   "layer": "mesh",
+   "status": "red",
+   "kind": "proof",
+   "domain": "growth"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "engine",
+   "domain": "language"
+  },
+  {
+   "layer": "page",
+   "status": "live",
+   "kind": "product",
+   "domain": "identity"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "product",
+   "domain": "language"
+  },
+  {
+   "layer": "kernel",
+   "status": "red",
+   "kind": "engine",
+   "domain": "memory"
+  },
+  {
+   "layer": "page",
+   "status": "live",
+   "kind": "organ",
+   "domain": "growth"
+  },
+  {
+   "layer": "page",
+   "status": "live",
+   "kind": "organ",
+   "domain": "night"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "engine",
+   "domain": "growth"
+  },
+  {
+   "layer": "mesh",
+   "status": "sealed",
+   "kind": "product",
+   "domain": "trust"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "gate",
+   "domain": "night"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "proof",
+   "domain": "night"
+  },
+  {
+   "layer": "page",
+   "status": "red",
+   "kind": "proof",
+   "domain": "finance"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "gate",
+   "domain": "trust"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "gate",
+   "domain": "language"
+  },
+  {
+   "layer": "page",
+   "status": "sealed",
+   "kind": "engine",
+   "domain": "identity"
+  },
+  {
+   "layer": "mesh",
+   "status": "live",
+   "kind": "proof",
+   "domain": "identity"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "engine",
+   "domain": "trust"
+  },
+  {
+   "layer": "kernel",
+   "status": "design",
+   "kind": "gate",
+   "domain": "growth"
+  },
+  {
+   "layer": "kernel",
+   "status": "live",
+   "kind": "gate",
+   "domain": "trust"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "engine",
+   "domain": "finance"
+  },
+  {
+   "layer": "kernel",
+   "status": "design",
+   "kind": "gate",
+   "domain": "identity"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "product",
+   "domain": "trust"
+  },
+  {
+   "layer": "mesh",
+   "status": "sealed",
+   "kind": "organ",
+   "domain": "trust"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "gate",
+   "domain": "identity"
+  },
+  {
+   "layer": "page",
+   "status": "sealed",
+   "kind": "organ",
+   "domain": "geometry"
+  },
+  {
+   "layer": "kernel",
+   "status": "red",
+   "kind": "gate",
+   "domain": "geometry"
+  },
+  {
+   "layer": "mesh",
+   "status": "sealed",
+   "kind": "engine",
+   "domain": "identity"
+  },
+  {
+   "layer": "page",
+   "status": "red",
+   "kind": "engine",
+   "domain": "language"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "product",
+   "domain": "night"
+  },
+  {
+   "layer": "mesh",
+   "status": "red",
+   "kind": "proof",
+   "domain": "language"
+  },
+  {
+   "layer": "page",
+   "status": "sealed",
+   "kind": "engine",
+   "domain": "memory"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "proof",
+   "domain": "night"
+  },
+  {
+   "layer": "kernel",
+   "status": "red",
+   "kind": "proof",
+   "domain": "growth"
+  },
+  {
+   "layer": "page",
+   "status": "sealed",
+   "kind": "organ",
+   "domain": "finance"
+  },
+  {
+   "layer": "mesh",
+   "status": "red",
+   "kind": "organ",
+   "domain": "identity"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "product",
+   "domain": "language"
+  },
+  {
+   "layer": "mesh",
+   "status": "sealed",
+   "kind": "product",
+   "domain": "memory"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "gate",
+   "domain": "finance"
+  },
+  {
+   "layer": "kernel",
+   "status": "sealed",
+   "kind": "proof",
+   "domain": "memory"
+  },
+  {
+   "layer": "mesh",
+   "status": "design",
+   "kind": "proof",
+   "domain": "growth"
+  },
+  {
+   "layer": "page",
+   "status": "design",
+   "kind": "proof",
+   "domain": "language"
+  }
+ ],
+ "probeRot": 5,
+ "meta": {
+  "trainN": 160,
+  "freshN": 48
+ }
+}
