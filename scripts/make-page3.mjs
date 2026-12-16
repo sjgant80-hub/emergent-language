@@ -142,6 +142,8 @@ ${reds.length ? '<p>' + reds.map(([k, x]) => `<b>${k}</b>: observed ${f2(x.obser
 <details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
 <p>Organs: the meaning space, the dot-cell, the four-face cube with two markers and both-row nesting, the 24-orientation group, marker-based orientation recovery, the grown table, the live browser logic, scoring and the seal, and the two-model run.</p>
 <p>${gates ? `Witness mutation gate: <b>${gates.killed} of ${gates.total}</b> planted bugs caught across ${Object.keys(gates.files).length} kernels, nothing baselined.` : 'Gate sealing now.'} The CI re-runs the gate on GitHub's runner — the proof is reproducible, not asserted. Full model transcript in the repository.</p>
+<p><b>Credit.</b> Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+<p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
 </div></details>
 </div></section>
 
