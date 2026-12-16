@@ -8,11 +8,19 @@
 # prompts/targets are prebuilt in test3.json. Honest: exact-tuple accuracy, no partial credit.
 import json, re, os, subprocess, sys, time, shutil
 
-def sh(c): print('+', c, flush=True); subprocess.run(c, shell=True, check=True)
+def sh(c, check=True): print('+', c, flush=True); return subprocess.run(c, shell=True, check=check).returncode
 # torchvision in the base image is ABI-mismatched (torchvision::nms missing) and breaks the transformers
-# import chain; we never use it for an LLM, so remove it, then install the training stack.
+# import chain; we never use it for an LLM, so remove it. Install the CORE stack WITHOUT -U (keep the
+# image's torch — re-downloading torch is what kept timing out on the community pod). bitsandbytes (for
+# the 14B 4-bit scale arm) is best-effort and installed separately so a flaky PyPI never sinks the core.
 subprocess.run('pip -q uninstall -y torchvision', shell=True)
-sh('pip install -q --timeout 300 --retries 10 -U "transformers>=4.45,<4.49" "peft>=0.13" "trl>=0.11,<0.13" "datasets>=3.0" accelerate bitsandbytes')
+def pip_core():
+    for a in range(3):
+        if sh('pip install -q --timeout 600 --retries 10 "transformers>=4.45,<4.49" "peft>=0.13" "trl>=0.11,<0.13" "datasets>=3.0" accelerate', check=False) == 0: return True
+        print('core pip attempt', a, 'failed, retrying', flush=True)
+    return False
+if not pip_core(): print('CORE PIP FAILED', flush=True); sys.exit(1)
+HAVE_BNB = sh('pip install -q --timeout 600 --retries 10 bitsandbytes', check=False) == 0
 os.environ['TRANSFORMERS_NO_ADVISORY_WARNINGS'] = '1'
 
 import torch
@@ -83,13 +91,17 @@ try:
 except Exception as e:
     results['arms']['error_3b'] = str(e)[:300]; print('3b ERR', e, flush=True)
 
-# --- arm: base-14b (scale) ---
-try:
-    m14, tok14 = load('Qwen/Qwen2.5-14B-Instruct', four_bit=True)
-    results['arms']['base14b'] = score(m14, tok14)
-    print('base14b', results['arms']['base14b'], flush=True)
-except Exception as e:
-    results['arms']['error_14b'] = str(e)[:300]; print('14b ERR', e, flush=True)
+# --- arm: base-14b (scale) — best-effort, needs bitsandbytes for 4-bit on a 24GB GPU ---
+if HAVE_BNB:
+    try:
+        m14, tok14 = load('Qwen/Qwen2.5-14B-Instruct', four_bit=True)
+        results['arms']['base14b'] = score(m14, tok14)
+        print('base14b', results['arms']['base14b'], flush=True)
+    except Exception as e:
+        results['arms']['error_14b'] = str(e)[:300]; print('14b ERR', e, flush=True)
+else:
+    results['arms']['error_14b'] = 'bitsandbytes install did not complete on this pod; scale arm skipped'
+    print('14b skipped (no bnb)', flush=True)
 
 json.dump(results, open('results3.json','w'), indent=1)
 print('RESULTS', json.dumps(results), flush=True)
