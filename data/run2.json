@@ -1,0 +1,355 @@
+{
+ "ranAt": "2026-12-16T22:18:49.828Z",
+ "round": 2,
+ "models": {
+  "A": "qwen2.5:3b",
+  "B": "qwen2.5:3b",
+  "outsider": "qwen2.5:3b"
+ },
+ "dims": [
+  {
+   "name": "domain",
+   "values": [
+    "trust",
+    "memory",
+    "finance",
+    "geometry",
+    "growth",
+    "identity",
+    "language",
+    "night"
+   ]
+  },
+  {
+   "name": "kind",
+   "values": [
+    "engine",
+    "gate",
+    "organ",
+    "product",
+    "proof"
+   ]
+  },
+  {
+   "name": "status",
+   "values": [
+    "live",
+    "sealed",
+    "red",
+    "design"
+   ]
+  },
+  {
+   "name": "layer",
+   "values": [
+    "kernel",
+    "page",
+    "mesh"
+   ]
+  }
+ ],
+ "dataset": {
+  "shownN": 160,
+  "heldN": 16,
+  "hash": "953de1fc04b9cd1d8ff479b5a6742a6e64e4192177e2076bed51c06bf69c7c35"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "shownAcc": 0.48125,
+   "heldAcc": 0.5,
+   "ratio": 8.136363636363637,
+   "meanCells": 4,
+   "gapsFilled": 9
+  },
+  {
+   "round": 2,
+   "shownAcc": 0.475,
+   "heldAcc": 0.4375,
+   "ratio": 9.910034602076125,
+   "meanCells": 3.284090909090909,
+   "gapsFilled": 0
+  }
+ ],
+ "outsiderAcc": 0.00625,
+ "e5": {
+  "reader": 0.375,
+  "control": 0,
+  "markerCeiling": 1,
+  "noMarkerCeiling": 0.9583333333333334
+ },
+ "summary": {
+  "lateShown": 0.478125,
+  "firstRatio": 8.136363636363637,
+  "lastRatio": 9.910034602076125,
+  "topographic": 0.3409531999752149,
+  "heldOutAccuracy": 0.4375,
+  "privacyEdge": 0.46875,
+  "outsiderAccuracy": 0.00625,
+  "finalShownAccuracy": 0.475,
+  "e5reader": 0.375,
+  "e5control": 0,
+  "e5markerCeiling": 1,
+  "e5noMarkerCeiling": 0.9583333333333334
+ },
+ "verdicts": {
+  "e1": {
+   "id": "e1",
+   "measure": "shown-set cube-reading accuracy over the final two rounds",
+   "direction": "higher",
+   "bar": 0.7,
+   "observed": 0.478125,
+   "atRisk": false,
+   "pass": false
+  },
+  "e2a": {
+   "id": "e2a",
+   "measure": "final-round compression in Thomas dot-field bits (English bits / cube bits)",
+   "direction": "higher",
+   "bar": 8,
+   "observed": 9.910034602076125,
+   "atRisk": false,
+   "pass": true
+  },
+  "e2b": {
+   "id": "e2b",
+   "measure": "growth of the dot-field bit ratio (final minus first round)",
+   "direction": "higher",
+   "bar": 4,
+   "observed": 1.7736709657124887,
+   "atRisk": false,
+   "pass": false,
+   "firstRatio": 8.136363636363637,
+   "lastRatio": 9.910034602076125
+  },
+  "e3": {
+   "id": "e3",
+   "measure": "privacy edge = B shown accuracy minus outsider accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.3,
+   "observed": 0.46875,
+   "atRisk": false,
+   "pass": true
+  },
+  "e4": {
+   "id": "e4",
+   "measure": "held-out composition accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "observed": 0.4375,
+   "atRisk": true,
+   "pass": false
+  },
+  "e5a": {
+   "id": "e5a",
+   "measure": "model reads a MARKER-turned cube (marker + orientation recovery)",
+   "direction": "higher",
+   "bar": 0.5,
+   "observed": 0.375,
+   "atRisk": true,
+   "pass": false
+  },
+  "e5b": {
+   "id": "e5b",
+   "measure": "deterministic orientation-recovery ceiling with the marker",
+   "direction": "higher",
+   "bar": 0.99,
+   "observed": 1,
+   "atRisk": false,
+   "pass": true
+  }
+ },
+ "sample": {
+  "english": "memory product red kernel",
+  "faces": [
+   "2",
+   "26",
+   "4",
+   "·",
+   "·",
+   "·"
+  ],
+  "cells": [
+   "2",
+   "26",
+   "4"
+  ],
+  "meaning": {
+   "layer": "kernel",
+   "status": "red",
+   "kind": "product",
+   "domain": "memory",
+   "id": 0,
+   "heldOut": false,
+   "english": "memory product red kernel"
+  }
+ },
+ "finalBook": {
+  "signs": {
+   "kind": {
+    "engine": "1",
+    "gate": "2",
+    "organ": "3",
+    "product": "4",
+    "proof": "5"
+   },
+   "status": {
+    "live": "1",
+    "sealed": "2",
+    "red": "3",
+    "design": "4"
+   },
+   "layer": {
+    "kernel": "1",
+    "page": "2",
+    "mesh": "3"
+   },
+   "domain": {
+    "trust": "1",
+    "memory": "2",
+    "finance": "3",
+    "geometry": "4",
+    "growth": "5",
+    "identity": "6",
+    "language": "7",
+    "night": "8"
+   }
+  },
+  "ligatures": {
+   "domain=geometry,kind=organ": {
+    "glyph": "20",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "geometry",
+     "kind": "organ"
+    }
+   },
+   "domain=growth,kind=engine": {
+    "glyph": "21",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "growth",
+     "kind": "engine"
+    }
+   },
+   "domain=trust,kind=engine": {
+    "glyph": "22",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "trust",
+     "kind": "engine"
+    }
+   },
+   "domain=trust,kind=product": {
+    "glyph": "23",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "trust",
+     "kind": "product"
+    }
+   },
+   "domain=growth,kind=product": {
+    "glyph": "24",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "growth",
+     "kind": "product"
+    }
+   },
+   "domain=identity,kind=gate": {
+    "glyph": "25",
+    "dims": [
+     "domain",
+     "kind"
+    ],
+    "values": {
+     "domain": "identity",
+     "kind": "gate"
+    }
+   },
+   "status=red,layer=kernel": {
+    "glyph": "26",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "red",
+     "layer": "kernel"
+    }
+   },
+   "status=live,layer=page": {
+    "glyph": "27",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "live",
+     "layer": "page"
+    }
+   },
+   "status=red,layer=mesh": {
+    "glyph": "28",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "red",
+     "layer": "mesh"
+    }
+   },
+   "status=sealed,layer=kernel": {
+    "glyph": "29",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "sealed",
+     "layer": "kernel"
+    }
+   },
+   "status=design,layer=page": {
+    "glyph": "30",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "design",
+     "layer": "page"
+    }
+   },
+   "status=sealed,layer=mesh": {
+    "glyph": "31",
+    "dims": [
+     "status",
+     "layer"
+    ],
+    "values": {
+     "status": "sealed",
+     "layer": "mesh"
+    }
+   }
+  },
+  "confirmations": {}
+ },
+ "sealDigest": "22ae99c6e76eb5b58022f79015dd25a3737a8200d94bca80bff38e95062aed65"
+}

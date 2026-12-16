@@ -1,0 +1,3372 @@
+[
+ {
+  "t": "2026-12-16T22:14:42.305Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "domain",
+  "raw": "{}"
+ },
+ {
+  "t": "2026-12-16T22:14:42.616Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "kind",
+  "raw": "{\"engine\": 1, \"gate\": 2, \"organ\": 3, \"product\": 4, \"proof\": 5}"
+ },
+ {
+  "t": "2026-12-16T22:14:42.886Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "status",
+  "raw": "{\"live\": 1, \"sealed\": 2, \"red\": 3, \"design\": 4}"
+ },
+ {
+  "t": "2026-12-16T22:14:43.079Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "layer",
+  "raw": "{\"kernel\": 1, \"page\": 2}"
+ },
+ {
+  "t": "2026-12-16T22:14:43.862Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status=3  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:14:44.093Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=1  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:44.805Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=1  status=3  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:14:45.048Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=2  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:45.645Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=3  status=4  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:45.869Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=2  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:46.575Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=1  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:14:47.301Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"6\",\"kind\":\"4\",\"status\":\"3\",\"layer\":\"2\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:48.415Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:49.126Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:14:49.396Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:49.731Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:50.700Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status=3  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"7\",\"kind\":\"2\",\"status\":\"3\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:51.428Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=1  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:14:52.159Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status=3  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"language\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:14:52.380Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=2  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:53.087Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=1  status=4  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:14:53.309Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=2  layer=3",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:53.883Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:54.354Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"domain#0\",\"kind\":\"2\",\"status\":\"3\",\"layer\":\"2\"}, {\"domain\":\"3\",\"kind\":\"2\",\"status\":\"3\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:55.075Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=1  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:14:55.317Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:56.267Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:14:57.002Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:14:57.290Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status=3  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:57.976Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=1  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:58.675Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status=3  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:14:59.378Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=2  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:14:59.903Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status=4  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"2\",\"kind\":\"4\",\"status\":\"4\",\"layer\":\"2\"}, {\"domain\":\"2\",\"kind\":\"4\",\"status\":\"4\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:00.722Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=2  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:00.957Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:01.727Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:02.303Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:03.012Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:15:03.774Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=2  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"growth"
+ },
+ {
+  "t": "2026-12-16T22:15:03.984Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:04.327Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=3  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:05.019Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=1  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"2\",\"kind\":\"2\",\"status\":\"1\",\"layer\":\"2\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:05.241Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status=3  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:06.006Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=2  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:06.783Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status=4  layer=2",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"2\",\"status\":\"4\",\"layer\":\"2\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, #0: {\"domain\":\"7\",\"kind\":\"2\",\"status\":\"4\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:07.567Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=2  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:07.795Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:08.401Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=3  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"4\",\"kind\":\"3\",\"status\":\"3\",\"layer\":\"2\"}, {\"domain\":\"4\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"4\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:09.187Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:09.420Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:10.011Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=2  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:10.240Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:10.986Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=3  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:15:11.206Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=1  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:11.434Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=3  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:12.019Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=2  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:12.234Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status=4  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:13.055Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=2  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, #0 {\"domain"
+ },
+ {
+  "t": "2026-12-16T22:15:13.277Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:14.015Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=3  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:14.747Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:14.968Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=4  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:15.720Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:15.950Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:16.328Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=3  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:16.956Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=1  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:17.670Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=3  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:15:17.898Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=2  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:18.135Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=4  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:18.843Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=2  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:19.065Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:19.789Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:20.013Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:20.594Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:21.053Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"2\",\"kind\":\"5\",\"status\":\"2\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:21.390Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:22.106Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=3  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:22.827Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=1  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:23.283Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=3  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:23.990Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=2  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:24.758Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=1  status=4  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:15:24.988Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=2  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:25.565Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:26.272Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:26.980Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"1\",\"kind\":\"2\",\"status\":\"3\",\"layer\":\"1\"}, {\"domain\":\"4\",\"kind\":\"1\",\"status\":\"1\",\"layer\":\"3\"}, {\"domain\":\"4\",\"kind\":\"5\",\"status\":\"4\",\"layer\":\"mesh\"}, #0: {\""
+ },
+ {
+  "t": "2026-12-16T22:15:27.702Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:28.417Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:29.183Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:29.466Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=3  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:29.877Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=1  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"4\",\"kind\":\"4\",\"status\":\"1\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:30.583Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=3  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:30.807Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=2  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:31.403Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=4  status=4  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:31.632Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=2  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:32.357Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:33.070Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"6\",\"kind\":\"5\",\"status\":\"3\",\"layer\":\"2\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:33.697Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:34.291Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:35.014Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=2  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:15:35.730Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=4  status=4  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:35.956Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=3  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:36.536Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=1  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:36.758Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=3  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:37.475Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=2  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:38.189Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=2  status=4  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:38.903Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=2  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:39.177Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:39.757Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=3  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:40.466Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, #0 {\"domain"
+ },
+ {
+  "t": "2026-12-16T22:15:40.685Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:41.400Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=2  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:41.619Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:42.336Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=3  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:43.051Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status=1  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:43.342Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=3  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:44.066Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=2  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:44.799Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=4  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, #0 {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:45.389Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=2  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, #0 {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"2\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:45.609Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:46.323Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=3  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:15:47.070Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:47.794Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:15:48.524Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=2  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:48.742Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:48.968Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=3  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:49.664Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status=1  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"2\",\"kind\":\"3\",\"status\":\"1\",\"layer\":\"2\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:49.881Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=3  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:50.586Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status=2  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:50.817Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=4  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:51.050Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=2  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:51.762Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:15:52.497Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:15:53.089Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, #0 {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:53.315Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:53.541Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:53.810Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:54.524Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=3  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, #0 {\"domain"
+ },
+ {
+  "t": "2026-12-16T22:15:55.283Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=1  status=1  layer=2",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"language\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"growth"
+ },
+ {
+  "t": "2026-12-16T22:15:55.563Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=3  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:15:56.370Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status=2  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:57.151Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=4  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:15:58.272Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status=2  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:15:59.022Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=1",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:15:59.761Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:00.527Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:16:01.170Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:01.941Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, #0: {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"2\",\"layer\":\"2\"}, {\""
+ },
+ {
+  "t": "2026-12-16T22:16:02.179Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:02.407Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=3  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:02.872Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=4  status=1  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"3\",\"kind\":\"4\",\"status\":\"1\",\"layer\":\"2\"}, {\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:03.593Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=3  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:16:03.815Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=1  status=2  layer=1",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:04.044Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=4  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:04.816Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status=2  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:16:05.045Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=2  status=1  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:05.832Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:16:06.550Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=3",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"7\",\"kind\":\"4\",\"status\":\"1\",\"layer\":\"3\"}, {\"domain\":\"8\",\"kind\":\"5\",\"status\":\"2\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:06.799Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:07.566Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=2  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:16:07.801Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:08.539Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=3  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:09.276Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=2  status=1  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:16:09.511Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=3  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:09.803Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=4  status=2  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:10.416Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=2  status=4  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, #0 {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:11.143Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=1  status=2  layer=3",
+  "raw": "[{\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"1\",\"status\":\"2\",\"layer\":\"3\"}, #0: {\"domain\":\"7\",\"kind\":\"1\",\"status\":\"2\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:11.376Z",
+  "who": "B-held",
+  "cubes": "#0: domain=8  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:11.889Z",
+  "who": "B-held",
+  "cubes": "#0: domain=2  kind=3  status=3  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"domain#0\",\"kind\":\"3\",\"status\":\"3\",\"layer\":\"2\"}, {\"domain\":\"2\",\"kind\":\"3\",\"status\":\"3\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:12.237Z",
+  "who": "B-held",
+  "cubes": "#0: domain=4  kind=2  status=1  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"4\",\"kind\":\"2\",\"status\":\"1\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:12.460Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:13.044Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=4  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"7\",\"kind\":\"4\",\"status\":\"2\",\"layer\":\"2\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:13.270Z",
+  "who": "B-held",
+  "cubes": "#0: domain=1  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:13.985Z",
+  "who": "B-held",
+  "cubes": "#0: domain=3  kind=1  status=3  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:16:14.330Z",
+  "who": "B-held",
+  "cubes": "#0: domain=4  kind=5  status=1  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:14.629Z",
+  "who": "B-held",
+  "cubes": "#0: domain=6  kind=3  status=3  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:14.862Z",
+  "who": "B-held",
+  "cubes": "#0: domain=8  kind=2  status=2  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:15.080Z",
+  "who": "B-held",
+  "cubes": "#0: domain=1  kind=5  status=4  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:15.820Z",
+  "who": "B-held",
+  "cubes": "#0: domain=3  kind=4  status=2  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:16:16.555Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:16:17.355Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=1  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:17.358Z",
+  "who": "A-nest",
+  "round": 2,
+  "note": "both-row nestings coined for the commonest pairs"
+ },
+ {
+  "t": "2026-12-16T22:16:17.742Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:18.084Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:18.434Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"6\",\"kind\":\"1\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:18.839Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"5\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:19.181Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=3  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:19.537Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:19.875Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:20.341Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:21.140Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:16:21.957Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:16:22.778Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:16:23.508Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:23.840Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:24.216Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:24.576Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:25.120Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine+organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:25.495Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:25.872Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}, {\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:26.365Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:26.707Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"},{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:27.172Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:27.905Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:28.520Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:29.112Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"2\",\"kind\":\"1\",\"status\":\"4\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:29.464Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:29.762Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:30.106Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:30.464Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:30.799Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:31.133Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"},{\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:31.472Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"1\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:32.204Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:33.001Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"growth"
+ },
+ {
+  "t": "2026-12-16T22:16:33.460Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"},{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:33.834Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status=2  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:34.552Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:34.917Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:35.262Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:35.488Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:35.845Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:36.291Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:36.639Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:37.005Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"2\",\"kind\":\"5\",\"status\":\"1\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:37.384Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status=3  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine+organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:37.741Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"1\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:37.982Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:38.333Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status=2  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:38.681Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"},{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:38.969Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"},{\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:39.335Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:39.604Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:39.953Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:40.309Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:40.655Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:41.005Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"3\",\"status\":\"1\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:41.387Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status=3  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:42.114Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:16:42.862Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status=4  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"trust\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"product\",\""
+ },
+ {
+  "t": "2026-12-16T22:16:43.209Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:43.437Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:43.783Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:44.135Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:44.443Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"},{\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:44.803Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:45.032Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:45.820Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:46.550Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:16:46.923Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status=3  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:47.661Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:48.437Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status=4  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:16:49.070Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:49.473Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=20  status=4  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:50.281Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:50.651Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:51.065Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:51.507Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"3\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"3\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:51.868Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:52.163Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:52.659Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:53.424Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:16:54.237Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:16:54.594Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status=4  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:55.342Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:56.071Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=22  status=4  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust"
+ },
+ {
+  "t": "2026-12-16T22:16:56.405Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:56.759Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:57.118Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:57.481Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:57.833Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:58.176Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:16:58.929Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:16:59.271Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:00.015Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:17:00.617Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"2+4\",\"kind\":\"2\",\"status\":\"4\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:01.341Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status=2  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:17:01.681Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=24  status=4  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:01.998Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:02.354Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:02.581Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:02.940Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:03.292Z",
+  "who": "B-shown",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:03.589Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:04.081Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:04.820Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=3  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:17:05.305Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:05.537Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:06.299Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status=2  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:17:06.964Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:07.317Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:07.695Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:07.926Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:08.292Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:08.665Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:08.961Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:09.571Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:10.325Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=3  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:17:10.862Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:11.586Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:12.327Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status=2  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:17:12.564Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:12.797Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:13.533Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:17:13.805Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:14.178Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:14.548Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:14.948Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:15.760Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=1",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:16.504Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:16.869Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"6\",\"kind\":\"3\",\"status\":\"1\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:17.140Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:17.626Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:18.392Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:17:18.744Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:19.180Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=1  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:19.404Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:19.749Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:20.095Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:20.437Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"},{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:20.785Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"4\",\"status\":\"1\",\"layer\":\"1\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:21.509Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:17:21.846Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=3",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:22.067Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:22.794Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:17:23.014Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:23.427Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:23.781Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=4  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:24.137Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=2  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:24.492Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=1  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"7\",\"kind\":\"1\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:24.857Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:25.344Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:26.143Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=2  status=1  layer=1",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:17:26.625Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=5  kind=5  status=3  layer=2",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"page\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:27.394Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=3",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:17:28.127Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=2  status=4  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance"
+ },
+ {
+  "t": "2026-12-16T22:17:28.912Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=1  status=2  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:17:29.162Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:29.514Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=6  kind=3  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:30.008Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=8  kind=2  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:30.361Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=1  kind=5  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:30.712Z",
+  "who": "B-shown",
+  "cubes": "#0: domain=3  kind=4  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:31.087Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=2  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:31.490Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=1  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"domain:nested=31\",\"kind\":\"..\",\"status\":\"..\",\"layer\":\"..\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:31.716Z",
+  "who": "B-held",
+  "cubes": "#0: domain=8  kind=5  status=1  layer=1",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:32.233Z",
+  "who": "B-held",
+  "cubes": "#0: domain=2  kind=3  status=3  layer=2",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:32.974Z",
+  "who": "B-held",
+  "cubes": "#0: domain=4  kind=2  status=1  layer=3",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"growth"
+ },
+ {
+  "t": "2026-12-16T22:17:33.697Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=5  status=4  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:17:34.422Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=4  status=2  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:17:35.212Z",
+  "who": "B-held",
+  "cubes": "#0: domain=1  kind=2  status=4  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:17:35.570Z",
+  "who": "B-held",
+  "cubes": "#0: domain=3  kind=1  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:35.926Z",
+  "who": "B-held",
+  "cubes": "#0: domain=4  kind=5  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:36.302Z",
+  "who": "B-held",
+  "cubes": "#0: domain=6  kind=3  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity+kind:gate\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:36.665Z",
+  "who": "B-held",
+  "cubes": "#0: domain=8  kind=2  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:37.028Z",
+  "who": "B-held",
+  "cubes": "#0: domain=1  kind=5  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:37.321Z",
+  "who": "B-held",
+  "cubes": "#0: domain=3  kind=4  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:38.093Z",
+  "who": "B-held",
+  "cubes": "#0: domain=5  kind=3  status=1  layer=1",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry"
+ },
+ {
+  "t": "2026-12-16T22:17:38.627Z",
+  "who": "B-held",
+  "cubes": "#0: domain=7  kind=1  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:38.935Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:39.218Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:39.493Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:39.766Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:40.042Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=3  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:40.523Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=2  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:40.815Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:41.093Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=4  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:41.414Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=3  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:41.731Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:42.047Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=5  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:42.395Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=3  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:42.734Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:43.091Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:43.434Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:43.736Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:44.065Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:44.364Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:44.835Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status=1  layer=1",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:45.176Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=2  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:45.746Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=3",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:46.043Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:46.356Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=3  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:46.681Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:46.959Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:47.240Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:47.527Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:47.818Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:48.055Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=30",
+  "raw": "[\"{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:48.351Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:48.621Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:48.890Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=5  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:49.173Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:49.456Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:49.914Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status=2  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:50.212Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:50.490Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:50.773Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:51.067Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:51.351Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:51.634Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:51.914Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:52.189Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:52.514Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:53.236Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status=1  layer=3",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\""
+ },
+ {
+  "t": "2026-12-16T22:17:53.530Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:53.969Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status=2  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:54.253Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=2  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:54.512Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:54.846Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:55.117Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:55.382Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:55.643Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=5  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:56.108Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status+layer(nested)=31",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:56.377Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:56.599Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status=3  layer=2",
+  "raw": "[\"{'domain':'geometry','kind':'product','status':'live','layer':'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:56.869Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:57.137Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:57.414Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:57.682Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=5  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:57.945Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:58.406Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=27",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:58.676Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:58.937Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:17:59.376Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=3  status+layer(nested)=30",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:17:59.642Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:00.097Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=1",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"language\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:00.707Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status=3  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:00.979Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:01.445Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:01.726Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:02.010Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=20  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:02.277Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:02.544Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:02.811Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:03.035Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=29",
+  "raw": "[\"{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:03.306Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=21  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:03.576Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:03.843Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:04.342Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status=3  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:04.657Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:05.127Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status=4  layer=1",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:05.609Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status=2  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"language\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:05.928Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=22  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:06.267Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:06.823Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=27",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:07.102Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:07.424Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:07.736Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=23  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:08.022Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:08.288Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:08.563Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:08.838Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:09.120Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:09.434Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:10.188Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=24  status=4  layer=3",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\""
+ },
+ {
+  "t": "2026-12-16T22:18:10.676Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:10.952Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:11.244Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:11.519Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:11.789Z",
+  "who": "outsider",
+  "cubes": "#0: domain+kind(nested)=25  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:12.065Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:12.341Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:12.618Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:12.917Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=2  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:13.194Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:13.461Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:13.784Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=2  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:14.060Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:14.333Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:14.614Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:14.899Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:15.165Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=5  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:16.458Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:16.731Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:17.014Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:17.279Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=5  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:17.547Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:17.821Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=2  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:18.280Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=5  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:18.583Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:18.825Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=27",
+  "raw": "[\"{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:19.132Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:19.447Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:19.737Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=3  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:20.060Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=2  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:20.352Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:20.802Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status=3  layer=2",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:21.529Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=3  status=1  layer=3",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"growth\",\"kind\":\"proof\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"language\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\""
+ },
+ {
+  "t": "2026-12-16T22:18:21.855Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:22.126Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=5  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:22.451Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=3  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:22.725Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=2  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:23.000Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=1  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:23.267Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:23.535Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:23.816Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=1  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:24.124Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=5  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:24.409Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:24.733Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=2  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:25.475Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=1  status=1  layer=3",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"language\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\""
+ },
+ {
+  "t": "2026-12-16T22:18:25.759Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:26.040Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=3  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:26.323Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=1  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:26.669Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=5  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:26.921Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=4  status+layer(nested)=27",
+  "raw": "[\"{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:27.204Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=2  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:27.480Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=1  status+layer(nested)=29",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:27.770Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=4  status+layer(nested)=30",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:28.049Z",
+  "who": "outsider",
+  "cubes": "#0: domain=2  kind=3  status+layer(nested)=31",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:28.325Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=2  status=1  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:28.601Z",
+  "who": "outsider",
+  "cubes": "#0: domain=5  kind=5  status=3  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:28.885Z",
+  "who": "outsider",
+  "cubes": "#0: domain=7  kind=4  status=1  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'live', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:29.166Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=2  status=4  layer=1",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:29.448Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=1  status=2  layer=2",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:29.719Z",
+  "who": "outsider",
+  "cubes": "#0: domain=4  kind=4  status=4  layer=3",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'design', 'layer': 'page'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:29.990Z",
+  "who": "outsider",
+  "cubes": "#0: domain=6  kind=3  status+layer(nested)=26",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:30.282Z",
+  "who": "outsider",
+  "cubes": "#0: domain=8  kind=2  status+layer(nested)=27",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel'}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:30.568Z",
+  "who": "outsider",
+  "cubes": "#0: domain=1  kind=5  status+layer(nested)=28",
+  "raw": "[\"{'domain': 'geometry', 'kind': 'product', 'status': 'sealed', 'layer': 'kernel}\"]"
+ },
+ {
+  "t": "2026-12-16T22:18:31.033Z",
+  "who": "outsider",
+  "cubes": "#0: domain=3  kind=4  status+layer(nested)=29",
+  "raw": " [{\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:31.418Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:31.770Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:32.240Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:32.618Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:32.982Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=1  kind=3  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:33.446Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=3  kind=2  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}, {\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:33.921Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:34.479Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=6  kind=4  status=3  layer=2",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:35.378Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=8  kind=3  status=1  layer=3",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:18:36.314Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=1",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory"
+ },
+ {
+  "t": "2026-12-16T22:18:37.112Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=3  kind=5  status=2  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"live\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"language\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:18:37.907Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=5  kind=3  status=4  layer=3",
+  "raw": "[{\"domain\":\"growth\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"finance\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"page\"}, {\"domain\":\"language"
+ },
+ {
+  "t": "2026-12-16T22:18:38.311Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=7  kind=2  status+layer(nested)=26",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:38.620Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=22  status+layer(nested)=27",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"status\":\"sealed\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:38.996Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=2  kind=4  status+layer(nested)=28",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:39.452Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=20  status+layer(nested)=29",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"},{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:39.833Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=6  kind=1  status+layer(nested)=30",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"geometry\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:40.146Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=7  kind=5  status+layer(nested)=31",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"proof\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"status\":\"design\",\"layer\":\"page\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:40.648Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=23  status=1  layer=1",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"},{\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:41.025Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=3  kind=2  status=3  layer=2",
+  "raw": "[{\"domain\":\"finance\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"page\"},{\"domain\":\"finance\",\"kind\":\"engine\",\"status\":\"sealed\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:41.492Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain+kind(nested)=21  status=1  layer=3",
+  "raw": "[{\"domain\":\"trust\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"kernel\"},{\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"},{\"domain\":\"growth\",\"kind\":\"product\",\"status\":\"live\",\"layer\":\"mesh\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:42.228Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=6  kind=4  status=4  layer=1",
+  "raw": "[{\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"identity"
+ },
+ {
+  "t": "2026-12-16T22:18:42.723Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=8  kind=3  status=2  layer=2",
+  "raw": "[{\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"mesh\"}, {\"domain\":\"night\",\"kind\":\"organ\",\"status\":\"design\",\"layer\":\"kernel\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:43.372Z",
+  "who": "B-e5a",
+  "cubes": "#0: domain=2  kind=1  status=4  layer=3",
+  "raw": "[{\"domain\":\"memory\",\"kind\":\"engine\",\"status\":\"design\",\"layer\":\"kernel\"}, {\"domain\":\"memory\",\"kind\":\"gate\",\"status\":\"design\",\"layer\":\"page\"}, {\"domain\":\"memory\",\"kind\":\"product\",\"status\":\"design\",\"layer\":\"mesh\"}, {\"domain\":\"2\",\"kind\":\"1\",\"status\":\"4\",\"layer\":\"3\"}]"
+ },
+ {
+  "t": "2026-12-16T22:18:43.706Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:43.939Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:44.187Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:44.431Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:44.675Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:44.914Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:45.165Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:45.416Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:45.650Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:45.893Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:46.130Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:46.370Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:46.606Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:46.834Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:47.066Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:47.360Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:47.599Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:48.319Z",
+  "who": "B-e5-control",
+  "raw": "[{\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"sealed\",\"layer\":\"kernel\"}, {\"domain\":\"identity\",\"kind\":\"gate\",\"status\":\"red\",\"layer\":\"kernel\"}, {\"domain\":\"growth\",\"kind\":\"engine\",\"status\":\"live\",\"layer\":\"page\"}, {\"domain\":\"language\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"mesh\"}, {\"domain\":\"trust\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}, {\"domain\":\"night"
+ },
+ {
+  "t": "2026-12-16T22:18:48.557Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:48.809Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:49.045Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:49.294Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:49.523Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"product\",\"status\":\"sealed\",\"layer\":\"page\"}\n]"
+ },
+ {
+  "t": "2026-12-16T22:18:49.772Z",
+  "who": "B-e5-control",
+  "raw": "[\n    {\"domain\":\"geometry\",\"kind\":\"organ\",\"status\":\"red\",\"layer\":\"kernel\"}\n]"
+ }
+]

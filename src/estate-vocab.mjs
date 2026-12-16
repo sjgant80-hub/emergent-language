@@ -9,5 +9,7 @@ export const ESTATE_DIMS = [
   { name: 'status', values: ['live', 'sealed', 'red', 'design'] },
   { name: 'layer', values: ['kernel', 'page', 'mesh'] },
 ];
-// 8 x 5 x 4 x 3 = 480 possible meanings; the seal selects 160 shown + 16 held-out.
+// 8 x 5 x 4 x 3 = 480 possible meanings. The seal selects 160 shown + 16 held-out (>= 10x round 1).
+// The two agent models run NON-BATCHED (3B emits one aligned tuple per call: 0.88 vs 0.00 batched)
+// on a RunPod GPU pod so the full-size set finishes fast and the laptop stays free for the night.
 export const ESTATE_SELECT = { shownN: 160, heldN: 16, seed: 20262 };

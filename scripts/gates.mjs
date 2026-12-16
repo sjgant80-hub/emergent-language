@@ -19,6 +19,7 @@ export const GATED = [
   ['src/orient.mjs', ['test/orient.test.mjs']],
   ['src/referee.mjs', ['test/referee.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
+  ['page/tongue.mjs', ['test/tongue.test.mjs']],
 ];
 export const NOTHING_TO_MUTATE = {
   'vendor/konomigami/**': "Thomas Frumkin's konomigami fold algebra, vendored byte for byte (pinned in vendor/konomigami/SOURCE.json); gated upstream in konomigami-lib",

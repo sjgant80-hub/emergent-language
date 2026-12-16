@@ -14,12 +14,12 @@ import { utf8Bytes } from '../src/bytes.mjs';
 import { verifySeal, judge, sha256, canonicalize } from '../src/claims.mjs';
 import { topographic, editDistance, pearson } from '../src/referee.mjs';
 
-const OLLAMA = 'http://127.0.0.1:11434/api/generate';
+const OLLAMA = (process.env.OLLAMA_URL || 'http://127.0.0.1:11434') + '/api/generate';
 const A_MODEL = process.env.A_MODEL || 'qwen2.5:3b';
 const B_MODEL = process.env.B_MODEL || 'qwen2.5:3b';
 const OUT_MODEL = process.env.OUT_MODEL || 'qwen2.5:3b';
 const ROUNDS = Number(process.env.ROUNDS || 2);
-const BATCH = Number(process.env.BATCH || 8);
+const BATCH = Number(process.env.BATCH || 1); // 3B reliably reads ONE cube/call (0.88); batched arrays misalign (0.00)
 const PROBE_ROT = 5;
 const dims = ESTATE_DIMS;
 
@@ -131,14 +131,15 @@ async function batchDecode(model, book, meanings, withTable, tag, seed) {
   for (let i = 0; i < meanings.length; i += BATCH) {
     const chunk = meanings.slice(i, i + BATCH);
     const cubes = chunk.map((m, k) => `#${k}: ${cubeText(book, m)}`).join('\n');
-    const book_s = withTable ? `Your codebook:\n${tableText(book)}\n` : `You do NOT have the codebook. Guess the most likely values.\n`;
-    const tut = withTable ? tutorialBlock(book) : 'example: #0: domain=10 kind=11 status=12 layer=13 -> {"domain":"?","color":"?"}';
-    const prompt = `Decode each dot-cell cube to its meaning. Each face is a cell NUMBER. ${valuesHint()}.
+    const book_s = withTable ? `Codebook:\n${tableText(book)}\n` : `You do NOT have the codebook — guess the most likely values.\n`;
+    const tut = withTable ? tutorialBlock(book) : 'worked example (different codebook): intent=10 topic=11 -> {"intent":"query"}';
+    const prompt = `Translate each cube code to meaning words using the codebook. ${valuesHint()}.
+Worked examples:
 ${tut}
 ${book_s}
-Cubes:
+Now translate these ${chunk.length}:
 ${cubes}
-Reply ONLY a JSON array of ${chunk.length} objects, in order, each {"domain":"..","kind":"..","status":"..","layer":".."}`;
+Reply ONLY a JSON array of ${chunk.length} objects IN ORDER (#0 first), each {"domain":"..","kind":"..","status":"..","layer":".."}`;
     const raw = await ollama(model, prompt, 60 + chunk.length * 30, seed + i);
     log({ who: tag, cubes, raw });
     const arr = firstJson(raw);
@@ -189,7 +190,7 @@ async function main() {
 
   // E5 split: (a) reader = recover-by-marker then decode canonical (the shipped reader);
   //           (b) control = read the raw turned cube with no recovery; (c) kernel ceiling.
-  const turnedSample = sel.shown.slice(0, 40); // bounded model window
+  const turnedSample = sel.shown.slice(0, 24); // bounded model window
   const recoveredMeanings = turnedSample.map((m) => { const marked = withMarkers(encodeBase(book, dims, m)); const obs = turn(marked, PROBE_ROT); const rec = recoverByMarker(obs); return rec ? decodeBase(book, dims, rec.canonical) : null; });
   // model reads the recovered (canonical) cube — batched
   const recoveredForB = recoveredMeanings.map((d, i) => (d ? turnedSample[i] : turnedSample[i])); // canonical == base meaning cube

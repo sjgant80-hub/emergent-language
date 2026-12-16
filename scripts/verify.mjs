@@ -28,6 +28,22 @@ else {
   } else ok('no run yet (seal-only state)');
 }
 
+// 2b · round 2: SEAL2 verifies, its run re-judges identically, and the dataset hash matches the seal
+if (existsSync('SEAL2.json')) {
+  const seal2 = JSON.parse(readFileSync('SEAL2.json', 'utf8'));
+  if (verifySeal(seal2)) ok(`SEAL2 verifies (${seal2.digest.slice(0, 16)}…, ${seal2.claims.length} claims)`);
+  else fail('SEAL2.json does not verify');
+  if (existsSync('data/run2.json')) {
+    const run2 = JSON.parse(readFileSync('data/run2.json', 'utf8'));
+    if (run2.sealDigest !== seal2.digest) fail('run2.json sealed against a different digest');
+    if (run2.dataset && run2.dataset.hash !== seal2.datasetHash) fail('run2 dataset hash differs from the sealed set');
+    const byId2 = Object.fromEntries(seal2.claims.map((c) => [c.id, c]));
+    let bad2 = 0;
+    for (const [id, v] of Object.entries(run2.verdicts)) { const fresh = judge(byId2[id], v.observed); if (fresh.pass !== v.pass) { fail(`round2 verdict ${id} pass=${v.pass} but re-judge says ${fresh.pass}`); bad2++; } }
+    if (!bad2) ok(`round2 verdicts re-judge identically against the fresh sealed set (${Object.keys(run2.verdicts).length})`);
+  } else ok('round 2 sealed; proof run pending');
+}
+
 // 3 · gate record clean
 if (existsSync('data/gates.json')) {
   const g = JSON.parse(readFileSync('data/gates.json', 'utf8'));

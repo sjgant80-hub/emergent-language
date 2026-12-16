@@ -1,0 +1,20 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "shownAcc": 0.48125,
+   "heldAcc": 0.5,
+   "ratio": 8.136363636363637,
+   "meanCells": 4,
+   "gapsFilled": 9
+  },
+  {
+   "round": 2,
+   "shownAcc": 0.475,
+   "heldAcc": 0.4375,
+   "ratio": 9.910034602076125,
+   "meanCells": 3.284090909090909,
+   "gapsFilled": 0
+  }
+ ]
+}

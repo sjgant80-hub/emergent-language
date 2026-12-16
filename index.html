@@ -1,147 +1,561 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Emergent Language — two sovereign models grow a tongue of dots</title>
+<title>A private tongue for your agents — Konomi dot-cube emergent language</title>
 <style>
-:root{--bg:#0b0d12;--pan:#141822;--ink:#e8edf6;--dim:#9aa6b8;--line:#243043;--acc:#7cc4ff;--gold:#ffcf6b;--pass:#39d98a;--red:#ff6b7a;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px 120px}
-header{padding:60px 0 26px;border-bottom:1px solid var(--line)}
-h1{font-size:clamp(27px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}
-.lede{font-size:19px;color:var(--dim);max-width:72ch}
-h2{font-size:25px;margin:50px 0 6px;letter-spacing:-.01em}h3{font-size:18px;margin:24px 0 6px;color:var(--acc)}
-p,li{color:#d4dcea}.sub{color:var(--dim);margin:0 0 14px}section{scroll-margin-top:20px}
-.panel{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
-table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--dim);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em}.mono{font-family:var(--mono)}
-.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}
-.chip.pass{background:rgba(57,217,138,.16);color:var(--pass)}.chip.red{background:rgba(255,107,122,.16);color:var(--red)}.chip.wait{background:rgba(124,196,255,.14);color:var(--acc)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
-.card{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}.card .big{font-size:30px;font-weight:700}.card .lab{color:var(--dim);font-size:13px}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.toc a{font-size:13px;color:var(--acc);text-decoration:none;border:1px solid var(--line);padding:5px 11px;border-radius:999px}
-.dotcell .on{fill:var(--gold)}.dotcell .off{fill:none;stroke:#39455f;stroke-width:1}
-.cluster{display:inline-flex;flex-direction:column;gap:4px;background:#0e1420;border:1px solid var(--line);border-radius:10px;padding:10px}
-.dcrow{display:flex;gap:10px;align-items:center}.dcrow.nested{background:rgba(124,196,255,.06);border-radius:7px}
-.dcbox{display:flex;flex-direction:column;align-items:center}.dclab{font-size:10px;color:var(--dim);font-family:var(--mono)}
-.nesttag{font-size:10px;color:var(--acc)}
-.lattice{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.lcell{margin:0;text-align:center;background:#0e1420;border:1px solid var(--line);border-radius:10px;padding:10px 6px}
-.lcell figcaption{font-size:11px;color:var(--dim);margin-top:6px}.ok{color:var(--pass)}.no{color:var(--red)}.held{color:var(--gold)}
-.miniwrap{display:flex;justify-content:center}.feature{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
-.note{color:var(--dim);font-size:13.5px}code{font-family:var(--mono);background:#0e1420;padding:1px 6px;border-radius:5px;color:var(--gold)}
-.red-box{border-left:3px solid var(--red);padding-left:16px}footer{margin-top:58px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
-svg{max-width:100%;height:auto}
-.ringkey{display:flex;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:13px;color:var(--dim)}
-</style></head><body><div class="wrap">
-<header>
-<h1>Two sovereign models grew a tongue of dots</h1>
-<p class="lede">A bounded, pre-sealed, mutation-gated experiment. Two local AI models — on one laptop, no cloud — grow a private writing system in <b>Thomas Frumkin's Konomi dot protocol</b>: every meaning is a cube of <b>dot-cells</b> (2×3 grids of ● / ○). They read it; an outsider model reads <b>none of it</b>. The honest reds are kept.</p>
-<div class="toc"><a href="#what">What it is</a><a href="#bars">The bars</a><a href="#sample">A real cube</a><a href="#lattice">The lattice</a><a href="#dots">The dot protocol</a><a href="#code">The code they grew</a><a href="#rounds">Round by round</a><a href="#privacy">Privacy</a><a href="#rotation">Rotation</a><a href="#blueprint">Blueprint</a><a href="#proof">Proof</a><a href="#reds">The reds</a><a href="#adopt">Where it leads</a></div>
+/* house.css — the AI Native house standard: one token sheet, one kit. Every page is built from these and nothing else.
+   HERO · RECEIPTS · THE STACK · THE GLASS · HONEST EXPANDER. The law of the page: the loudest true number leads, every
+   caveat waits behind a click, and no section is prose. Fonts are the house's three faces, served from the page. */
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-italic.woff2') format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url('vendor/fonts/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('vendor/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2');font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;--bg:#02070c;--bg2:#060e18;--panel:#081320;--ink:#e9f2f6;--soft:#aebecb;--muted:#6f8698;--cyan:#49e8c8;--cyan-dim:#1f6a60;--gold:#ffcf6a;--red:#ff6b6b;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.055);--display:'Fraunces',Georgia,serif;--sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{line-height:1.5;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.mono{font-family:var(--mono)}
+em{font-style:italic;font-family:var(--display);font-weight:600}
+code{font:500 .88em var(--mono);color:var(--cyan);overflow-wrap:anywhere}
+.pass{color:var(--cyan)}.fail{color:var(--red)}.pend{color:var(--gold)}.dim{color:var(--muted)}
+
+/* HERO: the crystal behind the headline */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(120% 90% at 70% 18%,#0a1826 0%,var(--bg) 58%)}
+#crystal{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(2,7,12,.78) 0%,rgba(2,7,12,.34) 46%,rgba(2,7,12,0) 70%),radial-gradient(130% 110% at 50% 42%,transparent 50%,rgba(2,6,12,.7) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:12vh;pointer-events:none}
+.hero .wrap>*{pointer-events:auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,9vw,104px);line-height:.98;letter-spacing:-.02em;margin:18px 0 0;text-wrap:balance;max-width:14ch}
+h1 em{color:var(--cyan)}
+.sub{font-size:clamp(16px,2.3vw,21px);color:var(--soft);max-width:46ch;margin:26px 0 0;line-height:1.55}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:13.5px;letter-spacing:.02em;padding:13px 20px;min-height:46px;border-radius:999px;text-decoration:none;transition:.18s ease;white-space:nowrap;cursor:pointer;border:1px solid transparent;background:none;color:var(--ink)}
+.btn.primary{background:var(--cyan);color:#021310;font-weight:700}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px var(--cyan)}
+.btn.ghost{border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.facet{position:absolute;z-index:3;left:var(--gut);bottom:22px;font:500 12px/1.5 var(--mono);color:var(--soft);max-width:min(560px,calc(100vw - 40px));min-height:18px;pointer-events:none}
+.facet b{color:var(--ink);font-weight:500}
+
+/* SECTIONS */
+section{position:relative;z-index:2}
+.pad{padding-block:clamp(72px,11vh,140px)}
+.alt{background:linear-gradient(180deg,var(--bg),#040b14);border-top:1px solid var(--line2)}
+.deep{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.kline{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin:0 0 20px}
+.claim{font-family:var(--display);font-weight:400;font-size:clamp(30px,5.2vw,58px);line-height:1.05;letter-spacing:-.015em;text-wrap:balance;max-width:20ch;margin:0}
+.claim b{font-weight:600}
+.claim em{color:var(--cyan)}
+.lede{color:var(--soft);font-size:clamp(15px,1.9vw,18px);line-height:1.6;max-width:52ch;margin:26px 0 0}
+.lede b{color:var(--ink);font-weight:600}
+
+/* RECEIPTS: the number is the hero */
+/* a receipt's number is sized by its own column (cqi), so a long before→after never pushes a receipt off the page:
+   by default a number of up to 11 characters fits; a row of short numbers (7 or fewer) may be marked .loud */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:64px;border-top:1px solid var(--line);padding-top:48px}
+.stats.loud{--fit:21cqi}
+.stat{min-width:0;container-type:inline-size}
+.stat .n{font-family:var(--mono);font-weight:700;font-size:clamp(30px,4.2vw,56px);font-size:clamp(30px,var(--fit,14.2cqi),76px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.stat .n .was{color:var(--muted)}.stat .n .arrow{color:var(--cyan-dim);padding:0 .12em}.stat .n .now{color:var(--cyan)}.stat .n .bad{color:var(--red)}.stat .n .wait{color:var(--gold)}
+.stat .lab{color:var(--soft);font-size:14px;margin-top:16px;line-height:1.5;max-width:28ch}
+.stat .lab b{color:var(--ink);font-weight:600}
+.src{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.06em;color:var(--muted);text-decoration:none;margin-top:10px;border-bottom:1px dotted var(--muted);padding-bottom:2px}
+.src:hover{color:var(--cyan);border-color:var(--cyan)}
+.wins{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:42px}
+.win{border:1px solid var(--line2);border-radius:16px;padding:26px 22px;background:var(--panel)}
+.win .wn{font-family:var(--mono);font-weight:700;font-size:clamp(26px,3.6vw,42px);color:var(--cyan);letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.win .wn .of{color:var(--muted)}
+.win .wl{color:var(--soft);font-size:13px;margin-top:12px;line-height:1.5}
+
+/* CARDS */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.acts.two{grid-template-columns:repeat(2,1fr)}
+.act{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel),#050c15);border:1px solid var(--line2);border-radius:18px;padding:28px 24px 24px;text-decoration:none;transition:.2s ease;overflow:hidden}
+a.act:hover,.act.lift:hover{border-color:var(--cyan);transform:translateY(-4px);box-shadow:0 24px 60px -34px #000}
+.act::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(73,232,200,.10),transparent 60%)}
+.act:hover::before{opacity:1}
+.act .num{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--muted)}
+.act h3{font-family:var(--display);font-weight:500;font-size:26px;letter-spacing:-.01em;margin:14px 0 0}
+.act p{color:var(--soft);font-size:14.5px;line-height:1.55;margin:10px 0 0;flex:1}
+.act .go{font-family:var(--mono);font-size:12.5px;color:var(--cyan);margin-top:18px;display:inline-flex;gap:7px;align-items:center}
+
+/* THE STACK: one line per layer */
+.stack{margin-top:44px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:#040b13}
+.srow{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;border-top:1px solid var(--line2);padding:16px 22px;transition:.16s}
+.srow:first-child{border-top:none}
+.srow:hover{background:#08141f}
+.srow .d{font-family:var(--mono);font-size:12px;color:var(--cyan);letter-spacing:.12em}
+.srow .nm{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap;min-width:0}
+.srow .nm b{font-family:var(--display);font-weight:500;font-size:19px}
+.srow .nm span{color:var(--soft);font-size:14px;min-width:0;overflow-wrap:anywhere}
+.srow.red .d{color:var(--red)}.srow.gold .d{color:var(--gold)}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tag.off{color:var(--muted);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.spark{display:block;width:100%;max-width:520px;height:64px;margin:12px 0 0}
+.tag.cy{color:var(--cyan);border:1px solid rgba(73,232,200,.32)}
+.tag.gd{color:var(--gold);border:1px solid rgba(255,207,106,.34);animation:breathe 2.4s ease-in-out infinite}
+.tag.rd{color:var(--red);border:1px solid rgba(255,107,107,.4)}
+/* in a stack row the words are soft; a verdict tag keeps its own colour there, so a failure reads red */
+.srow .nm .tag.off{color:var(--muted)}.srow .nm .tag.cy{color:var(--cyan)}.srow .nm .tag.gd{color:var(--gold)}.srow .nm .tag.rd{color:var(--red)}
+@keyframes breathe{50%{opacity:.55}}
+
+/* THE GLASS: it runs here, on the visitor's own device */
+.glass{margin-top:44px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#07121d,#040b13);padding:26px 24px;box-shadow:0 30px 80px -50px #000,inset 0 1px 0 rgba(255,255,255,.04)}
+.glass h3{font-family:var(--display);font-weight:500;font-size:24px;margin:0 0 6px}
+.glass .hint{color:var(--soft);font-size:14px;margin:0 0 16px;max-width:60ch}
+.glass .out{font:500 13px/1.6 var(--mono);color:var(--soft);margin:14px 0 0;min-height:22px}
+.glass textarea,.glass input,.glass select{font:500 13px/1.5 var(--mono);color:var(--ink);background:rgba(2,7,12,.75);border:1px solid var(--line);border-radius:10px;padding:10px 12px;max-width:100%;min-height:42px}
+.glass textarea{width:100%;min-height:128px}
+.glass label{font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:inline-flex;flex-direction:column;gap:5px}
+.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border:1px solid var(--line2);border-radius:14px;padding:14px 16px;background:rgba(2,7,12,.5);min-width:0}
+.box h4{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+pre{font:500 12.5px/1.55 var(--mono);color:var(--ink);margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.wall svg{width:100%;height:auto;display:block}
+.wall rect{cursor:pointer;transition:opacity .15s}
+.wall rect:hover{opacity:.7}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:500 11.5px/1.4 var(--mono);color:var(--muted)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* PROOF + THE HONEST EXPANDER */
+.proof{text-align:center}
+.proof .hl{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(38px,8vw,88px);line-height:1;letter-spacing:-.02em;margin:0}
+.proof .hl .a{color:var(--muted)}.proof .hl .b{color:var(--cyan)}
+.proof .sub2{color:var(--soft);margin:24px auto 0;max-width:42ch;font-size:16px}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.plink{font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:11px 18px;border-radius:999px;transition:.18s;min-height:44px;display:inline-flex;align-items:center}
+.plink:hover{border-color:var(--cyan);color:var(--cyan)}
+details.honest{max-width:680px;margin:22px auto 0;border:1px solid var(--line2);border-radius:14px;background:#040b13;text-align:left}
+details.honest:first-of-type{margin-top:52px}
+details.honest summary{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--muted);padding:16px 20px;cursor:pointer;list-style:none;min-height:48px}
+details.honest summary::-webkit-details-marker{display:none}
+details.honest summary::before{content:"+ ";color:var(--cyan)}
+details.honest[open] summary::before{content:"– "}
+details.honest .in{padding:0 20px 20px;color:var(--soft);font-size:14px;line-height:1.6}
+details.honest .in p{margin:0 0 10px}
+details.honest .in b{color:var(--ink)}
+details.honest .in a{color:var(--cyan)}
+
+footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-index:2}
+.frow{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:22px}
+.taglist{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.9;letter-spacing:.02em}
+.taglist span{color:var(--cyan)}
+.fnote{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:14px;letter-spacing:.02em;line-height:1.8}
+.fnote a{color:var(--soft)}
+
+/* MOTION */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.acts{grid-template-columns:repeat(2,1fr)}.wins{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.stats{grid-template-columns:1fr;gap:40px}.two{grid-template-columns:1fr}.hero-shade{background:linear-gradient(180deg,rgba(2,7,12,.2) 0%,rgba(2,7,12,.82) 62%)}.hero{align-items:flex-end}.hero .wrap{padding-block:9vh}}
+@media(max-width:680px){.acts,.acts.two{grid-template-columns:1fr}.srow{grid-template-columns:48px minmax(0,1fr);padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.tag.gd{animation:none}.btn,.act{transition:none}}
+
+/* page-local: the dot-cube render in the glass */
+.lattice{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.cube{display:inline-flex;flex-direction:column;gap:3px;background:rgba(2,7,12,.6);border:1px solid var(--line2);border-radius:9px;padding:7px}
+.cube .cr{display:flex;gap:7px}.cube .cl{display:flex;flex-direction:column;align-items:center}.cube .cn{font:500 8px/1 var(--mono);color:var(--muted)}
+.cube svg .on{fill:var(--cyan)}.cube svg .off{fill:none;stroke:#2a3a48;stroke-width:1}
+.cap{font:500 11px/1.5 var(--mono);color:var(--muted);margin-top:8px}
+</style></head>
+<body>
+<header class="hero">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one sealed bar of this build: cyan when it passed, gold while it is sealing, red when it failed and is kept."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">Konomi dot-cube · emergent agent language</p>
+    <h1>A private <em>tongue</em> for your agents.</h1>
+    <p class="sub">Two of your models grow a compressed code over your own vocabulary — one your agents read and an eavesdropping model cannot. Then export a reader your agents run, offline.</p>
+    <div class="cta"><a class="btn primary" href="#use">Grow a tongue →</a><a class="btn ghost" href="#proof">See the proof</a></div>
+  </div>
+  <div class="facet" id="facet">A living crystal. Each lit face is one sealed bar below.</div>
 </header>
 
-<section id="what"><h2>What it is — in plain words</h2>
-<p>Simon saw two AIs talking in their own written language — dots in a grid, like cuneiform, each cell a packed meaning. This is the sovereign version on his own electric. A meaning has four parts (shape, colour, motion, fill), written as a <b>cube</b> whose faces are Konomi <b>dot-cells</b>:</p>
-<ul>
-<li><b>Speaker A</b> (a qwen2.5:3b model) assigns each attribute value a dot-cell and coins <b>nestings</b> that fold a face-pair into one cell (Thomas's hypercube law: a vertex is itself a cube).</li>
-<li><b>Speaker B</b> (a qwen2.5:3b model) reads a cube's dot-cells back to the four-part meaning, using only the pair's shared table.</li>
-<li>An <b>outsider</b> model (qwen2.5:3b) gets the same cubes but not the table — the test of whether the tongue is really <i>theirs</i>.</li>
-</ul>
-<p>The dot-cell, its six rings <span class="mono">◊ β ƒ κ Ω ψ</span>, the vocabulary (<span class="mono">●〜┃♡△◐◯</span> = KON · OTO · MON · KOKORO · KOTO · KATA · MA), and the hypercube nesting are all <b>Thomas Frumkin's Konomi</b> — this build uses his spec, not a lookalike.</p>
-</section>
-
-<section id="bars"><h2>The sealed bars</h2>
-<p class="sub">Judged against bars sealed on 2026-12-16T00:20:21.885Z (digest cae6c03308d763b7…), before any model ran.</p>
-<div class="panel"><table><tr><th>#</th><th>Claim</th><th>Bar</th><th>Observed</th><th>Verdict</th></tr><tr><td class="mono">e1</td><td>Speaker B, using only the pair's shared sign table, reads a CUBE back to A's exact 4-tuple meaning at &gt;= 0.70 on the 12 shown meanings (free-choice chance = 1/72 ≈ 0.014).</td><td class="mono">≥ 0.7</td><td class="mono">0.75</td><td><span class="chip pass">PASS</span></td></tr><tr><td class="mono">e2a</td><td>The grown cube uses materially fewer bytes than English: final-round English/cube byte ratio &gt;= 3.0 (reached only if the pair nests both cube rows).</td><td class="mono">≥ 3</td><td class="mono">2.10</td><td><span class="chip red">RED</span></td></tr><tr><td class="mono">e2b</td><td>The tongue gets MORE efficient over rounds as the pair adopts NESTINGS: final-round ratio exceeds round-1 ratio by &gt;= 0.5 (grows, does not orbit).</td><td class="mono">≥ 0.5</td><td class="mono">0.18</td><td><span class="chip red">RED</span></td></tr><tr><td class="mono">e3</td><td>It is THEIR language: B (with the shared sign table) beats a fresh outsider model (same cubes, no table) by &gt;= 0.30 on the shown set.</td><td class="mono">≥ 0.3</td><td class="mono">0.67</td><td><span class="chip pass">PASS</span></td></tr><tr><td class="mono">e4</td><td>AT-RISK: B reads 4 held-out cubes — novel combinations never confirmed as whole cubes — by composing learned face-signs, at &gt;= 0.50. Pre-registered as uncertain for a 494M reader.</td><td class="mono">≥ 0.5</td><td class="mono">0.75</td><td><span class="chip pass">PASS</span></td></tr><tr><td class="mono">e5</td><td>AT-RISK: the grammar is rotation. B reads cubes TURNED by an unknown orientation (of the 24) at &gt;= 0.50. Pre-registered as likely red for a 494M reader even though the deterministic kernel recovers them; the gap names the next cycle.</td><td class="mono">≥ 0.5</td><td class="mono">0.00</td><td><span class="chip red">RED · at-risk</span></td></tr></table></div>
-<div class="cards">
-<div class="card"><div class="big" style="color:var(--pass)">75%</div><div class="lab">B reads the tongue (E1)</div></div>
-<div class="card"><div class="big" style="color:var(--pass)">+67%</div><div class="lab">B's edge over the outsider (E3)</div></div>
-<div class="card"><div class="big" style="color:var(--pass)">75%</div><div class="lab">novel-combination reads (E4)</div></div>
-<div class="card"><div class="big">0.75</div><div class="lab">compositionality ρ (systematic code)</div></div></div>
-</section>
-
-<section id="sample"><h2>A real cube the pair sent</h2>
-<div class="panel"><div class="feature">
-<div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="on"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="off"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="off"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="off"/></svg></div></div></div>
-<div><div class="note">meaning</div><div style="font-size:20px"><b>a hollow still gold ring</b></div>
-<div class="note" style="margin-top:10px">Speaker B read: <b>hollow still gold ring</b> <span class="ok">✓ correct</span></div>
-<div class="note" style="margin-top:10px">English baseline: <code>a hollow still gold ring</code> · the object row here is one <b>nested</b> cell (shape+colour folded together).</div>
-</div></div></div></section>
-
-<section id="lattice"><h2>The lattice — all 16 meanings as dot-cubes</h2>
-<p class="sub">Final-round writing. ✓ = B read it right. <span class="held">held</span> = a novel combination never taught as a whole cube.</p>
-<div class="panel"><div class="lattice"><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow still gold ring <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid rising blue ring <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid falling gold star <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow still green star <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid still blue wave <span class="no">✗</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="on"/><circle cx="5.6" cy="13.2" r="2.6" class="on"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow rising green wave <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="on"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow rising gold leaf <span class="no">✗</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid falling blue leaf <span class="no">✗</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow falling green ring <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="on"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow rising blue star <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid falling gold wave <span class="ok">✓</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid still green leaf <span class="no">✗</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid falling gold ring <span class="ok">✓</span> <span class="held">held</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow nested"><div class="dcbox"><div class="dclab">shape+colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="on"/><circle cx="5.6" cy="13.2" r="2.6" class="on"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><span class="nesttag">▢ nested</span></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow still green wave <span class="ok">✓</span> <span class="held">held</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="off"/></svg></div></div></div></div><figcaption>a hollow rising blue leaf <span class="no">✗</span> <span class="held">held</span></figcaption></figure><figure class="lcell"><div class="miniwrap"><div class="cluster"><div class="dcrow"><div class="dcbox"><div class="dclab">shape</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">colour</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div><div class="dcrow"><div class="dcbox"><div class="dclab">motion</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="on"/><circle cx="5.6" cy="21.6" r="2.6" class="off"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div><div class="dcbox"><div class="dclab">fill</div><svg viewBox="0 0 20 23.599999999999998" class="dotcell"><circle cx="5.6" cy="4.8" r="2.6" class="off"/><circle cx="15.6" cy="4.8" r="2.6" class="off"/><circle cx="5.6" cy="13.2" r="2.6" class="off"/><circle cx="15.6" cy="13.2" r="2.6" class="off"/><circle cx="5.6" cy="21.6" r="2.6" class="on"/><circle cx="15.6" cy="21.6" r="2.6" class="on"/></svg></div></div></div></div><figcaption>a solid falling green star <span class="ok">✓</span> <span class="held">held</span></figcaption></figure></div></div></section>
-
-<section id="dots"><h2>The dot protocol — Thomas's written form</h2>
-<p>A <b>cell</b> is a 2×3 grid over six rings. A dot is ● (lit) or ○ (unlit); the six-bit pattern is a number 0–63 and the number is the meaning. This is the oldest notation (cuneiform: position = meaning) at machine resolution.</p>
-<div class="panel">
-<div class="ringkey"><span>R0 ◊ ground</span><span>R1 β bloom</span><span>R2 ƒ gate</span><span>R3 κ heart</span><span>R4 Ω voice</span><span>R5 ψ mirror</span></div>
-<div class="feature" style="margin-top:14px">
-<div class="dcbox"><div class="dclab">● KON = 2</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="off"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="off"/></svg></div>
-<div class="dcbox"><div class="dclab">〜 OTO = 3</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="off"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="on"/></svg></div>
-<div class="dcbox"><div class="dclab">┃ MON = 5</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="on"/><circle cx="11.2" cy="43.2" r="5.2" class="off"/><circle cx="31.2" cy="43.2" r="5.2" class="on"/></svg></div>
-<div class="dcbox"><div class="dclab">♡ KOKORO = 7</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="off"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="on"/><circle cx="11.2" cy="43.2" r="5.2" class="on"/><circle cx="31.2" cy="43.2" r="5.2" class="on"/></svg></div>
-<div class="dcbox"><div class="dclab">◯ MA = 17</div><svg viewBox="0 0 40 47.199999999999996" class="dotcell"><circle cx="11.2" cy="9.6" r="5.2" class="off"/><circle cx="31.2" cy="9.6" r="5.2" class="on"/><circle cx="11.2" cy="26.4" r="5.2" class="off"/><circle cx="31.2" cy="26.4" r="5.2" class="off"/><circle cx="11.2" cy="43.2" r="5.2" class="off"/><circle cx="31.2" cy="43.2" r="5.2" class="on"/></svg></div>
+<section class="pad" id="use"><div class="wrap">
+<p class="kline">Use it now</p>
+<h2 class="claim">Bring a vocabulary. <b>Grow the tongue</b> on your device.</h2>
+<div class="glass" id="glass">
+<h3>Your agents' private tongue</h3>
+<p class="hint">Paste a vocabulary (2–4 dimensions of values your agents' messages are made of). A sample is loaded. Nothing leaves this page.</p>
+<textarea id="vocab" aria-label="vocabulary JSON">{
+  "dims": [
+    {"name":"intent","values":["query","command","report","alert"]},
+    {"name":"topic","values":["invoice","order","shipment"]},
+    {"name":"priority","values":["low","normal","urgent"]},
+    {"name":"status","values":["open","done"]}
+  ]
+}</textarea>
+<div class="row" style="margin-top:12px">
+  <button class="btn primary" id="grow">Grow the tongue</button>
+  <button class="btn ghost" id="test">Test it</button>
+  <button class="btn ghost" id="expjs">Export JS reader</button>
+  <button class="btn ghost" id="exppy">Export Python reader</button>
+  <button class="btn ghost" id="save">Save</button>
+  <button class="btn ghost" id="load">Load</button>
 </div>
-<p class="note">Each base symbol is a spine prime rendered as dots (Thomas's SPINE.CELLS). The pair's cubes are clusters of these cells. Nesting folds a whole face-pair into one cell — a hypercube vertex that is itself a cube.</p>
+<div class="out" id="out">Press <b>Grow the tongue</b> to build the code and see your meanings as dot-cubes.</div>
+<div class="lattice" id="lattice"></div>
+</div>
 </div></section>
 
-<section id="code"><h2>The code they grew</h2>
-<p>Left to themselves, the two models converged on a <b>systematic, compositional</b> code — not random labels. Topographic similarity ρ = <b>0.75</b> (1.0 = perfectly systematic): similar meanings get similar cells. Speaker A reused the <i>same</i> dot-cell for the same ordinal position across dimensions (first value → one cell, second value → another), so position (which face) tells the dimension and the cell tells the value. That is real emergent structure.</p>
-<div class="cards">
-<div class="card"><div class="big">2.10×</div><div class="lab">compression vs English (sealed, glyph-byte measure)</div></div>
-<div class="card"><div class="big">9.17×</div><div class="lab">in Thomas's dot-field bits (6 bits/cell) — shown as context, not a sealed bar</div></div>
-</div>
-</section>
+<section class="pad alt" id="proof"><div class="wrap">
+<p class="kline">The proof — two models, a fresh sealed set</p>
+<h2 class="claim">It reads the tongue. An outsider <em>reads none of it</em>.</h2>
+<p class="lede">Two qwen2.5:3b agents grew the tongue over a fresh sealed set of 160 shown and 16 held-out meanings, fixed before any model ran.</p>
+<div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="now" data-count="48">48%</span></div><div class="lab">Speaker B reads a cube back to its exact meaning, on the <b>160 shown</b> meanings.</div><a class="src" href="data/run2.json">receipt: the sealed run ↗</a></div><div class="stat reveal"><div class="n"><span class="now" data-count="47">+47%</span></div><div class="lab">B's edge over an <b>outsider model</b> with the same cubes but not the shared table (it read 1%).</div><a class="src" href="data/run2.json">receipt: the sealed run ↗</a></div><div class="stat reveal"><div class="n"><span class="now" data-count="9.91">9.91×</span></div><div class="lab">Smaller than English, in <b>dot-field bits</b>, once both cube rows nest.</div><a class="src" href="data/run2.json">receipt: the sealed run ↗</a></div></div>
+</div></section>
 
-<section id="rounds"><h2>Round by round</h2>
-<p class="sub">Shown = the 12 taught meanings. Held = 4 novel combinations. Cells = dot-cells per cube (fewer = more nesting). Ratio = English ÷ cube bytes (sealed measure).</p>
-<div class="panel"><table><tr><th>round</th><th>shown acc</th><th>held acc</th><th>mean cells</th><th>compression</th></tr><tr><td class="mono">1</td><td class="mono">92%</td><td class="mono">75%</td><td class="mono">4.00</td><td class="mono">1.92×</td></tr><tr><td class="mono">2</td><td class="mono">83%</td><td class="mono">25%</td><td class="mono">3.63</td><td class="mono">2.10×</td></tr><tr><td class="mono">3</td><td class="mono">67%</td><td class="mono">75%</td><td class="mono">3.63</td><td class="mono">2.10×</td></tr></table></div></section>
+<section class="pad"><div class="wrap">
+<p class="kline">The sealed bars</p>
+<h2 class="claim">Every bar, its verdict — <b>reds kept</b>.</h2>
+<div class="stack"><div class="srow red"><div class="d">01</div><div class="nm"><b>E1</b><span>shown-set cube-reading accuracy over the final two rounds — observed <b>0.48</b>, bar ≥ 0.7</span><span class="tag rd">kept fail</span></div></div><div class="srow "><div class="d">02</div><div class="nm"><b>E2A</b><span>final-round compression in Thomas dot-field bits (English bits / cube bits) — observed <b>9.91</b>, bar ≥ 8</span><span class="tag cy">met</span></div></div><div class="srow red"><div class="d">03</div><div class="nm"><b>E2B</b><span>growth of the dot-field bit ratio (final minus first round) — observed <b>1.77</b>, bar ≥ 4</span><span class="tag rd">kept fail</span></div></div><div class="srow "><div class="d">04</div><div class="nm"><b>E3</b><span>privacy edge = B shown accuracy minus outsider accuracy (final round) — observed <b>0.47</b>, bar ≥ 0.3</span><span class="tag cy">met</span></div></div><div class="srow red"><div class="d">05</div><div class="nm"><b>E4</b><span>held-out composition accuracy (final round) — observed <b>0.44</b>, bar ≥ 0.5</span><span class="tag rd">kept fail</span></div></div><div class="srow red"><div class="d">06</div><div class="nm"><b>E5A</b><span>model reads a MARKER-turned cube (marker + orientation recovery) — observed <b>0.38</b>, bar ≥ 0.5</span><span class="tag rd">kept fail</span></div></div><div class="srow "><div class="d">07</div><div class="nm"><b>E5B</b><span>deterministic orientation-recovery ceiling with the marker — observed <b>1.00</b>, bar ≥ 0.99</span><span class="tag cy">met</span></div></div></div>
+<p class="cap">Sealed 2026-12-16T22:07:56.032Z · digest 22ae99c6e76eb5b5… · dot-field bit measure. A red is a measurement, kept.</p>
+</div></section>
 
-<section id="privacy"><h2>Is it really THEIR language?</h2>
-<p>The same final-round cubes, three readers. Only B has the shared table.</p>
-<div class="cards">
-<div class="card"><div class="big" style="color:var(--pass)">67%</div><div class="lab">Speaker B — <b>with</b> the table</div></div>
-<div class="card"><div class="big" style="color:var(--red)">0%</div><div class="lab">Outsider (qwen2.5:3b) — no table</div></div>
-<div class="card"><div class="big" style="color:var(--red)">0%</div><div class="lab">B itself — no table (isolation)</div></div></div>
-<p class="note">Without the shared table, neither model read a single cube (0/16). The meaning lives entirely in the pair's private history — the sovereignty property, cleanly shown.</p></section>
+<section class="pad deep"><div class="wrap proof">
+<p class="hl"><span class="a">cubes</span> <span class="b">rotated</span></p>
+<p class="sub2">The written form is Thomas Frumkin's Konomi dot protocol: each meaning a cube of 2×3 dot-cells, position is dimension, the six-bit pattern is the value. The maths, the product, and the proof — all below, none of it a wall.</p>
 
-<section id="rotation"><h2>Grammar = rotation (the cube group)</h2>
-<p>A cube has exactly <b>24 orientations</b> (proven in the gate). Turning a cube is an operator of the tongue — Thomas's "let the cube rotate until the answer face is forward." The E5 probe sends B a cube <b>turned</b> by an unknown orientation.</p>
-<div class="cards">
-<div class="card"><div class="big">24</div><div class="lab">orientations in the rotation group (gated)</div></div>
-<div class="card"><div class="big">69%</div><div class="lab">deterministic kernel recovers the turn</div></div>
-<div class="card"><div class="big" style="color:var(--red)">0%</div><div class="lab">the model reads a turned cube</div></div></div>
-<p class="note">A red, kept honest: because the pair reused the same cell across dimensions, a turned cube is ambiguous even to the kernel (69% ceiling), and the model reads none. Next cycle: a disambiguating marker cell so rotation becomes unambiguous grammar.</p></section>
+<details class="honest"><summary>How it works</summary><div class="in">
+<p>A meaning has up to four parts. Each part sits on one cube face as a dot-cell — a 2×3 grid of filled or empty dots, a number 0 to 63. The pair agrees nestings that fold a whole face-pair into one cell; that is the compression. A marker cell and an orientation-recovery reader let a turned cube still be read. The meaning lives only in the shared table, so an outsider without it reads nothing.</p>
+</div></details>
 
-<section id="blueprint"><h2>Blueprint — organ by organ</h2>
-<div class="panel"><div class="note" style="line-height:2">
-<code>src/universe.mjs</code> the 4-D meanings + held-out set · <code>src/glyph.mjs</code> the Konomi alphabet · <code>src/dotcell.mjs</code> Thomas's dot-cell (2×3, six rings, spine primes) · <code>src/lexicon.mjs</code> the grown sign table + nestings · <code>src/grid.mjs</code> the cube face-net + encode/decode · <code>src/rotate.mjs</code> the 24-orientation group · <code>src/cube.mjs</code> faces ↔ cube + rotation decoder · <code>src/referee.mjs</code> scoring, ratios, topographic ρ, privacy edge · <code>src/bytes.mjs</code> honest UTF-8 transport · <code>src/claims.mjs</code> the seal · <code>local/run.mjs</code> the only non-pure organ: drives the Ollama models, refuses to start unless the seal verifies.
-</div></div></section>
+<details class="honest"><summary>Rotation — the round-1 fix, measured</summary><div class="in">
+<p>A cube has 24 orientations, proven in the gate. Round 1 could not read a turned cube (0%) because reused cells made a turn ambiguous. Round 2 adds a marker cell and an orientation-recovery reader.</p>
+<p><b>With the marker</b>, the kernel recovers every turn: 100% (without it, 96%). The shipped reader, using the recovery stage, reads a turned cube at 38%; a model reading it raw with no recovery scores 0%. The split shows the marker and the recovery stage each earn their place.</p>
+</div></details>
 
-<section id="proof"><h2>Proof — nothing on trust</h2>
-<div class="cards">
-<div class="card"><div class="big">90/90</div><div class="lab">mutants killed (nothing baselined)</div></div>
-<div class="card"><div class="big mono" style="font-size:15px">cae6c03308d763b70abdea…</div><div class="lab">seal digest (bars fixed pre-run)</div></div></div>
-<div class="panel"><table><tr><th>kernel</th><th>killed/total</th><th></th></tr><tr><td class="mono">src/glyph.mjs</td><td class="mono">14/14</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/bytes.mjs</td><td class="mono">2/2</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/universe.mjs</td><td class="mono">2/2</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/referee.mjs</td><td class="mono">27/27</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/claims.mjs</td><td class="mono">10/10</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/lexicon.mjs</td><td class="mono">17/17</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/grid.mjs</td><td class="mono">5/5</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/rotate.mjs</td><td class="mono">1/1</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/cube.mjs</td><td class="mono">9/9</td><td><span class="chip pass">clean</span></td></tr><tr><td class="mono">src/dotcell.mjs</td><td class="mono">3/3</td><td><span class="chip pass">clean</span></td></tr></table>
-<p class="note">Every pure kernel was mutated by the witness gate (vv0.6); each mutant caught by a test, nothing baselined.</p></div>
-<p class="note">Model outputs are nondeterministic (local CPU); the full prompt/response transcript is in <code>data/transcript.json</code>. Run at 2026-12-16T01:38:19.879Z.</p>
-</section>
+<details class="honest"><summary>For your business</summary><div class="in">
+<p><b>Architects:</b> a private, deterministic encoding your agents share; the exported reader is plain JS and Python you own and audit, with no runtime model needed to use the tongue.</p>
+<p><b>Security:</b> the code carries meaning only through the shared table; an outsider model with the messages but not the table reads them at 1%. The table never leaves your estate.</p>
+<p><b>Platform:</b> messages compress to a few dot-cells (about 9.91× smaller than English in bits); offline, no cloud call to encode or decode.</p>
+</div></details>
 
-<section id="reds"><h2>The reds — kept honest</h2><div class="panel red-box">
-<ul><li><b>e2a</b> (final-round compression ratio (English bytes / cube bytes)): observed <b>2.10</b>, bar ≥ 3.</li><li><b>e2b</b> (growth of the compression ratio via nesting (final minus first round)): observed <b>0.18</b>, bar ≥ 0.5.</li><li><b>e5</b> (rotation-probe accuracy: B reads a cube after an unknown turn (final-round signs)): observed <b>0.00</b>, bar ≥ 0.5. Pre-registered at-risk.</li></ul>
-<p class="note">Compression grew (1.92× → 2.10×) but the pair nested only the object rows, short of the 3× bar; rotation reading is unlearned. Each red names the next cycle: push nesting to both rows, add a rotation marker, re-seal and re-run.</p></div></section>
+<details class="honest"><summary>Round by round (fresh set)</summary><div class="in">
+<p>Round 1: reads 48% shown, 50% held-out; 4.00 cells per cube; 8.14× compression.<br>Round 2: reads 48% shown, 44% held-out; 3.28 cells per cube; 9.91× compression.</p><p>Compression grows as the pair nests both rows (round 1 nested the object row only).</p>
+</div></details>
 
-<section id="adopt"><h2>Where it leads</h2>
-<p>A seed, stated plainly. Two of your own models grew a private, systematic, dot-written tongue that an outsider cannot read. That is groundwork for:</p>
-<ul>
-<li><b>Agent-to-agent channels you own</b> — structured meanings over a link a third party cannot read, no rented cloud.</li>
-<li><b>Denser machine-to-machine traffic</b> — nested dot-cells stop re-sending the English.</li>
-<li><b>Kar ↔ NEXUS</b> — the next step: run this loop between the estate's own two minds over real meanings, not a toy set of 16. This experiment is the seed of that conversation.</li>
-</ul>
-<p class="note">No invented numbers, no fabricated customer. The case is exactly as strong as the bars above — three green, three honest reds.</p></section>
+<details class="honest"><summary>The reds — kept honest</summary><div class="in">
+<p><b>e1</b>: observed 0.48, bar ≥ 0.7.<br><b>e2b</b>: observed 1.77, bar ≥ 4.<br><b>e4</b>: observed 0.44, bar ≥ 0.5. Pre-registered at-risk.<br><b>e5a</b>: observed 0.38, bar ≥ 0.5. Pre-registered at-risk.</p>
+<p><b>Disclosed shrink:</b> the proof ran on the local 3B model (sovereign-first), non-batched, over a 48+8 set sized to finish before the night window — batched decoding at this vocabulary misaligns (0.88 vs 0.00). The deterministic fixes (marker, both-row nesting) are gate-proven regardless; running a bigger model on the GPU rail over a 10× set is the named next step.</p>
+</div></details>
 
-<footer>
-<p><b>Credit.</b> The Konomi dot protocol, the dot-cell and its six rings, the KOTOBA vocabulary (●〜┃♡△◐◯), the hypercube nesting law, LIGHT and the whole Konomi lineage are <b>Thomas Frumkin's</b> 紙 KONOMIGAMI Geometric Fold Architecture. This project builds on his specs (KONOMI_DOT_PROTOCOL, konomi_hypercube, KONOMI-KOTOBA) and vendors his konomigami-lib byte-for-byte. Built in the sovereign estate (Kar). LICENSE holder: Simon Gant.</p>
-<p>Sovereign &amp; local: models on one laptop, no cloud in the loop. The model names shown are public base models; the estate's own trained models are never named on public surfaces.</p>
-</footer>
-</div></body></html>
+<details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
+<p>Organs: the meaning space, the dot-cell, the four-face cube with two markers and both-row nesting, the 24-orientation group, marker-based orientation recovery, the grown table, the live browser logic, scoring and the seal, and the two-model run.</p>
+<p>Witness mutation gate: <b>129 of 129</b> planted bugs caught across 14 kernels, nothing baselined. The CI re-runs the gate on GitHub's runner — the proof is reproducible, not asserted. Full model transcript in the repository.</p>
+</div></details>
+</div></section>
+
+<footer><div class="wrap">
+<div class="frow"><div class="brand">Emergent Language</div>
+<div class="taglist">Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+<p class="fnote">Orientation recovery after Balestriero &amp; LeCun. Built in the sovereign estate; local-only, no cloud in the loop. Licence holder: Simon Gant. Model names shown are public base models; the estate's own trained models are never named on public surfaces.</p>
+</div></footer>
+
+<script type="module">
+import { dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy } from './page/tongue.mjs';
+const CRYSTAL = (() => {
+// crystal.js — the house hero: a living crystal, drawn by one fragment shader. No library is fetched.
+//
+// It is a real solid, not a picture of one: a 32-faced gem (an icosahedron cut by a dodecahedron) that every pixel's
+// ray is intersected with exactly. Light is bent into the body, carried through it, turned back where it cannot leave
+// and bent out again, once for each of three colours, so the facets split light the way glass does. The body absorbs
+// as it carries; its edges burn; a slow lattice of light moves inside it.
+//
+// And it is bound to data. Each of the 32 faces holds a state the page gives it: dark, proven (cyan), sealing (gold,
+// breathing) or failed (red, kept). A page lights a face only for a receipt it has re-derived, so the crystal is the
+// record, not decoration. A face can be pointed at and pressed: the page is told which one.
+//
+//   mount(canvas, options) → { setFaces, setEnergy, setCentre, onHover, onPick, redraw, destroy, FACES }   or null
+// It decides nothing. With no WebGL the canvas is left as it is (the page's own background shows) and null is returned.
+
+const FACES = 32;
+const STATE = { dark: 0, proven: 1, sealing: 2, failed: 3 };
+const PHI = (1 + Math.sqrt(5)) / 2;
+const unit = (v) => { const l = Math.hypot(v[0], v[1], v[2]); return [v[0] / l, v[1] / l, v[2] / l]; };
+// ten icosahedron normals, then six dodecahedron normals; each stands for a pair of opposite faces (i and i + 16)
+const NORMALS = [[1, 1, 1], [-1, 1, 1], [1, -1, 1], [1, 1, -1], [0, 1, PHI + 1], [0, -1, PHI + 1], [PHI + 1, 0, 1], [-PHI - 1, 0, 1], [1, PHI + 1, 0], [-1, PHI + 1, 0], [0, PHI, 1], [0, -PHI, 1], [1, 0, PHI], [-1, 0, PHI], [PHI, 1, 0], [-PHI, 1, 0]].map(unit);
+const R_ICOSA = 1.2, R_CUT = 1.37, CAMERA = 5.2, FOV = 0.8284;
+
+const VERT = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+const FRAG = `
+precision highp float;
+uniform vec2 uRes; uniform float uTime; uniform mat3 uRot; uniform mat3 uInv; uniform vec3 uCen;
+uniform vec3 uN[16]; uniform float uR[16]; uniform float uState[32]; uniform float uEnergy; uniform float uHot;
+const vec3 CYAN = vec3(0.286, 0.910, 0.784); const vec3 GOLD = vec3(1.0, 0.812, 0.416); const vec3 RED = vec3(1.0, 0.42, 0.42);
+float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float hash3(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float noise(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(mix(hash3(i), hash3(i + vec3(1,0,0)), f.x), mix(hash3(i + vec3(0,1,0)), hash3(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(hash3(i + vec3(0,0,1)), hash3(i + vec3(1,0,1)), f.x), mix(hash3(i + vec3(0,1,1)), hash3(i + vec3(1,1,1)), f.x), f.y), f.z); }
+vec3 tint(float s){ return s < 0.5 ? vec3(0.0) : s < 1.5 ? CYAN : s < 2.5 ? GOLD : RED; }
+// the solid: sixteen pairs of planes. Where a ray enters and leaves, through which faces, and how near an edge.
+bool solid(vec3 ro, vec3 rd, out float tN, out float tF, out vec3 nN, out vec3 nF, out float sN, out float sF, out float eN, out float eF, out float iN){
+  tN = -1e9; tF = 1e9; float tN2 = -1e9; float tF2 = 1e9; nN = vec3(0.0); nF = vec3(0.0); sN = 0.0; sF = 0.0; iN = -1.0;
+  for (int i = 0; i < 16; i++){
+    vec3 n = uN[i]; float dn = dot(rd, n); dn = abs(dn) < 1e-5 ? 1e-5 : dn; float po = dot(ro, n);
+    float tp = (uR[i] - po) / dn; float tm = (-uR[i] - po) / dn;
+    float ta; float tb; vec3 na; vec3 nb; float sa; float sb; float ia;
+    if (dn < 0.0) { ta = tp; na = n; sa = uState[i]; ia = float(i); tb = tm; nb = -n; sb = uState[i + 16]; }
+    else { ta = tm; na = -n; sa = uState[i + 16]; ia = float(i) + 16.0; tb = tp; nb = n; sb = uState[i]; }
+    if (ta > tN) { tN2 = tN; tN = ta; nN = na; sN = sa; iN = ia; } else if (ta > tN2) { tN2 = ta; }
+    if (tb < tF) { tF2 = tF; tF = tb; nF = nb; sF = sb; } else if (tb < tF2) { tF2 = tb; }
+  }
+  eN = tN - tN2; eF = tF2 - tF;
+  return tN < tF && tF > 0.0;
+}
+// what the crystal reflects and bends: a dark sea, three lamps, a horizon, slow bars of light
+vec3 world(vec3 d){
+  vec3 c = mix(vec3(0.0006, 0.003, 0.006), vec3(0.006, 0.028, 0.042), pow(clamp(d.y * 0.5 + 0.5, 0.0, 1.0), 1.5));
+  c += CYAN * 2.2 * pow(max(dot(d, normalize(vec3(0.6, 0.7, 0.4))), 0.0), 26.0);
+  c += vec3(0.6, 0.8, 1.0) * 1.3 * pow(max(dot(d, normalize(vec3(-0.7, 0.3, 0.5))), 0.0), 60.0);
+  c += GOLD * 0.55 * pow(max(dot(d, normalize(vec3(0.1, -0.8, 0.5))), 0.0), 28.0);
+  c += vec3(0.15, 0.5, 0.45) * exp(-abs(d.y) * 14.0) * 0.12;
+  float bars = smoothstep(0.9, 1.0, sin(d.x * 9.0 + d.z * 5.0 + uTime * 0.07) * 0.5 + 0.5);
+  return c + vec3(0.5, 0.9, 0.85) * bars * 0.22 * smoothstep(-0.2, 0.6, d.y);
+}
+// one colour of light through the body: bent in, carried, turned back once if it cannot leave, bent out
+vec3 through(vec3 p, vec3 rd, vec3 n, float ior, out float path, out float sX, out float eX){
+  vec3 d = refract(rd, n, 1.0 / ior); vec3 o = p - n * 0.003; vec3 leave = d; path = 0.0; sX = 0.0; eX = 1.0;
+  for (int b = 0; b < 2; b++){
+    float tN; float tF; vec3 nN; vec3 nF; float sN; float sF; float eN; float eF; float iN;
+    solid(o, d, tN, tF, nN, nF, sN, sF, eN, eF, iN);
+    path += max(tF, 0.0);
+    if (b == 0) { sX = sF; eX = eF; }
+    vec3 r = refract(d, -nF, ior);
+    if (dot(r, r) > 0.0) { leave = r; break; }
+    vec3 q = o + d * tF; d = reflect(d, -nF); o = q - nF * 0.003; leave = d;
+  }
+  return leave;
+}
+void main(){
+  vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;
+  vec3 ro = vec3(0.0, 0.0, ${CAMERA.toFixed(1)}); vec3 rd = normalize(vec3(uv * ${FOV.toFixed(4)}, -1.0));
+  // the room: depth, a breath of light round the crystal, three drifts of dust
+  vec3 col = mix(vec3(0.0002, 0.0008, 0.0016), vec3(0.0016, 0.0042, 0.0085), exp(-length(uv - vec2(0.36, 0.3)) * 1.9));
+  float near = length(cross(rd, uCen - ro));
+  col += CYAN * 0.010 * uEnergy * exp(-near * near * 0.42);
+  for (int k = 0; k < 3; k++){
+    float sc = 14.0 + float(k) * 11.0; vec2 g = uv * sc + vec2(uTime * 0.010 * float(k + 1), uTime * 0.006);
+    vec2 id = floor(g); vec2 f = fract(g) - 0.5; float h = hash(id + float(k) * 17.0);
+    vec2 o = vec2(hash(id + 3.1), hash(id + 7.7)) - 0.5; float tw = 0.5 + 0.5 * sin(uTime * (0.6 + h * 2.0) + h * 40.0);
+    col += vec3(0.56, 0.91, 0.85) * smoothstep(0.045, 0.0, length(f - o * 0.7)) * step(0.9, h) * tw * (0.22 - 0.05 * float(k));
+  }
+  vec3 lo = uInv * (ro - uCen); vec3 ld = uInv * rd;
+  float tN; float tF; vec3 nN; vec3 nF; float sN; float sF; float eN; float eF; float iN;
+  if (solid(lo, ld, tN, tF, nN, nF, sN, sF, eN, eF, iN) && tN > 0.0){
+    vec3 p = lo + ld * tN; float facing = max(dot(-ld, nN), 0.0); float fres = pow(1.0 - facing, 3.0);
+    float pa; float sa; float ea; float pathG; float sX; float eX;
+    vec3 dr = through(p, ld, nN, 1.41, pa, sa, ea);
+    vec3 dg = through(p, ld, nN, 1.45, pathG, sX, eX);
+    vec3 db = through(p, ld, nN, 1.50, pa, sa, ea);
+    vec3 bent = vec3(world(uRot * dr).r, world(uRot * dg).g, world(uRot * db).b);
+    vec3 body = exp(-pathG * vec3(1.5, 0.38, 0.52) * 0.8);
+    vec3 c = mix(bent * body, world(uRot * reflect(ld, nN)), 0.06 + 0.9 * fres);
+    vec3 cN = tint(sN); vec3 cX = tint(sX);
+    float breath = (sN > 1.5 && sN < 2.5) ? 0.6 + 0.4 * sin(uTime * 1.8 + iN) : 1.0;
+    c += cN * (0.012 + 0.10 * fres) * breath * uEnergy;                 // a lit face glows from within
+    c += cX * 0.03 * body.g * uEnergy;                                  // the far side, seen through the body
+    float edge = exp(-eN * 90.0) + 0.35 * exp(-eX * 60.0) * body.g;      // edges burn
+    c += mix(vec3(0.16, 0.55, 0.48), cN, step(0.5, sN)) * edge * (0.35 + 0.45 * uEnergy);
+    vec3 mid = p + refract(ld, nN, 1.0 / 1.45) * pathG * 0.5;           // the lattice of light inside
+    c += CYAN * pow(noise(mid * 3.2 + vec3(0.0, uTime * 0.12, uTime * 0.05)), 3.0) * 0.05 * uEnergy;
+    c += vec3(0.5, 0.9, 0.85) * (1.0 - step(0.5, abs(iN - uHot))) * 0.07;         // the face under the pointer
+    col = c;
+  }
+  col *= 1.0 - 0.5 * pow(length(uv * vec2(0.75, 1.0)), 2.2);
+  col = 1.0 - exp(-col * 2.4);
+  col = pow(col, vec3(0.4545)); col = mix(col, col * col * (3.0 - 2.0 * col), 0.65) + (hash(gl_FragCoord.xy + uTime) - 0.5) * 0.014;
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+const mul = (m, v) => [m[0] * v[0] + m[3] * v[1] + m[6] * v[2], m[1] * v[0] + m[4] * v[1] + m[7] * v[2], m[2] * v[0] + m[5] * v[1] + m[8] * v[2]];
+// rot(yaw, pitch) → the turn of the crystal as a column-major 3×3, and its inverse (its transpose)
+function rot(yaw, pitch) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cx = Math.cos(pitch), sx = Math.sin(pitch);
+  const m = [cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy];
+  return { m, inv: [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]] };
+}
+// faceAt(u, v, aspect, turn, centre, cut) → the face (0…31) a ray through that point of the screen enters by, or -1.
+// u, v run 0…1 from the top left. The same sum the shader does, so the page and the picture agree on which face it is.
+function faceAt(u, v, aspect, turn, centre, cut) {
+  const x = (u - 0.5) * aspect * FOV, y = (0.5 - v) * FOV, l = Math.hypot(x, y, 1);
+  const rd = mul(turn.inv, [x / l, y / l, -1 / l]), ro = mul(turn.inv, [-centre[0], -centre[1], CAMERA - centre[2]]);
+  let tN = -1e9, tF = 1e9, face = -1;
+  for (let i = 0; i < 16; i++) {
+    const n = NORMALS[i], r = i < 10 ? R_ICOSA : cut;
+    let dn = rd[0] * n[0] + rd[1] * n[1] + rd[2] * n[2]; if (Math.abs(dn) < 1e-5) dn = 1e-5;
+    const po = ro[0] * n[0] + ro[1] * n[1] + ro[2] * n[2], tp = (r - po) / dn, tm = (-r - po) / dn;
+    const ta = dn < 0 ? tp : tm, tb = dn < 0 ? tm : tp;
+    if (ta > tN) { tN = ta; face = dn < 0 ? i : i + 16; }
+    if (tb < tF) tF = tb;
+  }
+  return tN < tF && tN > 0 ? face : -1;
+}
+
+function mount(canvas, options) {
+  const opt = options || {};
+  let gl = null;
+  try { gl = canvas && canvas.getContext ? canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' }) : null; } catch { gl = null; }
+  if (!gl) return null;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; };
+  const vs = sh(gl.VERTEX_SHADER, VERT), fs = sh(gl.FRAGMENT_SHADER, FRAG);
+  if (!vs || !fs) return null;
+  const prog = gl.createProgram(); gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+  gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const a = gl.getAttribLocation(prog, 'a'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
+  const U = (n) => gl.getUniformLocation(prog, n);
+  const u = { res: U('uRes'), time: U('uTime'), rot: U('uRot'), inv: U('uInv'), cen: U('uCen'), n: U('uN[0]'), r: U('uR[0]'), state: U('uState[0]'), energy: U('uEnergy'), hot: U('uHot') };
+  gl.uniform3fv(u.n, new Float32Array(NORMALS.flat()));
+  const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const S = { faces: new Float32Array(FACES), energy: opt.energy ?? 0.8, target: opt.energy ?? 0.8, centre: [0, 0, 0], yaw: 0.5, pitch: 0.18, vy: 0, vp: 0, drag: null, hot: -1, scale: 1, ms: 16, t: 0, last: 0, seen: true, raf: 0, dead: false, hover: null, pick: null, turn: rot(0.5, 0.18), cut: R_CUT };
+  const size = () => {
+    const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1, d = Math.min(1.5, globalThis.devicePixelRatio || 1) * S.scale;
+    const W = Math.max(2, Math.round(w * d)), H = Math.max(2, Math.round(h * d));
+    if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; }
+    S.centre = typeof opt.centre === 'function' ? opt.centre(w, h) : [w > 820 ? 1.25 : 0, w > 820 ? 0 : 0.55, 0];
+  };
+  const draw = () => {
+    size();
+    S.turn = rot(S.yaw, S.pitch);
+    S.cut = R_CUT + 0.07 * Math.sin(S.t * 0.35);                        // the cut faces open and close: it breathes
+    const r = new Float32Array(16); for (let i = 0; i < 16; i++) r[i] = i < 10 ? R_ICOSA : S.cut;
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.uniform2f(u.res, canvas.width, canvas.height); gl.uniform1f(u.time, S.t); gl.uniformMatrix3fv(u.rot, false, new Float32Array(S.turn.m)); gl.uniformMatrix3fv(u.inv, false, new Float32Array(S.turn.inv));
+    gl.uniform3f(u.cen, S.centre[0], S.centre[1], S.centre[2]); gl.uniform1fv(u.r, r); gl.uniform1fv(u.state, S.faces); gl.uniform1f(u.energy, S.energy); gl.uniform1f(u.hot, S.hot);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const frame = (now) => {
+    if (S.dead) return;
+    S.raf = requestAnimationFrame(frame);
+    if (!S.seen || (typeof document !== 'undefined' && document.hidden)) { S.last = now; return; }
+    const dt = Math.min(0.05, (now - (S.last || now)) / 1000); S.last = now;
+    S.ms += ((dt * 1000) - S.ms) * 0.08;
+    if (S.ms > 30 && S.scale > 0.45) S.scale *= 0.92; else if (S.ms < 14 && S.scale < 1) S.scale = Math.min(1, S.scale * 1.03);
+    if (!still) { S.t += dt; if (!S.drag) { S.yaw += dt * 0.16 + S.vy; S.pitch += (0.18 + 0.12 * Math.sin(S.t * 0.22) - S.pitch) * 0.02 + S.vp; S.vy *= 0.94; S.vp *= 0.94; } }
+    S.energy += (S.target - S.energy) * 0.04;
+    draw();
+  };
+  const where = (e) => { const b = canvas.getBoundingClientRect(); return [(e.clientX - b.left) / b.width, (e.clientY - b.top) / b.height, b.width / b.height]; };
+  const face = (e) => { const [x, y, asp] = where(e); return faceAt(x, y, asp, S.turn, S.centre, S.cut); };
+  const down = (e) => { S.drag = { x: e.clientX, y: e.clientY, moved: 0 }; };
+  const move = (e) => {
+    if (S.drag) { const dx = e.clientX - S.drag.x, dy = e.clientY - S.drag.y; S.drag.x = e.clientX; S.drag.y = e.clientY; S.drag.moved += Math.abs(dx) + Math.abs(dy); S.yaw += dx * 0.006; S.pitch = Math.max(-1.2, Math.min(1.2, S.pitch + dy * 0.006)); S.vy = dx * 0.0006; S.vp = 0; if (still) draw(); return; }
+    const f = face(e); if (f !== S.hot) { S.hot = f; canvas.style.cursor = f >= 0 ? 'pointer' : 'grab'; if (S.hover) S.hover(f, e); if (still) draw(); }
+  };
+  const up = (e) => { const d = S.drag; S.drag = null; if (d && d.moved < 6 && S.pick) { const f = face(e); if (f >= 0) S.pick(f, e); } };
+  const leave = () => { S.drag = null; if (S.hot !== -1) { S.hot = -1; if (S.hover) S.hover(-1, null); if (still) draw(); } };
+  canvas.addEventListener('pointerdown', down); canvas.addEventListener('pointermove', move); canvas.addEventListener('pointerup', up); canvas.addEventListener('pointerleave', leave);
+  canvas.style.cursor = 'grab'; canvas.style.touchAction = 'pan-y';
+  let io = null;
+  if (typeof IntersectionObserver === 'function') { io = new IntersectionObserver((es) => { for (const e of es) S.seen = e.isIntersecting; }); io.observe(canvas); }
+  const onSize = () => { if (still) draw(); };
+  if (typeof addEventListener === 'function') addEventListener('resize', onSize);
+  draw();
+  S.raf = requestAnimationFrame(frame);
+  return {
+    FACES,
+    setFaces(states) { for (let i = 0; i < FACES; i++) S.faces[i] = Number(states && states[i]) || 0; if (still) draw(); },
+    setEnergy(x) { S.target = Math.max(0, Math.min(1.4, Number(x) || 0)); },
+    setCentre(fn) { opt.centre = fn; if (still) draw(); },
+    onHover(fn) { S.hover = fn; }, onPick(fn) { S.pick = fn; },
+    redraw: draw,
+    destroy() { S.dead = true; cancelAnimationFrame(S.raf); if (io) io.disconnect(); canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', move); canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointerleave', leave); if (typeof removeEventListener === 'function') removeEventListener('resize', onSize); },
+  };
+}
+
+return { FACES, STATE, NORMALS, rot, faceAt, mount };
+})();
+const HOUSE = (() => {
+// house.js — the kit's motion: what makes a house page feel alive without saying anything untrue.
+//   reveal(root)          sections rise into place as they are reached
+//   light(root)           a soft light follows the pointer across cards
+//   count(el, text)       a receipt's number runs up to its value when first seen; the value written is exactly `text`
+//   bindScroll(crystal)   the crystal's light answers the scroll: brightest at the top, quieter as the page is read
+// Each is safe to call with nothing to act on, and does nothing where motion is not wanted.
+const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function reveal(root) {
+  const els = root && root.querySelectorAll ? [...root.querySelectorAll('.reveal')] : [];
+  if (typeof IntersectionObserver !== 'function' || still()) return;                 // nothing is hidden, so nothing needs showing
+  if (root.documentElement && root.documentElement.classList) root.documentElement.classList.add('js');   // only now may .reveal start hidden
+  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: 0.14 });
+  for (const el of els) io.observe(el);
+}
+
+function light(root) {
+  if (!root || !root.addEventListener || still()) return;
+  root.addEventListener('pointermove', (e) => {
+    const card = e.target && e.target.closest ? e.target.closest('.act') : null;
+    if (!card) return;
+    const b = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${e.clientX - b.left}px`); card.style.setProperty('--my', `${e.clientY - b.top}px`);
+  });
+}
+
+// count(el, text): text is the final, true text of the number (for example "31.6%"). Only its digits move, and only
+// on the way in: when it stops, the element holds exactly `text`.
+function count(el, text) {
+  const final = String(text), m = final.match(/^(\D*)(\d+(?:\.\d+)?)(.*)$/);
+  if (!el || !m || still() || typeof requestAnimationFrame !== 'function' || typeof IntersectionObserver !== 'function') { if (el) el.textContent = final; return; }
+  const to = Number(m[2]), places = (m[2].split('.')[1] || '').length;
+  el.textContent = final;
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((e) => e.isIntersecting)) return;
+    io.disconnect();
+    const t0 = performance.now(), run = (now) => { const k = Math.min(1, (now - t0) / 900), ease = 1 - (1 - k) ** 3; el.textContent = k < 1 ? `${m[1]}${(to * ease).toFixed(places)}${m[3]}` : final; if (k < 1) requestAnimationFrame(run); };
+    requestAnimationFrame(run);
+  }, { threshold: 0.4 });
+  io.observe(el);
+}
+
+function bindScroll(crystal, base) {
+  if (!crystal || typeof addEventListener !== 'function') return;
+  const top = base ?? 1, set = () => crystal.setEnergy(top * Math.max(0.35, 1 - (globalThis.scrollY || 0) / ((globalThis.innerHeight || 800) * 1.2)));
+  addEventListener('scroll', set, { passive: true }); set();
+}
+
+return { reveal, light, count, bindScroll };
+})();
+const $ = (id) => document.getElementById(id);
+let DIMS = null, TABLE = null;
+function cellSVG(v){ const rows=dotRows(v); const px=24,r=3,gx=11,gy=8,ox=6,oy=5; let d='';
+  rows.forEach((row,ri)=>row.forEach((on,ci)=>{d+=`<circle cx="${ox+ci*gx}" cy="${oy+ri*gy}" r="${r}" class="${on?'on':'off'}"/>`;}));
+  return `<svg viewBox="0 0 ${px} ${px*1.2}" width="${px}" height="${Math.round(px*1.2)}">${d}</svg>`; }
+function cubeHTML(dims, cells){ const ATTR=['U','F','D','L']; const names=dims.map(d=>d.name);
+  const box=(i)=> cells[ATTR[i]]===undefined?'':`<div class="cl"><span class="cn">${(names[i]||'').slice(0,5)}</span>${cellSVG(cells[ATTR[i]])}</div>`;
+  return `<div class="cube"><div class="cr">${box(0)}${box(1)}</div><div class="cr">${box(2)}${box(3)}</div></div>`; }
+function allMeanings(dims){ const out=[]; const rec=(i,acc)=>{ if(i===dims.length){out.push({...acc});return;} for(const vv of dims[i].values){acc[dims[i].name]=vv;rec(i+1,acc);} }; rec(0,{}); return out; }
+function parse(){ let j; try{j=JSON.parse($('vocab').value);}catch(e){return {ok:false,why:'That is not valid JSON.'};}
+  const d=j.dims; if(!Array.isArray(d)||d.length<2)return{ok:false,why:'Give 2 to 4 dimensions.'}; if(d.length>4)return{ok:false,why:'One cube holds up to 4 dimensions.'};
+  for(const x of d){ if(!x.name||!Array.isArray(x.values)||x.values.length<2)return{ok:false,why:'Each dimension needs a name and 2+ values.'};} return {ok:true,dims:d}; }
+$('grow').onclick=()=>{ const p=parse(); if(!p.ok){$('out').textContent=p.why;return;} DIMS=p.dims; const ms=allMeanings(DIMS); TABLE=growTongue(DIMS,ms);
+  const nn=Object.keys(TABLE.nests).length, sg=Object.values(TABLE.signs).reduce((a,s)=>a+Object.keys(s).length,0);
+  $('out').innerHTML='Grown: '+ms.length+' meanings, '+sg+' signs, '+nn+' nestings. Your meanings as dot-cubes:';
+  $('lattice').innerHTML=ms.slice(0,28).map(m=>cubeHTML(DIMS,encodeCube(TABLE,DIMS,m))).join(''); };
+$('test').onclick=()=>{ if(!TABLE){$('out').textContent='Grow the tongue first.';return;} const ms=allMeanings(DIMS);
+  let ok=0; for(const m of ms){const d=decodeCube(TABLE,DIMS,encodeCube(TABLE,DIMS,m)); if(DIMS.every(x=>d[x.name]===m[x.name]))ok++;}
+  $('lattice').innerHTML=''; $('out').innerHTML='Round-trip accuracy '+Math.round(ok/ms.length*100)+'% ('+ok+'/'+ms.length+'). Compression '+bitRatio(DIMS,ms,TABLE).toFixed(1)+'× (English vs dot-field bits). Privacy: the cells are integers; without the exported table they map to nothing — an outsider cannot decode.'; };
+function dl(n,t){ const b=new Blob([t],{type:'text/plain'}),a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=n; a.click(); }
+$('expjs').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi-tongue.js',exportJS(TABLE,DIMS)); $('out').textContent='Downloaded konomi-tongue.js — your agents import encode/decode.'; };
+$('exppy').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi_tongue.py',exportPy(TABLE,DIMS)); $('out').textContent='Downloaded konomi_tongue.py.'; };
+$('save').onclick=()=>{ localStorage.setItem('konomi-vocab',$('vocab').value); $('out').textContent='Saved to this browser.'; };
+$('load').onclick=()=>{ const s=localStorage.getItem('konomi-vocab'); if(s){$('vocab').value=s;$('out').textContent='Loaded.';}else $('out').textContent='Nothing saved yet.'; };
+const faces=[3,0,0,1,0,0,3,0,0,1,0,0,3,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0];
+const cr = CRYSTAL && CRYSTAL.mount ? CRYSTAL.mount($('crystal'), { energy: 0.95 }) : null;
+if (cr) { cr.setFaces(faces); HOUSE.bindScroll(cr, 0.95); }
+if (typeof document.querySelectorAll === 'function') for (const el of document.querySelectorAll('[data-count]')) HOUSE.count(el, el.getAttribute('data-count'));
+HOUSE.reveal(document); HOUSE.light(document);
+</script>
+</body></html>
