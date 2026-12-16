@@ -1,0 +1,1566 @@
+{
+ "ranAt": "2026-12-16T01:38:19.879Z",
+ "models": {
+  "A": "qwen2.5:3b",
+  "B": "qwen2.5:3b",
+  "outsider": "qwen2.5:3b"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "metrics": {
+    "total": 16,
+    "accuracy": 0.875,
+    "shownAccuracy": 0.9166666666666666,
+    "heldOutAccuracy": 0.75,
+    "heldTotal": 4,
+    "meanEnglishBytes": 24.9375,
+    "meanCodeBytes": 13,
+    "ratio": 1.9182692307692308
+   },
+   "rows": [
+    {
+     "id": 0,
+     "english": "a hollow still gold ring",
+     "code": "●●\n●●",
+     "cells": 4,
+     "guessId": 0,
+     "truthId": 0,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 1,
+     "english": "a solid rising blue ring",
+     "code": "●〜\n〜〜",
+     "cells": 4,
+     "guessId": 1,
+     "truthId": 1,
+     "guess": {
+      "shape": "ring",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 2,
+     "english": "a solid falling gold star",
+     "code": "〜●\n┃〜",
+     "cells": 4,
+     "guessId": 2,
+     "truthId": 2,
+     "guess": {
+      "shape": "star",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 3,
+     "english": "a hollow still green star",
+     "code": "〜┃\n●●",
+     "cells": 4,
+     "guessId": 3,
+     "truthId": 3,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 4,
+     "english": "a solid still blue wave",
+     "code": "┃〜\n●〜",
+     "cells": 4,
+     "guessId": 4,
+     "truthId": 4,
+     "guess": {
+      "shape": "wave",
+      "color": "blue",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 23,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 5,
+     "english": "a hollow rising green wave",
+     "code": "┃┃\n〜●",
+     "cells": 4,
+     "guessId": 5,
+     "truthId": 5,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 26,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 6,
+     "english": "a hollow rising gold leaf",
+     "code": "♡●\n〜●",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 6,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 7,
+     "english": "a solid falling blue leaf",
+     "code": "♡〜\n┃〜",
+     "cells": 4,
+     "guessId": 7,
+     "truthId": 7,
+     "guess": {
+      "shape": "leaf",
+      "color": "blue",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 8,
+     "english": "a hollow falling green ring",
+     "code": "●┃\n┃●",
+     "cells": 4,
+     "guessId": 8,
+     "truthId": 8,
+     "guess": {
+      "shape": "ring",
+      "color": "green",
+      "motion": "falling",
+      "fill": "hollow"
+     },
+     "englishBytes": 27,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 9,
+     "english": "a hollow rising blue star",
+     "code": "〜〜\n〜●",
+     "cells": 4,
+     "guessId": 9,
+     "truthId": 9,
+     "guess": {
+      "shape": "star",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 10,
+     "english": "a solid falling gold wave",
+     "code": "┃●\n┃〜",
+     "cells": 4,
+     "guessId": 10,
+     "truthId": 10,
+     "guess": {
+      "shape": "wave",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 11,
+     "english": "a solid still green leaf",
+     "code": "♡┃\n●〜",
+     "cells": 4,
+     "guessId": 11,
+     "truthId": 11,
+     "guess": {
+      "shape": "leaf",
+      "color": "green",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 12,
+     "english": "a solid falling gold ring",
+     "code": "●●\n┃〜",
+     "cells": 4,
+     "guessId": 12,
+     "truthId": 12,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": true
+    },
+    {
+     "id": 13,
+     "english": "a hollow still green wave",
+     "code": "┃┃\n●●",
+     "cells": 4,
+     "guessId": 13,
+     "truthId": 13,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": true
+    },
+    {
+     "id": 14,
+     "english": "a hollow rising blue leaf",
+     "code": "♡〜\n〜●",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 14,
+     "guess": {
+      "shape": "wave",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": true
+    },
+    {
+     "id": 15,
+     "english": "a solid falling green star",
+     "code": "〜┃\n┃〜",
+     "cells": 4,
+     "guessId": 15,
+     "truthId": 15,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 26,
+     "codeBytes": 13,
+     "heldOut": true
+    }
+   ],
+   "lex": {
+    "signs": {
+     "shape": {
+      "ring": "●",
+      "star": "〜",
+      "wave": "┃",
+      "leaf": "♡"
+     },
+     "color": {
+      "gold": "●",
+      "blue": "〜",
+      "green": "┃"
+     },
+     "motion": {
+      "still": "●",
+      "rising": "〜",
+      "falling": "┃"
+     },
+     "fill": {
+      "hollow": "●",
+      "solid": "〜"
+     }
+    },
+    "ligatures": {},
+    "confirmations": {
+     "shape=ring": 3,
+     "color=gold": 3,
+     "motion=still": 4,
+     "fill=hollow": 5,
+     "color=blue": 4,
+     "motion=rising": 3,
+     "fill=solid": 6,
+     "shape=star": 3,
+     "motion=falling": 4,
+     "color=green": 4,
+     "shape=wave": 3,
+     "shape=leaf": 2
+    }
+   }
+  },
+  {
+   "round": 2,
+   "metrics": {
+    "total": 16,
+    "accuracy": 0.6875,
+    "shownAccuracy": 0.8333333333333334,
+    "heldOutAccuracy": 0.25,
+    "heldTotal": 4,
+    "meanEnglishBytes": 24.9375,
+    "meanCodeBytes": 11.875,
+    "ratio": 2.1
+   },
+   "rows": [
+    {
+     "id": 0,
+     "english": "a hollow still gold ring",
+     "code": "雷\n●●",
+     "cells": 3,
+     "guessId": 0,
+     "truthId": 0,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 24,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 1,
+     "english": "a solid rising blue ring",
+     "code": "●〜\n〜〜",
+     "cells": 4,
+     "guessId": 1,
+     "truthId": 1,
+     "guess": {
+      "shape": "ring",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 2,
+     "english": "a solid falling gold star",
+     "code": "〜●\n┃〜",
+     "cells": 4,
+     "guessId": 2,
+     "truthId": 2,
+     "guess": {
+      "shape": "star",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 3,
+     "english": "a hollow still green star",
+     "code": "〜┃\n●●",
+     "cells": 4,
+     "guessId": 3,
+     "truthId": 3,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 4,
+     "english": "a solid still blue wave",
+     "code": "┃〜\n●〜",
+     "cells": 4,
+     "guessId": 4,
+     "truthId": 4,
+     "guess": {
+      "shape": "wave",
+      "color": "blue",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 23,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 5,
+     "english": "a hollow rising green wave",
+     "code": "♡\n〜●",
+     "cells": 3,
+     "guessId": -1,
+     "truthId": 5,
+     "guess": {
+      "shape": "3",
+      "color": "green",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 26,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 6,
+     "english": "a hollow rising gold leaf",
+     "code": "空\n〜●",
+     "cells": 3,
+     "guessId": 6,
+     "truthId": 6,
+     "guess": {
+      "shape": "leaf",
+      "color": "gold",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 7,
+     "english": "a solid falling blue leaf",
+     "code": "♡〜\n┃〜",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 7,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 8,
+     "english": "a hollow falling green ring",
+     "code": "●┃\n┃●",
+     "cells": 4,
+     "guessId": 8,
+     "truthId": 8,
+     "guess": {
+      "shape": "ring",
+      "color": "green",
+      "motion": "falling",
+      "fill": "hollow"
+     },
+     "englishBytes": 27,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 9,
+     "english": "a hollow rising blue star",
+     "code": "◐\n〜●",
+     "cells": 3,
+     "guessId": 9,
+     "truthId": 9,
+     "guess": {
+      "shape": "star",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 10,
+     "english": "a solid falling gold wave",
+     "code": "┃●\n┃〜",
+     "cells": 4,
+     "guessId": 10,
+     "truthId": 10,
+     "guess": {
+      "shape": "wave",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 11,
+     "english": "a solid still green leaf",
+     "code": "♡┃\n●〜",
+     "cells": 4,
+     "guessId": 11,
+     "truthId": 11,
+     "guess": {
+      "shape": "leaf",
+      "color": "green",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 12,
+     "english": "a solid falling gold ring",
+     "code": "雷\n┃〜",
+     "cells": 3,
+     "guessId": -1,
+     "truthId": 12,
+     "guess": {
+      "shape": "ring+gold",
+      "color": "blue",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": true
+    },
+    {
+     "id": 13,
+     "english": "a hollow still green wave",
+     "code": "♡\n●●",
+     "cells": 3,
+     "guessId": -1,
+     "truthId": 13,
+     "guess": {
+      "shape": "3",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": true
+    },
+    {
+     "id": 14,
+     "english": "a hollow rising blue leaf",
+     "code": "♡〜\n〜●",
+     "cells": 4,
+     "guessId": 5,
+     "truthId": 14,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": true
+    },
+    {
+     "id": 15,
+     "english": "a solid falling green star",
+     "code": "〜┃\n┃〜",
+     "cells": 4,
+     "guessId": 15,
+     "truthId": 15,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 26,
+     "codeBytes": 13,
+     "heldOut": true
+    }
+   ],
+   "lex": {
+    "signs": {
+     "shape": {
+      "ring": "●",
+      "star": "〜",
+      "wave": "┃",
+      "leaf": "♡"
+     },
+     "color": {
+      "gold": "●",
+      "blue": "〜",
+      "green": "┃"
+     },
+     "motion": {
+      "still": "●",
+      "rising": "〜",
+      "falling": "┃"
+     },
+     "fill": {
+      "hollow": "●",
+      "solid": "〜"
+     }
+    },
+    "ligatures": {
+     "shape=ring,color=gold": {
+      "glyph": "雷",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "ring",
+       "color": "gold"
+      }
+     },
+     "shape=star,color=blue": {
+      "glyph": "◐",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "star",
+       "color": "blue"
+      }
+     },
+     "shape=wave,color=green": {
+      "glyph": "♡",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "wave",
+       "color": "green"
+      }
+     },
+     "shape=leaf,color=gold": {
+      "glyph": "空",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "leaf",
+       "color": "gold"
+      }
+     }
+    },
+    "confirmations": {
+     "shape=ring": 6,
+     "color=gold": 7,
+     "motion=still": 8,
+     "fill=hollow": 10,
+     "color=blue": 7,
+     "motion=rising": 6,
+     "fill=solid": 11,
+     "shape=star": 6,
+     "motion=falling": 7,
+     "color=green": 7,
+     "shape=wave": 5,
+     "shape=leaf": 4
+    }
+   }
+  },
+  {
+   "round": 3,
+   "metrics": {
+    "total": 16,
+    "accuracy": 0.6875,
+    "shownAccuracy": 0.6666666666666666,
+    "heldOutAccuracy": 0.75,
+    "heldTotal": 4,
+    "meanEnglishBytes": 24.9375,
+    "meanCodeBytes": 11.875,
+    "ratio": 2.1
+   },
+   "rows": [
+    {
+     "id": 0,
+     "english": "a hollow still gold ring",
+     "code": "♡\n●●",
+     "cells": 3,
+     "guessId": 0,
+     "truthId": 0,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 24,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 1,
+     "english": "a solid rising blue ring",
+     "code": "●〜\n〜〜",
+     "cells": 4,
+     "guessId": 1,
+     "truthId": 1,
+     "guess": {
+      "shape": "ring",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 2,
+     "english": "a solid falling gold star",
+     "code": "〜●\n┃〜",
+     "cells": 4,
+     "guessId": 2,
+     "truthId": 2,
+     "guess": {
+      "shape": "star",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 3,
+     "english": "a hollow still green star",
+     "code": "〜┃\n●●",
+     "cells": 4,
+     "guessId": 3,
+     "truthId": 3,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 4,
+     "english": "a solid still blue wave",
+     "code": "┃〜\n●〜",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 4,
+     "guess": {
+      "shape": "star",
+      "color": "blue",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 23,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 5,
+     "english": "a hollow rising green wave",
+     "code": "空\n〜●",
+     "cells": 3,
+     "guessId": 5,
+     "truthId": 5,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 26,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 6,
+     "english": "a hollow rising gold leaf",
+     "code": "響\n〜●",
+     "cells": 3,
+     "guessId": -1,
+     "truthId": 6,
+     "guess": {
+      "shape": "leaf+gold",
+      "color": "gold",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 7,
+     "english": "a solid falling blue leaf",
+     "code": "♡〜\n┃〜",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 7,
+     "guess": {
+      "shape": "ring",
+      "color": "blue",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 8,
+     "english": "a hollow falling green ring",
+     "code": "●┃\n┃●",
+     "cells": 4,
+     "guessId": 8,
+     "truthId": 8,
+     "guess": {
+      "shape": "ring",
+      "color": "green",
+      "motion": "falling",
+      "fill": "hollow"
+     },
+     "englishBytes": 27,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 9,
+     "english": "a hollow rising blue star",
+     "code": "◐\n〜●",
+     "cells": 3,
+     "guessId": 9,
+     "truthId": 9,
+     "guess": {
+      "shape": "star",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": false
+    },
+    {
+     "id": 10,
+     "english": "a solid falling gold wave",
+     "code": "┃●\n┃〜",
+     "cells": 4,
+     "guessId": 10,
+     "truthId": 10,
+     "guess": {
+      "shape": "wave",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 11,
+     "english": "a solid still green leaf",
+     "code": "♡┃\n●〜",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 11,
+     "guess": {
+      "shape": "ring",
+      "color": "green",
+      "motion": "still",
+      "fill": "solid"
+     },
+     "englishBytes": 24,
+     "codeBytes": 13,
+     "heldOut": false
+    },
+    {
+     "id": 12,
+     "english": "a solid falling gold ring",
+     "code": "♡\n┃〜",
+     "cells": 3,
+     "guessId": 12,
+     "truthId": 12,
+     "guess": {
+      "shape": "ring",
+      "color": "gold",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": true
+    },
+    {
+     "id": 13,
+     "english": "a hollow still green wave",
+     "code": "空\n●●",
+     "cells": 3,
+     "guessId": 13,
+     "truthId": 13,
+     "guess": {
+      "shape": "wave",
+      "color": "green",
+      "motion": "still",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 10,
+     "heldOut": true
+    },
+    {
+     "id": 14,
+     "english": "a hollow rising blue leaf",
+     "code": "♡〜\n〜●",
+     "cells": 4,
+     "guessId": -1,
+     "truthId": 14,
+     "guess": {
+      "shape": "ring",
+      "color": "blue",
+      "motion": "rising",
+      "fill": "hollow"
+     },
+     "englishBytes": 25,
+     "codeBytes": 13,
+     "heldOut": true
+    },
+    {
+     "id": 15,
+     "english": "a solid falling green star",
+     "code": "〜┃\n┃〜",
+     "cells": 4,
+     "guessId": 15,
+     "truthId": 15,
+     "guess": {
+      "shape": "star",
+      "color": "green",
+      "motion": "falling",
+      "fill": "solid"
+     },
+     "englishBytes": 26,
+     "codeBytes": 13,
+     "heldOut": true
+    }
+   ],
+   "lex": {
+    "signs": {
+     "shape": {
+      "ring": "●",
+      "star": "〜",
+      "wave": "┃",
+      "leaf": "♡"
+     },
+     "color": {
+      "gold": "●",
+      "blue": "〜",
+      "green": "┃"
+     },
+     "motion": {
+      "still": "●",
+      "rising": "〜",
+      "falling": "┃"
+     },
+     "fill": {
+      "hollow": "●",
+      "solid": "〜"
+     }
+    },
+    "ligatures": {
+     "shape=ring,color=gold": {
+      "glyph": "♡",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "ring",
+       "color": "gold"
+      }
+     },
+     "shape=star,color=blue": {
+      "glyph": "◐",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "star",
+       "color": "blue"
+      }
+     },
+     "shape=wave,color=green": {
+      "glyph": "空",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "wave",
+       "color": "green"
+      }
+     },
+     "shape=leaf,color=gold": {
+      "glyph": "響",
+      "dims": [
+       "shape",
+       "color"
+      ],
+      "values": {
+       "shape": "leaf",
+       "color": "gold"
+      }
+     }
+    },
+    "confirmations": {
+     "shape=ring": 9,
+     "color=gold": 10,
+     "motion=still": 10,
+     "fill=hollow": 15,
+     "color=blue": 9,
+     "motion=rising": 9,
+     "fill=solid": 14,
+     "shape=star": 9,
+     "motion=falling": 10,
+     "color=green": 10,
+     "shape=wave": 7,
+     "shape=leaf": 4
+    }
+   }
+  }
+ ],
+ "outsider": {
+  "accuracy": 0,
+  "rows": [
+   {
+    "id": 0,
+    "guessId": -1,
+    "truthId": 0,
+    "heldOut": false
+   },
+   {
+    "id": 1,
+    "guessId": 10,
+    "truthId": 1,
+    "heldOut": false
+   },
+   {
+    "id": 2,
+    "guessId": 10,
+    "truthId": 2,
+    "heldOut": false
+   },
+   {
+    "id": 3,
+    "guessId": 0,
+    "truthId": 3,
+    "heldOut": false
+   },
+   {
+    "id": 4,
+    "guessId": -1,
+    "truthId": 4,
+    "heldOut": false
+   },
+   {
+    "id": 5,
+    "guessId": -1,
+    "truthId": 5,
+    "heldOut": false
+   },
+   {
+    "id": 6,
+    "guessId": 0,
+    "truthId": 6,
+    "heldOut": false
+   },
+   {
+    "id": 7,
+    "guessId": -1,
+    "truthId": 7,
+    "heldOut": false
+   },
+   {
+    "id": 8,
+    "guessId": -1,
+    "truthId": 8,
+    "heldOut": false
+   },
+   {
+    "id": 9,
+    "guessId": -1,
+    "truthId": 9,
+    "heldOut": false
+   },
+   {
+    "id": 10,
+    "guessId": -1,
+    "truthId": 10,
+    "heldOut": false
+   },
+   {
+    "id": 11,
+    "guessId": -1,
+    "truthId": 11,
+    "heldOut": false
+   },
+   {
+    "id": 12,
+    "guessId": -1,
+    "truthId": 12,
+    "heldOut": true
+   },
+   {
+    "id": 13,
+    "guessId": -1,
+    "truthId": 13,
+    "heldOut": true
+   },
+   {
+    "id": 14,
+    "guessId": -1,
+    "truthId": 14,
+    "heldOut": true
+   },
+   {
+    "id": 15,
+    "guessId": -1,
+    "truthId": 15,
+    "heldOut": true
+   }
+  ]
+ },
+ "bNoBook": {
+  "accuracy": 0,
+  "rows": [
+   {
+    "id": 0,
+    "guessId": -1,
+    "truthId": 0,
+    "heldOut": false
+   },
+   {
+    "id": 1,
+    "guessId": 10,
+    "truthId": 1,
+    "heldOut": false
+   },
+   {
+    "id": 2,
+    "guessId": 10,
+    "truthId": 2,
+    "heldOut": false
+   },
+   {
+    "id": 3,
+    "guessId": 0,
+    "truthId": 3,
+    "heldOut": false
+   },
+   {
+    "id": 4,
+    "guessId": -1,
+    "truthId": 4,
+    "heldOut": false
+   },
+   {
+    "id": 5,
+    "guessId": -1,
+    "truthId": 5,
+    "heldOut": false
+   },
+   {
+    "id": 6,
+    "guessId": 0,
+    "truthId": 6,
+    "heldOut": false
+   },
+   {
+    "id": 7,
+    "guessId": -1,
+    "truthId": 7,
+    "heldOut": false
+   },
+   {
+    "id": 8,
+    "guessId": -1,
+    "truthId": 8,
+    "heldOut": false
+   },
+   {
+    "id": 9,
+    "guessId": -1,
+    "truthId": 9,
+    "heldOut": false
+   },
+   {
+    "id": 10,
+    "guessId": -1,
+    "truthId": 10,
+    "heldOut": false
+   },
+   {
+    "id": 11,
+    "guessId": -1,
+    "truthId": 11,
+    "heldOut": false
+   },
+   {
+    "id": 12,
+    "guessId": -1,
+    "truthId": 12,
+    "heldOut": true
+   },
+   {
+    "id": 13,
+    "guessId": -1,
+    "truthId": 13,
+    "heldOut": true
+   },
+   {
+    "id": 14,
+    "guessId": -1,
+    "truthId": 14,
+    "heldOut": true
+   },
+   {
+    "id": 15,
+    "guessId": -1,
+    "truthId": 15,
+    "heldOut": true
+   }
+  ]
+ },
+ "e5": {
+  "model": 0,
+  "ceiling": 0.6875,
+  "rows": [
+   {
+    "id": 0,
+    "guessId": -1,
+    "truthId": 0
+   },
+   {
+    "id": 1,
+    "guessId": -1,
+    "truthId": 1
+   },
+   {
+    "id": 2,
+    "guessId": -1,
+    "truthId": 2
+   },
+   {
+    "id": 3,
+    "guessId": -1,
+    "truthId": 3
+   },
+   {
+    "id": 4,
+    "guessId": -1,
+    "truthId": 4
+   },
+   {
+    "id": 5,
+    "guessId": -1,
+    "truthId": 5
+   },
+   {
+    "id": 6,
+    "guessId": -1,
+    "truthId": 6
+   },
+   {
+    "id": 7,
+    "guessId": -1,
+    "truthId": 7
+   },
+   {
+    "id": 8,
+    "guessId": -1,
+    "truthId": 8
+   },
+   {
+    "id": 9,
+    "guessId": -1,
+    "truthId": 9
+   },
+   {
+    "id": 10,
+    "guessId": -1,
+    "truthId": 10
+   },
+   {
+    "id": 11,
+    "guessId": -1,
+    "truthId": 11
+   },
+   {
+    "id": 12,
+    "guessId": -1,
+    "truthId": 12
+   },
+   {
+    "id": 13,
+    "guessId": -1,
+    "truthId": 13
+   },
+   {
+    "id": 14,
+    "guessId": -1,
+    "truthId": 14
+   },
+   {
+    "id": 15,
+    "guessId": -1,
+    "truthId": 15
+   }
+  ]
+ },
+ "summary": {
+  "lateShownAcc": 0.75,
+  "firstRatio": 1.9182692307692308,
+  "lastRatio": 2.1,
+  "topographic": 0.7457318654398567,
+  "heldOutAccuracy": 0.75,
+  "privacyEdge": 0.6666666666666666,
+  "outsiderAccuracy": 0,
+  "bNoBookAccuracy": 0,
+  "finalShownAccuracy": 0.6666666666666666,
+  "e5model": 0,
+  "e5ceiling": 0.6875
+ },
+ "verdicts": {
+  "e1": {
+   "id": "e1",
+   "measure": "mean cube-reading accuracy on the shown set over the final two rounds",
+   "direction": "higher",
+   "bar": 0.7,
+   "observed": 0.75,
+   "atRisk": false,
+   "pass": true
+  },
+  "e2a": {
+   "id": "e2a",
+   "measure": "final-round compression ratio (English bytes / cube bytes)",
+   "direction": "higher",
+   "bar": 3,
+   "observed": 2.1,
+   "atRisk": false,
+   "pass": false
+  },
+  "e2b": {
+   "id": "e2b",
+   "measure": "growth of the compression ratio via nesting (final minus first round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "observed": 0.18173076923076925,
+   "atRisk": false,
+   "pass": false,
+   "firstRatio": 1.9182692307692308,
+   "lastRatio": 2.1
+  },
+  "e3": {
+   "id": "e3",
+   "measure": "privacy edge = B shown accuracy minus outsider accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.3,
+   "observed": 0.6666666666666666,
+   "atRisk": false,
+   "pass": true
+  },
+  "e4": {
+   "id": "e4",
+   "measure": "held-out composition accuracy (final round)",
+   "direction": "higher",
+   "bar": 0.5,
+   "observed": 0.75,
+   "atRisk": true,
+   "pass": true
+  },
+  "e5": {
+   "id": "e5",
+   "measure": "rotation-probe accuracy: B reads a cube after an unknown turn (final-round signs)",
+   "direction": "higher",
+   "bar": 0.5,
+   "observed": 0,
+   "atRisk": true,
+   "pass": false,
+   "ceiling": 0.6875
+  }
+ },
+ "sample": {
+  "id": 0,
+  "english": "a hollow still gold ring",
+  "grid": [
+   [
+    {
+     "dims": [
+      "shape",
+      "color"
+     ],
+     "glyph": "♡",
+     "ligature": true
+    }
+   ],
+   [
+    {
+     "dims": [
+      "motion"
+     ],
+     "glyph": "●",
+     "ligature": false
+    },
+    {
+     "dims": [
+      "fill"
+     ],
+     "glyph": "●",
+     "ligature": false
+    }
+   ]
+  ],
+  "serialized": "♡\n●●",
+  "bytes": 10,
+  "englishBytes": 24,
+  "bGuess": {
+   "shape": "ring",
+   "color": "gold",
+   "motion": "still",
+   "fill": "hollow"
+  },
+  "bCorrect": true,
+  "indices": "object(shape+colour)=3 motion=0 fill=0"
+ },
+ "finalLexicon": {
+  "signs": {
+   "shape": {
+    "ring": "●",
+    "star": "〜",
+    "wave": "┃",
+    "leaf": "♡"
+   },
+   "color": {
+    "gold": "●",
+    "blue": "〜",
+    "green": "┃"
+   },
+   "motion": {
+    "still": "●",
+    "rising": "〜",
+    "falling": "┃"
+   },
+   "fill": {
+    "hollow": "●",
+    "solid": "〜"
+   }
+  },
+  "ligatures": {
+   "shape=ring,color=gold": {
+    "glyph": "♡",
+    "dims": [
+     "shape",
+     "color"
+    ],
+    "values": {
+     "shape": "ring",
+     "color": "gold"
+    }
+   },
+   "shape=star,color=blue": {
+    "glyph": "◐",
+    "dims": [
+     "shape",
+     "color"
+    ],
+    "values": {
+     "shape": "star",
+     "color": "blue"
+    }
+   },
+   "shape=wave,color=green": {
+    "glyph": "空",
+    "dims": [
+     "shape",
+     "color"
+    ],
+    "values": {
+     "shape": "wave",
+     "color": "green"
+    }
+   },
+   "shape=leaf,color=gold": {
+    "glyph": "響",
+    "dims": [
+     "shape",
+     "color"
+    ],
+    "values": {
+     "shape": "leaf",
+     "color": "gold"
+    }
+   }
+  },
+  "confirmations": {
+   "shape=ring": 9,
+   "color=gold": 10,
+   "motion=still": 10,
+   "fill=hollow": 15,
+   "color=blue": 9,
+   "motion=rising": 9,
+   "fill=solid": 14,
+   "shape=star": 9,
+   "motion=falling": 10,
+   "color=green": 10,
+   "shape=wave": 7,
+   "shape=leaf": 4
+  }
+ },
+ "sealDigest": "cae6c03308d763b70abdea921e29d6c29e74eac0c17d339a78b6cfef2885e2e8"
+}

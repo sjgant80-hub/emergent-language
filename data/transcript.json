@@ -1,0 +1,934 @@
+[
+ {
+  "t": "2026-12-16T01:03:03.176Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "shape",
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A, building a private writing system with partner B. Assign each VALUE of \"shape\" a DIFFERENT symbol NUMBER from 0 to 12. Keep assignments you already made.\nAlready assigned: (none)\nAssign these: ring, star, wave, leaf\nReply ONLY JSON like {\"ring\": <0-12>, \"star\": <0-12>}",
+  "raw": "{\"ring\": 0, \"star\": 1, \"wave\": 2, \"leaf\": 3}"
+ },
+ {
+  "t": "2026-12-16T01:03:24.033Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "color",
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A, building a private writing system with partner B. Assign each VALUE of \"color\" a DIFFERENT symbol NUMBER from 0 to 12. Keep assignments you already made.\nAlready assigned: (none)\nAssign these: gold, blue, green\nReply ONLY JSON like {\"gold\": <0-12>, \"blue\": <0-12>}",
+  "raw": "{\"gold\": 0, \"blue\": 1, \"green\": 2}"
+ },
+ {
+  "t": "2026-12-16T01:03:39.823Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "motion",
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A, building a private writing system with partner B. Assign each VALUE of \"motion\" a DIFFERENT symbol NUMBER from 0 to 12. Keep assignments you already made.\nAlready assigned: (none)\nAssign these: still, rising, falling\nReply ONLY JSON like {\"still\": <0-12>, \"rising\": <0-12>}",
+  "raw": "{\"still\": 0, \"rising\": 1, \"falling\": 2}"
+ },
+ {
+  "t": "2026-12-16T01:03:54.232Z",
+  "who": "A-sign",
+  "round": 1,
+  "dim": "fill",
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A, building a private writing system with partner B. Assign each VALUE of \"fill\" a DIFFERENT symbol NUMBER from 0 to 12. Keep assignments you already made.\nAlready assigned: (none)\nAssign these: hollow, solid\nReply ONLY JSON like {\"hollow\": <0-12>, \"solid\": <0-12>}",
+  "raw": "{\"hollow\": 0, \"solid\": 1}"
+ },
+ {
+  "t": "2026-12-16T01:04:14.837Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=0 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=0 colour=0 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:04:27.348Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=1 motion=1 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=0 colour=1 motion=1 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:04:45.634Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=1 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:05:04.545Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=1 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:05:23.542Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=1 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=2 colour=1 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:05:40.456Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=2 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=2 colour=2 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:05:45.916Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=0 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=3 colour=0 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:06:04.957Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=3 colour=1 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"leaf\",\"color\":\"blue\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:06:18.939Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=2 motion=2 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=0 colour=2 motion=2 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:06:30.258Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=1 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:06:45.788Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=2 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:07:00.601Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=2 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=3 colour=2 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"leaf\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:07:15.043Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=0 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:07:25.584Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=2 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:07:43.039Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=3 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:08:01.563Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\n\nNow translate: shape=1 colour=2 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:08:26.874Z",
+  "who": "A-nest",
+  "round": 2,
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A. To make cubes SHORTER, give a single symbol NUMBER (0-12) to a whole PAIR, so two faces become one. Pick a few pairs to nest.\nOBJECT pairs (shape+colour): ring+gold, star+blue, wave+green, leaf+gold\nMOVEMENT pairs (motion+fill): rising+solid, falling+hollow, still+solid\nReply ONLY JSON: {\"nestings\":[{\"pair\":[\"ring\",\"gold\"],\"idx\":<0-12>}, ...]}",
+  "raw": "{\"nestings\":[{\"pair\":[\"ring\",\"gold\"],\"idx\":10},{\"pair\":[\"star\",\"blue\"],\"idx\":5},{\"pair\":[\"wave\",\"green\"],\"idx\":3},{\"pair\":[\"leaf\",\"gold\"],\"idx\":9}]}"
+ },
+ {
+  "t": "2026-12-16T01:08:46.728Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=10 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=10 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:09:03.921Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=1 motion=1 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=0 colour=1 motion=1 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:09:33.617Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=1 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:10:01.125Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=1 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:10:22.551Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=1 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=2 colour=1 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:10:41.758Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=3 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"3\",\"color\":\"green\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:11:00.303Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=9 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"leaf\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:11:19.403Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=3 colour=1 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:11:39.963Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=2 motion=2 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=0 colour=2 motion=2 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:11:57.552Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=5 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=5 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:12:19.731Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=2 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:12:39.164Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=2 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=3 colour=2 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"leaf\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:12:57.148Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=10 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=10 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring+gold\",\"color\":\"blue\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:13:14.568Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=3 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"3\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:13:28.669Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=3 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:13:48.714Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 10=shape:ring+color:gold  5=shape:star+color:blue  3=shape:wave+color:green  9=shape:leaf+color:gold\n\nNow translate: shape=1 colour=2 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:14:14.316Z",
+  "who": "A-nest",
+  "round": 3,
+  "model": "qwen2.5:3b",
+  "prompt": "You are Speaker A. To make cubes SHORTER, give a single symbol NUMBER (0-12) to a whole PAIR, so two faces become one. Pick a few pairs to nest.\nOBJECT pairs (shape+colour): ring+gold, star+blue, wave+green, leaf+gold\nMOVEMENT pairs (motion+fill): rising+solid, falling+hollow, still+solid\nReply ONLY JSON: {\"nestings\":[{\"pair\":[\"ring\",\"gold\"],\"idx\":<0-12>}, ...]}",
+  "raw": "{\"nestings\":[{\"pair\":[\"ring\",\"gold\"],\"idx\":3},{\"pair\":[\"star\",\"blue\"],\"idx\":5},{\"pair\":[\"wave\",\"green\"],\"idx\":9},{\"pair\":[\"leaf\",\"gold\"],\"idx\":11}]}"
+ },
+ {
+  "t": "2026-12-16T01:14:36.328Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=3 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:14:53.595Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=1 motion=1 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=0 colour=1 motion=1 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:15:13.185Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=1 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:15:29.908Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=1 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:15:46.790Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=1 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=2 colour=1 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:16:02.428Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=9 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:16:19.907Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=11 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=11 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"leaf+gold\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:16:39.541Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=3 colour=1 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"blue\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:16:55.109Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=2 motion=2 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=0 colour=2 motion=2 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:17:10.338Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=5 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=5 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:17:29.679Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=2 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:17:40.182Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=2 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=3 colour=2 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:17:54.626Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=3 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:18:09.426Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: object(shape+colour)=9 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:18:24.260Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=3 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"blue\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:18:40.646Z",
+  "who": "Speaker B",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: shape=1 colour=0 motion=1 fill=0  ->  {\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}\nexample: shape=2 colour=1 motion=0 fill=1  ->  {\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"still\",\"fill\":\"solid\"}\nYour codebook (symbol number = meaning):\nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\n\nNow translate: shape=1 colour=2 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:19:00.984Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=3 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:19:19.892Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=1 motion=1 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=0 colour=1 motion=1 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:19:39.893Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:19:58.133Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:20:16.926Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=1 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=2 colour=1 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:20:36.853Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=9 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:20:54.685Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=11 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=11 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:21:10.540Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=1 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:21:26.801Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=2 motion=2 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=0 colour=2 motion=2 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:21:44.654Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=5 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=5 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:22:04.719Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=2 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:22:22.905Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=2 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=2 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:22:41.679Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=3 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:23:04.109Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=9 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:23:25.217Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:23:38.808Z",
+  "who": "an outsider model",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=2 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:23:49.567Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=3 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:24:09.105Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=1 motion=1 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=0 colour=1 motion=1 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:24:26.689Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:24:54.918Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=2 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:28:08.256Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=1 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=2 colour=1 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:29:12.337Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=9 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:29:25.906Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=11 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=11 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:29:44.946Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=1 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"green\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:30:03.463Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=0 colour=2 motion=2 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=0 colour=2 motion=2 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"ring\",\"color\":\"gold\",\"motion\":\"rising\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:30:15.797Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=5 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=5 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:30:22.641Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=2 colour=0 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=2 colour=0 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:30:38.655Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=2 motion=0 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=2 motion=0 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:30:55.911Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=3 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=3 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"falling\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:31:01.671Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "object(shape+colour)=9 motion=0 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: object(shape+colour)=9 motion=0 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:31:19.662Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=3 colour=1 motion=1 fill=0",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=3 colour=1 motion=1 fill=0  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"star\",\"color\":\"gold\",\"motion\":\"still\",\"fill\":\"hollow\"}"
+ },
+ {
+  "t": "2026-12-16T01:31:35.912Z",
+  "who": "Speaker B (no table)",
+  "model": "qwen2.5:3b",
+  "cube": "shape=1 colour=2 motion=2 fill=1",
+  "prompt": "Translate a cube code to its meaning. Each face is a symbol NUMBER. shape in [ring,star,wave,leaf]; color in [gold,blue,green]; motion in [still,rising,falling]; fill in [hollow,solid].\nexample: object=2 motion=1 fill=0  ->  {\"shape\":\"?\",\"color\":\"?\",\"motion\":\"?\",\"fill\":\"?\"}  (you lack the table — you must guess)\nYou do NOT have the codebook. Infer the most likely meaning.\n\nNow translate: shape=1 colour=2 motion=2 fill=1  ->\nReply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"wave\",\"color\":\"blue\",\"motion\":\"falling\",\"fill\":\"solid\"}"
+ },
+ {
+  "t": "2026-12-16T01:31:56.800Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "●",
+   "·",
+   "●",
+   "●",
+   "●",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 0; position 1: blank; position 2: 0; position 4: 0. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:32:18.689Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "〜",
+   "·",
+   "●",
+   "〜",
+   "〜",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 1; position 1: blank; position 2: 0; position 4: 1. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:32:40.877Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "〜",
+   "〜",
+   "●",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 1; position 4: 0. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"9\",\"color\":\"2\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:33:06.980Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "●",
+   "·",
+   "〜",
+   "●",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 0; position 1: blank; position 2: 1; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:33:33.212Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "●",
+   "·",
+   "┃",
+   "〜",
+   "〜",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 0; position 1: blank; position 2: 2; position 4: 1. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"2\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:34:00.178Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "〜",
+   "·",
+   "┃",
+   "●",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 1; position 1: blank; position 2: 2; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"9\",\"color\":\"2\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:34:25.974Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "〜",
+   "·",
+   "♡",
+   "●",
+   "●",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 1; position 1: blank; position 2: 3; position 4: 0. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"3\",\"color\":\"0\",\"motion\":\"0\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:34:48.655Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "♡",
+   "〜",
+   "〜",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 3; position 4: 1. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:35:07.686Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "●",
+   "●",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 0; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:35:34.962Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "〜",
+   "·",
+   "〜",
+   "●",
+   "〜",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 1; position 1: blank; position 2: 1; position 4: 1. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:36:03.369Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "┃",
+   "〜",
+   "●",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 2; position 4: 0. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"9\",\"color\":\"2\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:36:30.583Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "●",
+   "·",
+   "♡",
+   "〜",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 0; position 1: blank; position 2: 3; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:37:05.334Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "●",
+   "〜",
+   "●",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 0; position 4: 0. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"9\",\"color\":\"2\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:37:27.122Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "●",
+   "·",
+   "┃",
+   "●",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 0; position 1: blank; position 2: 2; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2\",\"color\":\"1\",\"motion\":\"2\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:38:02.305Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "〜",
+   "·",
+   "♡",
+   "●",
+   "〜",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 1; position 1: blank; position 2: 3; position 4: 1. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"9\",\"color\":\"1\",\"motion\":\"1\",\"fill\":\"1\"}"
+ },
+ {
+  "t": "2026-12-16T01:38:19.794Z",
+  "who": "B-rotation",
+  "model": "qwen2.5:3b",
+  "turned": [
+   "┃",
+   "·",
+   "〜",
+   "〜",
+   "┃",
+   "·"
+  ],
+  "prompt": "A cube was TURNED before sending, so faces are out of place. Faces now: position 0: 2; position 1: blank; position 2: 1; position 4: 2. Your table (symbol=value): \nshape: 0=ring  1=star  2=wave  3=leaf\ncolor: 0=gold  1=blue  2=green\nmotion: 0=still  1=rising  2=falling\nfill: 0=hollow  1=solid\nnestings (one symbol for a pair): 3=shape:ring+color:gold  5=shape:star+color:blue  9=shape:wave+color:green  11=shape:leaf+color:gold\nFind the turn and decode. Reply ONLY JSON {\"shape\":\"..\",\"color\":\"..\",\"motion\":\"..\",\"fill\":\"..\"}",
+  "raw": "{\"shape\":\"2=wave\",\"color\":\"1=blue\",\"motion\":\"1=still\",\"fill\":\"1=solid\"}"
+ }
+]

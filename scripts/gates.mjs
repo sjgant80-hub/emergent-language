@@ -13,6 +13,7 @@ export const GATED = [
   ['src/grid.mjs', ['test/grid.test.mjs']],
   ['src/rotate.mjs', ['test/rotate.test.mjs']],
   ['src/cube.mjs', ['test/cube.test.mjs']],
+  ['src/dotcell.mjs', ['test/dotcell.test.mjs']],
   ['src/referee.mjs', ['test/referee.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
 ];
