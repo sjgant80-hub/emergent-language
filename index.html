@@ -549,17 +549,20 @@ function allMeanings(dims){ const out=[]; const rec=(i,acc)=>{ if(i===dims.lengt
 function parse(){ let j; try{j=JSON.parse($('vocab').value);}catch(e){return {ok:false,why:'That is not valid JSON.'};}
   const d=j.dims; if(!Array.isArray(d)||d.length<2)return{ok:false,why:'Give 2 to 4 dimensions.'}; if(d.length>4)return{ok:false,why:'One cube holds up to 4 dimensions.'};
   for(const x of d){ if(!x.name||!Array.isArray(x.values)||x.values.length<2)return{ok:false,why:'Each dimension needs a name and 2+ values.'};} return {ok:true,dims:d}; }
-$('grow').onclick=()=>{ const p=parse(); if(!p.ok){$('out').textContent=p.why;return;} DIMS=p.dims; const ms=allMeanings(DIMS); TABLE=growTongue(DIMS,ms);
-  const nn=Object.keys(TABLE.nests).length, sg=Object.values(TABLE.signs).reduce((a,s)=>a+Object.keys(s).length,0);
+// ensureGrown: build the tongue from the loaded vocabulary if it is not grown yet (so every control
+// works cold); on a bad vocabulary it says why and focuses Grow. Returns whether a tongue now exists.
+function ensureGrown(){ if(TABLE) return true; const p=parse(); if(!p.ok){ $('out').textContent=p.why; const g=$('grow'); if(g&&g.focus)g.focus(); return false; } DIMS=p.dims; TABLE=growTongue(DIMS,allMeanings(DIMS)); return true; }
+function renderGrown(){ const ms=allMeanings(DIMS), nn=Object.keys(TABLE.nests).length, sg=Object.values(TABLE.signs).reduce((a,s)=>a+Object.keys(s).length,0);
   $('out').innerHTML='Grown: '+ms.length+' meanings, '+sg+' signs, '+nn+' nestings. Your meanings as dot-cubes:';
-  $('lattice').innerHTML=ms.slice(0,28).map(m=>cubeHTML(DIMS,encodeCube(TABLE,DIMS,m))).join(''); };
-$('test').onclick=()=>{ if(!TABLE){$('out').textContent='Grow the tongue first.';return;} const ms=allMeanings(DIMS);
+  $('lattice').innerHTML=ms.slice(0,28).map(m=>cubeHTML(DIMS,encodeCube(TABLE,DIMS,m))).join(''); }
+$('grow').onclick=()=>{ TABLE=null; if(!ensureGrown())return; renderGrown(); };
+$('test').onclick=()=>{ if(!ensureGrown())return; const ms=allMeanings(DIMS);
   let ok=0; for(const m of ms){const d=decodeCube(TABLE,DIMS,encodeCube(TABLE,DIMS,m)); if(DIMS.every(x=>d[x.name]===m[x.name]))ok++;}
   $('lattice').innerHTML=''; $('out').innerHTML='Round-trip accuracy '+Math.round(ok/ms.length*100)+'% ('+ok+'/'+ms.length+'). Compression '+bitRatio(DIMS,ms,TABLE).toFixed(1)+'× (English vs dot-field bits). Privacy: the cells are integers; without the exported table they map to nothing — an outsider cannot decode.'; };
 function dl(n,t){ const b=new Blob([t],{type:'text/plain'}),a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=n; a.click(); }
-$('expjs').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi-tongue.js',exportJS(TABLE,DIMS)); $('out').textContent='Downloaded konomi-tongue.js — your agents import encode/decode.'; };
-$('exppy').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi_tongue.py',exportPy(TABLE,DIMS)); $('out').textContent='Downloaded konomi_tongue.py.'; };
-$('exptrain').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} const ms=allMeanings(DIMS); dl('trainset.jsonl',exportTrainset(TABLE,DIMS,ms)); dl('lora-recipe.json',exportRecipe(DIMS)); $('out').innerHTML='Downloaded trainset.jsonl ('+ms.length+' cube→meaning pairs) + lora-recipe.json. Train a LoRA adapter on these to teach a small local model to read YOUR tongue; the adapter stays on your machine.'; };
+$('expjs').onclick=()=>{ if(!ensureGrown())return; dl('konomi-tongue.js',exportJS(TABLE,DIMS)); $('out').textContent='Downloaded konomi-tongue.js — your agents import encode/decode (no model needed).'; };
+$('exppy').onclick=()=>{ if(!ensureGrown())return; dl('konomi_tongue.py',exportPy(TABLE,DIMS)); $('out').textContent='Downloaded konomi_tongue.py (no model needed).'; };
+$('exptrain').onclick=()=>{ if(!ensureGrown())return; const ms=allMeanings(DIMS); dl('trainset.jsonl',exportTrainset(TABLE,DIMS,ms)); dl('lora-recipe.json',exportRecipe(DIMS)); $('out').innerHTML='Downloaded trainset.jsonl ('+ms.length+' cube→meaning pairs) + lora-recipe.json. Train a LoRA adapter on these to teach a small local model to read YOUR tongue; the adapter stays on your machine.'; };
 $('save').onclick=()=>{ localStorage.setItem('konomi-vocab',$('vocab').value); $('out').textContent='Saved to this browser.'; };
 $('load').onclick=()=>{ const s=localStorage.getItem('konomi-vocab'); if(s){$('vocab').value=s;$('out').textContent='Loaded.';}else $('out').textContent='Nothing saved yet.'; };
 const faces=[3,0,0,1,0,0,3,0,0,1,0,0,3,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0];
