@@ -4,3 +4,6 @@ data/run.partial.json
 .DS_Store
 
 data/gate*.txt
+
+data/adapter.zip
+data/results3.raw.json

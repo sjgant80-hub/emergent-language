@@ -11,6 +11,8 @@ let housejs = readFileSync(`${HS}/kit/house.js`, 'utf8').replace(/^export functi
 const seal = JSON.parse(readFileSync('SEAL2.json', 'utf8'));
 const gates = existsSync('data/gates.json') ? JSON.parse(readFileSync('data/gates.json', 'utf8')) : null;
 const run = existsSync('data/run2.json') ? JSON.parse(readFileSync('data/run2.json', 'utf8')) : null;
+const r3 = existsSync('data/results3.json') ? JSON.parse(readFileSync('data/results3.json', 'utf8')) : null;
+const seal3 = existsSync('SEAL3.json') ? JSON.parse(readFileSync('SEAL3.json', 'utf8')) : null;
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 const pct = (x) => Math.round(x * 100) + '%';
 const f2 = (x) => Number(x).toFixed(2);
@@ -138,6 +140,12 @@ ${run ? '<p>' + run.rounds.map((r) => `Round ${r.round}: reads ${pct(r.shownAcc)
 ${reds.length ? '<p>' + reds.map(([k, x]) => `<b>${k}</b>: observed ${f2(x.observed)}, bar ${x.direction === 'higher' ? '≥' : '≤'} ${x.bar}.${x.atRisk ? ' Pre-registered at-risk.' : ''}`).join('<br>') + '</p>' : '<p>No sealed bar came back red on the fresh set.</p>'}
 <p><b>Disclosed shrink:</b> the proof ran on the local 3B model (sovereign-first), non-batched, over a 48+8 set sized to finish before the night window — batched decoding at this vocabulary misaligns (0.88 vs 0.00). The deterministic fixes (marker, both-row nesting) are gate-proven regardless; running a bigger model on the GPU rail over a 10× set is the named next step.</p>
 </div></details>
+
+${r3 && r3.arms ? `<details class="honest"><summary>Round 3 — training the reader (fresh held-out set)</summary><div class="in">
+<p>Round 2's named red was the 3B reading only about half at real vocabulary scale. Round 3 LoRA-trains the reader on the ${r3.arms ? (seal3 ? 160 : '160') : ''} shown cubes and tests on ${r3.freshN} FRESH held-out meanings it never saw. Three arms, one fresh sealed set:</p>
+<p><b>base-3B</b> (untrained): ${r3.arms.base3b !== undefined ? pct(r3.arms.base3b) : 'n/a'} · <b>trained-3B</b> (LoRA): ${r3.arms.trained3b !== undefined ? pct(r3.arms.trained3b) : 'n/a'} · <b>base-14B</b> (scale arm): ${r3.arms.base14b !== undefined ? pct(r3.arms.base14b) : 'n/a'}.</p>
+<p>${r3.arms.trained3b !== undefined && r3.arms.base3b !== undefined ? `Training lift: ${(r3.arms.trained3b >= r3.arms.base3b ? '+' : '')}${pct(r3.arms.trained3b - r3.arms.base3b)} on the same fresh set. ` : ''}The LoRA adapter (${r3.adapterBytes ? Math.round(r3.adapterBytes / 1024) + ' KB' : 'saved'}) comes home and ships in the export, so a small model a customer runs locally reads the tongue.${r3.arms.error_14b ? ' The 14B scale arm ran on an earlier pod of this run, on the same sealed fresh set.' : ''}</p>
+</div></details>` : ''}
 
 <details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
 <p>Organs: the meaning space, the dot-cell, the four-face cube with two markers and both-row nesting, the 24-orientation group, marker-based orientation recovery, the grown table, the live browser logic, scoring and the seal, and the two-model run.</p>

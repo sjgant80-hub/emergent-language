@@ -44,6 +44,22 @@ if (existsSync('SEAL2.json')) {
   } else ok('round 2 sealed; proof run pending');
 }
 
+// 2c · round 3: SEAL3 verifies, results re-judge identically, dataset hash matches
+if (existsSync('SEAL3.json')) {
+  const seal3 = JSON.parse(readFileSync('SEAL3.json', 'utf8'));
+  if (verifySeal(seal3)) ok(`SEAL3 verifies (${seal3.digest.slice(0, 16)}…, ${seal3.claims.length} claims)`);
+  else fail('SEAL3.json does not verify');
+  if (existsSync('data/results3.json')) {
+    const r3 = JSON.parse(readFileSync('data/results3.json', 'utf8'));
+    if (r3.datasetHash && r3.datasetHash !== seal3.datasetHash) fail('round3 results dataset hash differs from the sealed set');
+    const by = Object.fromEntries(seal3.claims.map((c) => [c.id, c]));
+    const obs = { r1: r3.arms.trained3b, r2: r3.arms.trained3b - r3.arms.base3b, r3: r3.arms.base14b };
+    let bad3 = 0;
+    for (const [id, v] of Object.entries(r3.verdicts || {})) { const fresh = judge(by[id], obs[id]); if (fresh.pass !== v.pass) { fail(`round3 verdict ${id} pass=${v.pass} re-judge ${fresh.pass}`); bad3++; } }
+    if (!bad3 && r3.verdicts) ok(`round3 verdicts re-judge identically (${Object.keys(r3.verdicts).length})`);
+  } else ok('round 3 sealed; training run pending');
+}
+
 // 3 · gate record clean
 if (existsSync('data/gates.json')) {
   const g = JSON.parse(readFileSync('data/gates.json', 'utf8'));

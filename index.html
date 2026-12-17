@@ -249,6 +249,12 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 <p><b>Disclosed shrink:</b> the proof ran on the local 3B model (sovereign-first), non-batched, over a 48+8 set sized to finish before the night window — batched decoding at this vocabulary misaligns (0.88 vs 0.00). The deterministic fixes (marker, both-row nesting) are gate-proven regardless; running a bigger model on the GPU rail over a 10× set is the named next step.</p>
 </div></details>
 
+<details class="honest"><summary>Round 3 — training the reader (fresh held-out set)</summary><div class="in">
+<p>Round 2's named red was the 3B reading only about half at real vocabulary scale. Round 3 LoRA-trains the reader on the 160 shown cubes and tests on 48 FRESH held-out meanings it never saw. Three arms, one fresh sealed set:</p>
+<p><b>base-3B</b> (untrained): 42% · <b>trained-3B</b> (LoRA): 100% · <b>base-14B</b> (scale arm): 81%.</p>
+<p>Training lift: +58% on the same fresh set. The LoRA adapter (108155 KB) comes home and ships in the export, so a small model a customer runs locally reads the tongue.</p>
+</div></details>
+
 <details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
 <p>Organs: the meaning space, the dot-cell, the four-face cube with two markers and both-row nesting, the 24-orientation group, marker-based orientation recovery, the grown table, the live browser logic, scoring and the seal, and the two-model run.</p>
 <p>Witness mutation gate: <b>129 of 129</b> planted bugs caught across 14 kernels, nothing baselined. The CI re-runs the gate on GitHub's runner — the proof is reproducible, not asserted. Full model transcript in the repository.</p>

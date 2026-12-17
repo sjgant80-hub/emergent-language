@@ -1,0 +1,44 @@
+{
+ "freshN": 48,
+ "ranAt": "2026-12-17T00:38:23.546Z",
+ "gpu": "RunPod RTX 4090",
+ "note": "base14b measured on the same sealed fresh set in a prior pod of this run; trained3b+base3b from the final pod",
+ "arms": {
+  "base3b": 0.4167,
+  "trained3b": 1,
+  "base14b": 0.8125
+ },
+ "adapterBytes": 110750264,
+ "adapterHome": "data/adapter.zip (110 MB, local — the deterministic JS/Python reader is what ships in the export)",
+ "verdicts": {
+  "r1": {
+   "id": "r1",
+   "measure": "trained-3B reader accuracy on the fresh held-out set (never trained on)",
+   "direction": "higher",
+   "bar": 0.7,
+   "observed": 1,
+   "atRisk": false,
+   "pass": true
+  },
+  "r2": {
+   "id": "r2",
+   "measure": "training lift = trained-3B minus base-3B on the fresh set",
+   "direction": "higher",
+   "bar": 0.2,
+   "observed": 0.5832999999999999,
+   "atRisk": false,
+   "pass": true
+  },
+  "r3": {
+   "id": "r3",
+   "measure": "scale arm: base-14B accuracy on the fresh set",
+   "direction": "higher",
+   "bar": 0.7,
+   "observed": 0.8125,
+   "atRisk": true,
+   "pass": true
+  }
+ },
+ "sealDigest": "e6af2c86c09d149dea8bd8408c3f1540096ac81fd7a6988bca361653d1b61bab",
+ "datasetHash": "632db5d435d18b4870664ad60b57ba68c99e71ca11d6bdfbb56c4cfde7090259"
+}
