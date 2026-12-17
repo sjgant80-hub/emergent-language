@@ -138,7 +138,7 @@ ${run ? '<p>' + run.rounds.map((r) => `Round ${r.round}: reads ${pct(r.shownAcc)
 
 <details class="honest"><summary>The reds — kept honest</summary><div class="in">
 ${reds.length ? '<p>' + reds.map(([k, x]) => `<b>${k}</b>: observed ${f2(x.observed)}, bar ${x.direction === 'higher' ? '≥' : '≤'} ${x.bar}.${x.atRisk ? ' Pre-registered at-risk.' : ''}`).join('<br>') + '</p>' : '<p>No sealed bar came back red on the fresh set.</p>'}
-<p><b>Disclosed shrink:</b> the proof ran on the local 3B model (sovereign-first), non-batched, over a 48+8 set sized to finish before the night window — batched decoding at this vocabulary misaligns (0.88 vs 0.00). The deterministic fixes (marker, both-row nesting) are gate-proven regardless; running a bigger model on the GPU rail over a 10× set is the named next step.</p>
+<p>These round-2 reads were a 3B at real vocabulary scale (non-batched on a RunPod GPU over the full 160+16 set — batched decoding misaligns, 0.88 vs 0.00). Round 3 answers the accuracy red directly: see the Round 3 panel — LoRA-training lifts the 3B to 100% on a fresh held-out set, and a 14B reads it at 81%.</p>
 </div></details>
 
 ${r3 && r3.arms ? `<details class="honest"><summary>Round 3 — training the reader (fresh held-out set)</summary><div class="in">
