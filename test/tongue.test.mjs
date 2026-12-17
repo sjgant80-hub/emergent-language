@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { RINGS, dotBits, dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy, NEST_CAP } from '../page/tongue.mjs';
+import { RINGS, dotBits, dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy, NEST_CAP, codebookText, cubeReadPrompt, exportTrainset, exportRecipe } from '../page/tongue.mjs';
 
 const D4 = [
   { name: 'domain', values: ['trust', 'memory', 'finance'] },
@@ -88,6 +88,44 @@ test('encoding a never-nested pair falls back to individual signs and round-trip
   const novel = { domain: 'finance', kind: 'gate', status: 'live', layer: 'kernel' }; // (finance,gate) never nested
   const cells = encodeCube(t, D4, novel);
   assert.deepEqual(decodeCube(t, D4, cells), novel);
+});
+
+test('codebookText and cubeReadPrompt build the training format', () => {
+  const t = growTongue(D4, meanings4);
+  const cb = codebookText(t, D4);
+  assert.ok(cb.includes('domain:') && cb.includes('=trust'));
+  const p = cubeReadPrompt(t, D4, meanings4[2]);
+  assert.ok(p.includes('Reply ONLY JSON') && p.includes('Codebook:') && p.includes('domain in ['));
+});
+
+test('cubeReadPrompt on a 2-dim vocab never leaks "undefined" (guard exercised)', () => {
+  const D2 = [{ name: 'a', values: ['x', 'y'] }, { name: 'b', values: ['p', 'q'] }];
+  const t2 = growTongue(D2, []); // no meanings -> no nesting -> flat cube, so faces read "a=.. b=.."
+  const p = cubeReadPrompt(t2, D2, { a: 'x', b: 'p' });
+  assert.ok(!p.includes('undefined')); // the movement row (dims 2,3) is absent and must not leak
+  assert.ok(p.includes('a=') && p.includes('b='));
+  // 3-dim: the movement row has only dim2 (bi=3 is absent) — the bi<dims.length guard must not leak dim3
+  const D3 = [{ name: 'a', values: ['x', 'y'] }, { name: 'b', values: ['p', 'q'] }, { name: 'c', values: ['m', 'n'] }];
+  const t3 = growTongue(D3, []);
+  const p3 = cubeReadPrompt(t3, D3, { a: 'x', b: 'p', c: 'm' });
+  assert.ok(!p3.includes('undefined'));
+  assert.ok(p3.includes('c='));
+});
+
+test('exportTrainset makes one chat pair per meaning; exportRecipe is valid', () => {
+  const t = growTongue(D4, meanings4);
+  const all = [{ domain: 'trust', kind: 'engine', status: 'live', layer: 'kernel' }, { domain: 'memory', kind: 'gate', status: 'sealed', layer: 'page' }];
+  const jsonl = exportTrainset(t, D4, all).trim().split('\n');
+  assert.equal(jsonl.length, all.length);
+  const ex = JSON.parse(jsonl[0]);
+  assert.equal(ex.messages.length, 2);
+  assert.equal(ex.messages[0].role, 'user');
+  assert.equal(ex.messages[1].role, 'assistant');
+  assert.deepEqual(JSON.parse(ex.messages[1].content), all[0]);
+  const r = JSON.parse(exportRecipe(D4));
+  assert.equal(r.base_model, 'Qwen/Qwen2.5-3B-Instruct');
+  assert.equal(r.r, 16);
+  assert.deepEqual(r.dims, ['domain', 'kind', 'status', 'layer']);
 });
 
 test('exports carry the table and encode/decode', () => {

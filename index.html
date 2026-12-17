@@ -199,6 +199,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <button class="btn ghost" id="test">Test it</button>
   <button class="btn ghost" id="expjs">Export JS reader</button>
   <button class="btn ghost" id="exppy">Export Python reader</button>
+  <button class="btn ghost" id="exptrain">Export training bundle</button>
   <button class="btn ghost" id="save">Save</button>
   <button class="btn ghost" id="load">Load</button>
 </div>
@@ -252,12 +253,12 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 <details class="honest"><summary>Round 3 — training the reader (fresh held-out set)</summary><div class="in">
 <p>Round 2's named red was the 3B reading only about half at real vocabulary scale. Round 3 LoRA-trains the reader on the 160 shown cubes and tests on 48 FRESH held-out meanings it never saw. Three arms, one fresh sealed set:</p>
 <p><b>base-3B</b> (untrained): 42% · <b>trained-3B</b> (LoRA): 100% · <b>base-14B</b> (scale arm): 81%.</p>
-<p>Training lift: +58% on the same fresh set. The LoRA adapter (108155 KB) comes home and ships in the export, so a small model a customer runs locally reads the tongue.</p>
+<p>Training lift: +58% on the same fresh set. The trained LoRA adapter (106 MB) stays on the training machine; the product EXPORT carries the deterministic reader (konomi-tongue.js / .py) plus the training recipe — your trainset and the LoRA config — so a customer trains their own adapter on their own vocabulary and their own small local model reads the tongue. The deterministic reader needs no model at all.</p>
 </div></details>
 
 <details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
 <p>Organs: the meaning space, the dot-cell, the four-face cube with two markers and both-row nesting, the 24-orientation group, marker-based orientation recovery, the grown table, the live browser logic, scoring and the seal, and the two-model run.</p>
-<p>Witness mutation gate: <b>129 of 129</b> planted bugs caught across 14 kernels, nothing baselined. The CI re-runs the gate on GitHub's runner — the proof is reproducible, not asserted. Full model transcript in the repository.</p>
+<p>Witness mutation gate: <b>132 of 132</b> planted bugs caught across 14 kernels, nothing baselined. The CI re-runs the gate on GitHub's runner — the proof is reproducible, not asserted. Full model transcript in the repository.</p>
 <p><b>Credit.</b> Powered by the Konomi architecture, created by Thomas Frumkin.</p>
 <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
 </div></details>
@@ -270,7 +271,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 </div></footer>
 
 <script type="module">
-import { dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy } from './page/tongue.mjs';
+import { dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy, exportTrainset, exportRecipe } from './page/tongue.mjs';
 const CRYSTAL = (() => {
 // crystal.js — the house hero: a living crystal, drawn by one fragment shader. No library is fetched.
 //
@@ -558,6 +559,7 @@ $('test').onclick=()=>{ if(!TABLE){$('out').textContent='Grow the tongue first.'
 function dl(n,t){ const b=new Blob([t],{type:'text/plain'}),a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=n; a.click(); }
 $('expjs').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi-tongue.js',exportJS(TABLE,DIMS)); $('out').textContent='Downloaded konomi-tongue.js — your agents import encode/decode.'; };
 $('exppy').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi_tongue.py',exportPy(TABLE,DIMS)); $('out').textContent='Downloaded konomi_tongue.py.'; };
+$('exptrain').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} const ms=allMeanings(DIMS); dl('trainset.jsonl',exportTrainset(TABLE,DIMS,ms)); dl('lora-recipe.json',exportRecipe(DIMS)); $('out').innerHTML='Downloaded trainset.jsonl ('+ms.length+' cube→meaning pairs) + lora-recipe.json. Train a LoRA adapter on these to teach a small local model to read YOUR tongue; the adapter stays on your machine.'; };
 $('save').onclick=()=>{ localStorage.setItem('konomi-vocab',$('vocab').value); $('out').textContent='Saved to this browser.'; };
 $('load').onclick=()=>{ const s=localStorage.getItem('konomi-vocab'); if(s){$('vocab').value=s;$('out').textContent='Loaded.';}else $('out').textContent='Nothing saved yet.'; };
 const faces=[3,0,0,1,0,0,3,0,0,1,0,0,3,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0];

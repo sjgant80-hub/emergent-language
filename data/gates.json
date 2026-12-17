@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 129,
- "killed": 129,
+ "total": 132,
+ "killed": 132,
  "clean": true,
  "files": {
   "src/glyph.mjs": {
@@ -83,8 +83,8 @@
    "clean": true
   },
   "page/tongue.mjs": {
-   "total": 16,
-   "killed": 16,
+   "total": 19,
+   "killed": 19,
    "ignored": 0,
    "clean": true
   }

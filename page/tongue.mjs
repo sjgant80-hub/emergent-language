@@ -105,6 +105,49 @@ export function exportJS(table, dims) {
     + `export function encode(m){const c={};for(const[ai,bi]of ROWS){if(ai>=DIMS.length)continue;const dA=DIMS[ai],dB=bi<DIMS.length?DIMS[bi]:null;const k=dB?nk(m[dA],m[dB]):null;if(k&&TABLE.nests[k]){c[ATTR[ai]]=TABLE.nests[k].cell;continue;}c[ATTR[ai]]=TABLE.signs[dA][m[dA]];if(dB)c[ATTR[bi]]=TABLE.signs[dB][m[dB]];}return c;}\n`
     + `export function decode(c){const o={},bn={};for(const k in TABLE.nests)bn[TABLE.nests[k].cell]=TABLE.nests[k];const vf=(d,x)=>{const s=TABLE.signs[d];for(const v in s)if(s[v]===x)return v;return null;};for(const[ai,bi]of ROWS){if(ai>=DIMS.length)continue;const dA=DIMS[ai],dB=bi<DIMS.length?DIMS[bi]:null;const n=bn[c[ATTR[ai]]];if(n){o[dA]=n.values[0];if(dB)o[dB]=n.values[1];}else{o[dA]=vf(dA,c[ATTR[ai]]);if(dB)o[dB]=vf(dB,c[ATTR[bi]]);}}return o;}\n`;
 }
+/** The codebook as readable text (cell = value per dimension, plus nestings). */
+export function codebookText(table, dims) {
+  const lines = dims.map((d) => `${d.name}: ${Object.entries(table.signs[d.name]).map(([v, c]) => `${c}=${v}`).join('  ')}`);
+  const nests = Object.values(table.nests).map((n) => `${n.cell}=${n.dims[0]}:${n.values[0]}+${n.dims[1]}:${n.values[1]}`);
+  if (nests.length) lines.push('nestings: ' + nests.join('  '));
+  return lines.join('\n');
+}
+
+/** The reader PROMPT for one cube — the exact format used to TRAIN a small model to read the tongue. */
+export function cubeReadPrompt(table, dims, meaning) {
+  const c = encodeCube(table, dims, meaning), names = dims.map((d) => d.name), parts = [];
+  for (const [ai, bi] of ROWS) {
+    if (ai >= dims.length) continue;
+    const dB = names[bi] ?? null;  // names[bi] is undefined past the vocabulary -> null (no comparison to mutate)
+    const a = c[ATTR[ai]], b = dB ? c[ATTR[bi]] : undefined;
+    if (dB && b === undefined) parts.push(`${names[ai]}+${dB}(nested)=${a}`);
+    else { parts.push(`${names[ai]}=${a}`); if (dB) parts.push(`${dB}=${b}`); }
+  }
+  const vals = dims.map((d) => `${d.name} in [${d.values.join(', ')}]`).join('; ');
+  const keys = names.map((n) => `"${n}":".."`).join(',');
+  return `Translate the cube code to meaning words using the codebook. ${vals}.\nCodebook:\n${codebookText(table, dims)}\nCube: ${parts.join('  ')}\nReply ONLY JSON {${keys}}`;
+}
+
+/** The TRAINSET (chat pairs: cube prompt -> meaning) a customer trains a LoRA adapter on, for THEIR
+ *  own vocabulary, on their own machine. The adapter is not shipped; the recipe to make it is. */
+export function exportTrainset(table, dims, meanings) {
+  const names = dims.map((d) => d.name);
+  return meanings.map((m) => JSON.stringify({ messages: [
+    { role: 'user', content: cubeReadPrompt(table, dims, m) },
+    { role: 'assistant', content: JSON.stringify(Object.fromEntries(names.map((n) => [n, m[n]]))) },
+  ] })).join('\n') + '\n';
+}
+
+/** The LoRA recipe: everything (but the weights) a customer needs to train the adapter themselves. */
+export function exportRecipe(dims) {
+  return JSON.stringify({
+    base_model: 'Qwen/Qwen2.5-3B-Instruct', method: 'LoRA', r: 16, lora_alpha: 32, lora_dropout: 0.05,
+    target_modules: ['q_proj', 'k_proj', 'v_proj', 'o_proj', 'gate_proj', 'up_proj', 'down_proj'],
+    epochs: 8, learning_rate: 2e-4, dims: dims.map((d) => d.name),
+    how: 'Train a LoRA adapter on trainset.jsonl with the above config, then your own small local model loads the adapter to READ this tongue. The deterministic reader (konomi-tongue.js / .py) needs no model at all.',
+  }, null, 2);
+}
+
 /** Export a Python reader/writer. */
 export function exportPy(table, dims) {
   const names = dims.map((d) => d.name);

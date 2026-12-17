@@ -91,6 +91,7 @@ ${css}
   <button class="btn ghost" id="test">Test it</button>
   <button class="btn ghost" id="expjs">Export JS reader</button>
   <button class="btn ghost" id="exppy">Export Python reader</button>
+  <button class="btn ghost" id="exptrain">Export training bundle</button>
   <button class="btn ghost" id="save">Save</button>
   <button class="btn ghost" id="load">Load</button>
 </div>
@@ -144,7 +145,7 @@ ${reds.length ? '<p>' + reds.map(([k, x]) => `<b>${k}</b>: observed ${f2(x.obser
 ${r3 && r3.arms ? `<details class="honest"><summary>Round 3 — training the reader (fresh held-out set)</summary><div class="in">
 <p>Round 2's named red was the 3B reading only about half at real vocabulary scale. Round 3 LoRA-trains the reader on the ${r3.arms ? (seal3 ? 160 : '160') : ''} shown cubes and tests on ${r3.freshN} FRESH held-out meanings it never saw. Three arms, one fresh sealed set:</p>
 <p><b>base-3B</b> (untrained): ${r3.arms.base3b !== undefined ? pct(r3.arms.base3b) : 'n/a'} · <b>trained-3B</b> (LoRA): ${r3.arms.trained3b !== undefined ? pct(r3.arms.trained3b) : 'n/a'} · <b>base-14B</b> (scale arm): ${r3.arms.base14b !== undefined ? pct(r3.arms.base14b) : 'n/a'}.</p>
-<p>${r3.arms.trained3b !== undefined && r3.arms.base3b !== undefined ? `Training lift: ${(r3.arms.trained3b >= r3.arms.base3b ? '+' : '')}${pct(r3.arms.trained3b - r3.arms.base3b)} on the same fresh set. ` : ''}The LoRA adapter (${r3.adapterBytes ? Math.round(r3.adapterBytes / 1024) + ' KB' : 'saved'}) comes home and ships in the export, so a small model a customer runs locally reads the tongue.${r3.arms.error_14b ? ' The 14B scale arm ran on an earlier pod of this run, on the same sealed fresh set.' : ''}</p>
+<p>${r3.arms.trained3b !== undefined && r3.arms.base3b !== undefined ? `Training lift: ${(r3.arms.trained3b >= r3.arms.base3b ? '+' : '')}${pct(r3.arms.trained3b - r3.arms.base3b)} on the same fresh set. ` : ''}The trained LoRA adapter (${r3.adapterBytes ? Math.round(r3.adapterBytes / 1024 / 1024) + ' MB' : 'saved'}) stays on the training machine; the product EXPORT carries the deterministic reader (konomi-tongue.js / .py) plus the training recipe — your trainset and the LoRA config — so a customer trains their own adapter on their own vocabulary and their own small local model reads the tongue. The deterministic reader needs no model at all.${r3.arms.error_14b ? ' The 14B scale arm ran on an earlier pod of this run, on the same sealed fresh set.' : ''}</p>
 </div></details>` : ''}
 
 <details class="honest"><summary>Blueprint &amp; proof</summary><div class="in">
@@ -162,7 +163,7 @@ ${r3 && r3.arms ? `<details class="honest"><summary>Round 3 — training the rea
 </div></footer>
 
 <script type="module">
-import { dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy } from './page/tongue.mjs';
+import { dotRows, growTongue, encodeCube, decodeCube, transmittedCount, bitRatio, exportJS, exportPy, exportTrainset, exportRecipe } from './page/tongue.mjs';
 const CRYSTAL = (() => {
 ${crystal}
 })();
@@ -191,6 +192,7 @@ $('test').onclick=()=>{ if(!TABLE){$('out').textContent='Grow the tongue first.'
 function dl(n,t){ const b=new Blob([t],{type:'text/plain'}),a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=n; a.click(); }
 $('expjs').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi-tongue.js',exportJS(TABLE,DIMS)); $('out').textContent='Downloaded konomi-tongue.js — your agents import encode/decode.'; };
 $('exppy').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} dl('konomi_tongue.py',exportPy(TABLE,DIMS)); $('out').textContent='Downloaded konomi_tongue.py.'; };
+$('exptrain').onclick=()=>{ if(!TABLE){$('out').textContent='Grow first.';return;} const ms=allMeanings(DIMS); dl('trainset.jsonl',exportTrainset(TABLE,DIMS,ms)); dl('lora-recipe.json',exportRecipe(DIMS)); $('out').innerHTML='Downloaded trainset.jsonl ('+ms.length+' cube→meaning pairs) + lora-recipe.json. Train a LoRA adapter on these to teach a small local model to read YOUR tongue; the adapter stays on your machine.'; };
 $('save').onclick=()=>{ localStorage.setItem('konomi-vocab',$('vocab').value); $('out').textContent='Saved to this browser.'; };
 $('load').onclick=()=>{ const s=localStorage.getItem('konomi-vocab'); if(s){$('vocab').value=s;$('out').textContent='Loaded.';}else $('out').textContent='Nothing saved yet.'; };
 const faces=${faceStates};
