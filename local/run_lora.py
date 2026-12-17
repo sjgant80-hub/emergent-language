@@ -74,12 +74,15 @@ try:
     results['arms']['base3b'] = score(m, tok)
     print('base3b', results['arms']['base3b'], flush=True)
     # --- arm: trained-3b (LoRA) ---
-    ds = load_dataset('json', data_files=TRAIN, split='train')
+    from datasets import Dataset
+    raw = load_dataset('json', data_files=TRAIN, split='train')
+    texts = [tok.apply_chat_template(ex['messages'], tokenize=False) for ex in raw]  # pre-template to a 'text' field
+    ds = Dataset.from_dict({'text': texts})
     lcfg = LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, task_type='CAUSAL_LM',
                       target_modules=['q_proj','k_proj','v_proj','o_proj','gate_proj','up_proj','down_proj'])
     cfg = SFTConfig(output_dir='out', per_device_train_batch_size=4, gradient_accumulation_steps=2,
                     num_train_epochs=8, learning_rate=2e-4, logging_steps=10, save_strategy='no',
-                    bf16=True, report_to=[], max_seq_length=1024)
+                    bf16=True, report_to=[], max_seq_length=1024, dataset_text_field='text')
     tr = SFTTrainer(model=m, args=cfg, train_dataset=ds, peft_config=lcfg, processing_class=tok)
     t0=time.time(); tr.train(); print('train sec', round(time.time()-t0), flush=True)
     results['arms']['trained3b'] = score(tr.model, tok)
@@ -92,7 +95,7 @@ except Exception as e:
     results['arms']['error_3b'] = str(e)[:300]; print('3b ERR', e, flush=True)
 
 # --- arm: base-14b (scale) — best-effort, needs bitsandbytes for 4-bit on a 24GB GPU ---
-if HAVE_BNB:
+if HAVE_BNB and os.environ.get('RUN14B') == '1':
     try:
         m14, tok14 = load('Qwen/Qwen2.5-14B-Instruct', four_bit=True)
         results['arms']['base14b'] = score(m14, tok14)
